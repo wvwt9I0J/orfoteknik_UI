@@ -1,0 +1,33 @@
+{
+  "kind": "category",
+  "slug": "video-tripod",
+  "page": 1,
+  "title": "Video Tripod",
+  "description": "",
+  "products": [
+    {
+      "slug": "jieyang-jy0606b-185cm-tripod",
+      "title": "Jieyang JY0606B 185cm Video Tripod",
+      "brand": "Jieyang",
+      "price": "8.499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/217/image-1950_min.webp?revision=1772805031",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/217/image-1950_min.webp?revision=1772805031",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/217/jieyang-jy0606b-185-cm-video-tripod-2-1_min.jpeg?revision=1772805031"
+      ],
+      "href": "/urun/jieyang-jy0606b-185cm-tripod",
+      "url": "https://www.orfoteknik.com/urun/jieyang-jy0606b-185cm-tripod"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/video-tripod",
+  "scrapedAt": "2026-12-23T17:33:16.407Z"
+}

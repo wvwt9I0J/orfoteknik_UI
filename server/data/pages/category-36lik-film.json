@@ -1,0 +1,60 @@
+{
+  "kind": "category",
+  "slug": "36lik-film",
+  "page": 1,
+  "title": "36'lık Film",
+  "description": "",
+  "products": [
+    {
+      "slug": "fujifilm-c200-36pozluk-35mm-renkli-analog-film-200asa-skt-01-2026",
+      "title": "Fujifilm C200 36pozluk 35mm Renkli Analog Film 200asa",
+      "brand": "Fujifilm",
+      "price": "799,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/003/image-1950_min.jpg?revision=1795168711",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/003/image-1950_min.jpg?revision=1795168711"
+      ],
+      "href": "/urun/fujifilm-c200-36pozluk-35mm-renkli-analog-film-200asa-skt-01-2026",
+      "url": "https://www.orfoteknik.com/urun/fujifilm-c200-36pozluk-35mm-renkli-analog-film-200asa-skt-01-2026"
+    },
+    {
+      "slug": "fujifilm-36-pozluk-35mm-400asa-analog-film-skt-06-2026",
+      "title": "Fujifilm 36 Pozluk 35mm 400Asa Analog Film (SKT:06-2026)",
+      "brand": "Fujifilm",
+      "price": "799,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/005/image-1950_min.jpg?revision=1795168686",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/005/image-1950_min.jpg?revision=1795168686"
+      ],
+      "href": "/urun/fujifilm-36-pozluk-35mm-400asa-analog-film-skt-06-2026",
+      "url": "https://www.orfoteknik.com/urun/fujifilm-36-pozluk-35mm-400asa-analog-film-skt-06-2026"
+    },
+    {
+      "slug": "kodak-color-plus-200-asa-135-36-analog-renkli-film-skt-06-2026",
+      "title": "Kodak Color Plus 200 Asa 135/36 Analog Renkli Film (SKT: 06-2026)",
+      "brand": "Kodak",
+      "price": "749,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/002/image-1950_min.webp?revision=1764829619",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/002/image-1950_min.webp?revision=1764829619"
+      ],
+      "href": "/urun/kodak-color-plus-200-asa-135-36-analog-renkli-film-skt-06-2026",
+      "url": "https://www.orfoteknik.com/urun/kodak-color-plus-200-asa-135-36-analog-renkli-film-skt-06-2026"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/36lik-film",
+  "scrapedAt": "2026-12-23T17:30:32.956Z"
+}

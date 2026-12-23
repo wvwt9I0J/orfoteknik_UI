@@ -1,0 +1,90 @@
+{
+  "kind": "category",
+  "slug": "polaroid-film",
+  "page": 1,
+  "title": "Polaroid Film",
+  "description": "",
+  "products": [
+    {
+      "slug": "polaroid-color-film-for-600-1-tekli",
+      "title": "Polaroid Color Film For 600 Tekli",
+      "brand": "Polaroid",
+      "price": "1.249,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/464/polaroid-color-600-film-03572-1_min.webp?revision=1781256811",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/464/polaroid-color-600-film-03572-1_min.webp?revision=1781256811"
+      ],
+      "href": "/urun/polaroid-color-film-for-600-1-tekli",
+      "url": "https://www.orfoteknik.com/urun/polaroid-color-film-for-600-1-tekli"
+    },
+    {
+      "slug": "polaroid-color-film-for-600-1-x40-film-paketi",
+      "title": "Polaroid Color Film For 600 x40 Film Paketi",
+      "brand": "Polaroid",
+      "price": "5.279,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/465/polaroid-color-film-600-x40-film-paket-e78a6c_min.webp?revision=1781256931",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/465/polaroid-color-film-600-x40-film-paket-e78a6c_min.webp?revision=1781256931"
+      ],
+      "href": "/urun/polaroid-color-film-for-600-1-x40-film-paketi",
+      "url": "https://www.orfoteknik.com/urun/polaroid-color-film-for-600-1-x40-film-paketi"
+    },
+    {
+      "slug": "polaroid-go-film-double-pack",
+      "title": "Polaroid Go Film Double Pack",
+      "brand": "Polaroid",
+      "price": "999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/571/polaroid-go-film-double-pack-fc-656_min.webp?revision=1783369479",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/571/polaroid-go-film-double-pack-fc-656_min.webp?revision=1783369479",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/571/polaroid-go-film-double-pack-44-429_min.webp?revision=1783369480"
+      ],
+      "href": "/urun/polaroid-go-film-double-pack",
+      "url": "https://www.orfoteknik.com/urun/polaroid-go-film-double-pack"
+    },
+    {
+      "slug": "polaroid-hi-print-4x6-film-80-adet",
+      "title": "Polaroid Hi Print 4x6 Film (80 Adet)",
+      "brand": "Polaroid",
+      "price": "1.799,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/733/polaroid-hi-print-4x6-paper-cartridge-8014-b_min.webp?revision=1784055535",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/733/polaroid-hi-print-4x6-paper-cartridge-8014-b_min.webp?revision=1784055535",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/733/polaroid-hi-print-4x6-paper-cartridge-dc9653_min.webp?revision=1784055535"
+      ],
+      "href": "/urun/polaroid-hi-print-4x6-film-80-adet",
+      "url": "https://www.orfoteknik.com/urun/polaroid-hi-print-4x6-film-80-adet"
+    },
+    {
+      "slug": "polaroid-color-film-for-i-type",
+      "title": "Polaroid Color Film For i-Type",
+      "brand": "Polaroid",
+      "price": "999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/221/image-1950_min.webp?revision=1785924289",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/221/image-1950_min.webp?revision=1785924289"
+      ],
+      "href": "/urun/polaroid-color-film-for-i-type",
+      "url": "https://www.orfoteknik.com/urun/polaroid-color-film-for-i-type"
+    }
+  ],
+  "totalProducts": 5,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/polaroid-film",
+  "scrapedAt": "2026-12-23T17:30:31.249Z"
+}

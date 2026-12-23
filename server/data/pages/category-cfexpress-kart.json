@@ -1,0 +1,130 @@
+{
+  "kind": "category",
+  "slug": "cfexpress-kart",
+  "page": 1,
+  "title": "CFexpress Kart",
+  "description": "",
+  "products": [
+    {
+      "slug": "nikon-660-gb-cfexpress-type-b-hafiza-karti",
+      "title": "Nikon 660 GB CFexpress Type B Hafıza Kartı",
+      "brand": "Nikon",
+      "price": "49.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/287/image-1950_min.webp?revision=1764828738",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/287/image-1950_min.webp?revision=1764828738"
+      ],
+      "href": "/urun/nikon-660-gb-cfexpress-type-b-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/nikon-660-gb-cfexpress-type-b-hafiza-karti"
+    },
+    {
+      "slug": "lexar-256gb-professional-cfexpress-type-b-card-gold-series-1750mb-sn-hafiza-karti",
+      "title": "Lexar 256GB Professional CFexpress Type-B Card GOLD Series 1750MB/sn Hafıza Kartı",
+      "brand": "Lexar",
+      "price": "13.499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/186/image-1950_min.webp?revision=1770378868",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/186/image-1950_min.webp?revision=1770378868"
+      ],
+      "href": "/urun/lexar-256gb-professional-cfexpress-type-b-card-gold-series-1750mb-sn-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/lexar-256gb-professional-cfexpress-type-b-card-gold-series-1750mb-sn-hafiza-karti"
+    },
+    {
+      "slug": "sandisk-256gb-extreme-pro-cfexpress-type-b-hafiza-karti",
+      "title": "Sandisk 256GB Extreme PRO CFexpress Type B Hafıza Kartı",
+      "brand": "Sandisk",
+      "price": "21.449,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/181/image-1950_min.jpg?revision=1775827715",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/181/image-1950_min.jpg?revision=1775827715"
+      ],
+      "href": "/urun/sandisk-256gb-extreme-pro-cfexpress-type-b-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/sandisk-256gb-extreme-pro-cfexpress-type-b-hafiza-karti"
+    },
+    {
+      "slug": "wise-1865mb-s-256gb-cfexpress-4-0-type-a-hafiza-karti",
+      "title": "Wise 1865MB/S 256GB CFexpress 4.0 Type A Hafıza Kartı",
+      "brand": "Wise",
+      "price": "15.660,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/178/image-1950_min.webp?revision=1785102951",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/178/image-1950_min.webp?revision=1785102951"
+      ],
+      "href": "/urun/wise-1865mb-s-256gb-cfexpress-4-0-type-a-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/wise-1865mb-s-256gb-cfexpress-4-0-type-a-hafiza-karti"
+    },
+    {
+      "slug": "sandisk-extreme-pro-128gb-1700mb-s-cfexpress-type-b-hafiza-karti",
+      "title": "Sandisk Extreme Pro 128GB 1700MB/S CFexpress Type B Hafıza Kartı",
+      "brand": "Sandisk",
+      "price": "12.190,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/173/image-1950_min.webp?revision=1775827855",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/173/image-1950_min.webp?revision=1775827855"
+      ],
+      "href": "/urun/sandisk-extreme-pro-128gb-1700mb-s-cfexpress-type-b-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/sandisk-extreme-pro-128gb-1700mb-s-cfexpress-type-b-hafiza-karti"
+    },
+    {
+      "slug": "lexar-512gb-silver-1750mb-s-cfexpress-type-b-hafiza-karti",
+      "title": "Lexar 512GB Silver 1750MB/s CFexpress Type-B Hafıza Kartı",
+      "brand": "Lexar",
+      "price": "6.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/180/image-1950_min.webp?revision=1764829070",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/180/image-1950_min.webp?revision=1764829070"
+      ],
+      "href": "/urun/lexar-512gb-silver-1750mb-s-cfexpress-type-b-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/lexar-512gb-silver-1750mb-s-cfexpress-type-b-hafiza-karti"
+    },
+    {
+      "slug": "lexar-256gb-silver-1750mb-s-cfexpress-type-b-hafiza-karti",
+      "title": "Lexar 256GB Silver 1750MB/s CFexpress Type-B Hafıza Kartı",
+      "brand": "Lexar",
+      "price": "6.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/179/image-1950_min.webp?revision=1775832703",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/179/image-1950_min.webp?revision=1775832703"
+      ],
+      "href": "/urun/lexar-256gb-silver-1750mb-s-cfexpress-type-b-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/lexar-256gb-silver-1750mb-s-cfexpress-type-b-hafiza-karti"
+    },
+    {
+      "slug": "lexar-128gb-professional-cfexpress-type-b-card-gold-series-1750mb-sn-hafiza-karti",
+      "title": "Lexar 128GB Professional CFexpress Type-B Card GOLD Series 1750MB/sn Hafıza Kartı",
+      "brand": "Lexar",
+      "price": "4.099,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/158/image-1950_min.webp?revision=1771248725",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/158/image-1950_min.webp?revision=1771248725"
+      ],
+      "href": "/urun/lexar-128gb-professional-cfexpress-type-b-card-gold-series-1750mb-sn-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/lexar-128gb-professional-cfexpress-type-b-card-gold-series-1750mb-sn-hafiza-karti"
+    }
+  ],
+  "totalProducts": 8,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/cfexpress-kart",
+  "scrapedAt": "2026-12-23T17:30:39.024Z"
+}

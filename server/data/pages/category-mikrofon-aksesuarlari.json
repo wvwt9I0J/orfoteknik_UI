@@ -1,0 +1,61 @@
+{
+  "kind": "category",
+  "slug": "mikrofon-aksesuarlari",
+  "page": 1,
+  "title": "Mikrofon Aksesuarları",
+  "description": "",
+  "products": [
+    {
+      "slug": "rode-ws9-deluxe-windshield-ruzgarlik",
+      "title": "Rode WS9 Deluxe Windshield Rüzgarlık",
+      "brand": "Rode",
+      "price": "1.299,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/269/image-1950_min.webp?revision=1764828794",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/269/image-1950_min.webp?revision=1764828794"
+      ],
+      "href": "/urun/rode-ws9-deluxe-windshield-ruzgarlik",
+      "url": "https://www.orfoteknik.com/urun/rode-ws9-deluxe-windshield-ruzgarlik"
+    },
+    {
+      "slug": "pop-shield-masa-ustu-mikrofon-stand-seti-f9",
+      "title": "Pop Shield Masa Üstü Mikrofon Stand Seti F9",
+      "brand": "Mcoplus",
+      "price": "1.499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/261/image-1950_min.webp?revision=1764828810",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/261/image-1950_min.webp?revision=1764828810"
+      ],
+      "href": "/urun/pop-shield-masa-ustu-mikrofon-stand-seti-f9",
+      "url": "https://www.orfoteknik.com/urun/pop-shield-masa-ustu-mikrofon-stand-seti-f9"
+    },
+    {
+      "slug": "dji-mic-mini-mikrofon-lighting-telefon-adaptoru",
+      "title": "DJI Mic 1st Mikrofon Lighting Telefon Adaptörü",
+      "brand": "DJI",
+      "price": "1.900,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/451/dji-mic-mini-lightning-adapter-47025-1_min.jpeg?revision=1784372057",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/451/dji-mic-mini-lightning-adapter-47025-1_min.jpeg?revision=1784372057",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/451/dji-mic-mini-lightning-adapter-47026-1_min.jpeg?revision=1784372057"
+      ],
+      "href": "/urun/dji-mic-mini-mikrofon-lighting-telefon-adaptoru",
+      "url": "https://www.orfoteknik.com/urun/dji-mic-mini-mikrofon-lighting-telefon-adaptoru"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/mikrofon-aksesuarlari",
+  "scrapedAt": "2026-12-23T17:33:23.368Z"
+}

@@ -1,0 +1,7 @@
+{
+  "path": "/images/products/product-ebc9617747-800.webp",
+  "srcSet": "/images/products/product-ebc9617747-480.webp 480w, /images/products/product-ebc9617747-800.webp 800w, /images/products/product-ebc9617747-960.webp 960w",
+  "sizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+  "width": 960,
+  "height": 960
+}

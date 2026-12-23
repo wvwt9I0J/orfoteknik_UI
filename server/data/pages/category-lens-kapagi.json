@@ -1,0 +1,46 @@
+{
+  "kind": "category",
+  "slug": "lens-kapagi",
+  "page": 1,
+  "title": "Lens Kapağı",
+  "description": "",
+  "products": [
+    {
+      "slug": "nikon-nikon-lc-77-77mm-on-lens-kapagi",
+      "title": "Nikon LC-77 (77mm) Ön Lens Kapağı",
+      "brand": "Nikon",
+      "price": "649,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/194/image-1950_min.webp?revision=1792565051",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/194/image-1950_min.webp?revision=1792565051"
+      ],
+      "href": "/urun/nikon-nikon-lc-77-77mm-on-lens-kapagi",
+      "url": "https://www.orfoteknik.com/urun/nikon-nikon-lc-77-77mm-on-lens-kapagi"
+    },
+    {
+      "slug": "nikon-lc-67-67mm-on-lens-kapagi",
+      "title": "Nikon LC-67 (67mm) Ön Lens Kapağı",
+      "brand": "Nikon",
+      "price": "649,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/193/image-1950_min.webp?revision=1764829041",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/193/image-1950_min.webp?revision=1764829041"
+      ],
+      "href": "/urun/nikon-lc-67-67mm-on-lens-kapagi",
+      "url": "https://www.orfoteknik.com/urun/nikon-lc-67-67mm-on-lens-kapagi"
+    }
+  ],
+  "totalProducts": 2,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/lens-kapagi",
+  "scrapedAt": "2026-12-23T17:30:08.814Z"
+}

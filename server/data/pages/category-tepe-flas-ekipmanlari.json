@@ -1,0 +1,32 @@
+{
+  "kind": "category",
+  "slug": "tepe-flas-ekipmanlari",
+  "page": 1,
+  "title": "Tepe Flaş Ekipmanları",
+  "description": "",
+  "products": [
+    {
+      "slug": "godox-sb2030-20x30cm-flas-softbox",
+      "title": "Godox SB2030 20x30cm Flaş Softbox",
+      "brand": "Godox",
+      "price": "499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/267/image-1950_min.webp?revision=1764828797",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/267/image-1950_min.webp?revision=1764828797"
+      ],
+      "href": "/urun/godox-sb2030-20x30cm-flas-softbox",
+      "url": "https://www.orfoteknik.com/urun/godox-sb2030-20x30cm-flas-softbox"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/tepe-flas-ekipmanlari",
+  "scrapedAt": "2026-12-23T17:32:46.112Z"
+}

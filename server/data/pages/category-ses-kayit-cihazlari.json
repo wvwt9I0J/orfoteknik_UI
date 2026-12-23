@@ -1,0 +1,17 @@
+{
+  "kind": "category",
+  "slug": "ses-kayit-cihazlari",
+  "page": 1,
+  "title": "Ses Kayıt Cihazları",
+  "description": "",
+  "products": [],
+  "totalProducts": 0,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/ses-kayit-cihazlari",
+  "scrapedAt": "2026-12-23T17:33:24.831Z"
+}

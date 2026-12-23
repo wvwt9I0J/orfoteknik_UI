@@ -1,0 +1,46 @@
+{
+  "kind": "category",
+  "slug": "compactflash",
+  "page": 1,
+  "title": "CompactFlash",
+  "description": "",
+  "products": [
+    {
+      "slug": "sandisk-64gb-compactflash-extreme-pro-160-mb-s-hafiza-karti",
+      "title": "Sandisk 64GB CompactFlash Extreme Pro 160 MB/s Hafıza Kartı",
+      "brand": "Sandisk",
+      "price": "5.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/295/image-1950_min.jpg?revision=1765459672",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/295/image-1950_min.jpg?revision=1765459672"
+      ],
+      "href": "/urun/sandisk-64gb-compactflash-extreme-pro-160-mb-s-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/sandisk-64gb-compactflash-extreme-pro-160-mb-s-hafiza-karti"
+    },
+    {
+      "slug": "lexar-64gb-professional-1066x-compactflash-160mb-sn-hafiza-karti",
+      "title": "Lexar 64GB Professional 1066x CompactFlash 160MB/sn Hafıza Kartı",
+      "brand": "Lexar",
+      "price": "6.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/293/image-1950_min.jpg?revision=1765008252",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/293/image-1950_min.jpg?revision=1765008252"
+      ],
+      "href": "/urun/lexar-64gb-professional-1066x-compactflash-160mb-sn-hafiza-karti",
+      "url": "https://www.orfoteknik.com/urun/lexar-64gb-professional-1066x-compactflash-160mb-sn-hafiza-karti"
+    }
+  ],
+  "totalProducts": 2,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/compactflash",
+  "scrapedAt": "2026-12-23T17:33:09.762Z"
+}

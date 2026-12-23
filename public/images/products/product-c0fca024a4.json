@@ -1,0 +1,7 @@
+{
+  "path": "/images/products/product-c0fca024a4-500.webp",
+  "srcSet": "/images/products/product-c0fca024a4-480.webp 480w, /images/products/product-c0fca024a4-500.webp 500w",
+  "sizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+  "width": 500,
+  "height": 500
+}

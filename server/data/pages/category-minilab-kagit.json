@@ -1,0 +1,32 @@
+{
+  "kind": "category",
+  "slug": "minilab-kagit",
+  "page": 1,
+  "title": "Minilab Kağıt",
+  "description": "",
+  "products": [
+    {
+      "slug": "fujifilm-30-5x124m-fotograf-kagidi-mat",
+      "title": "Fujifilm 30,5x124m Fotoğraf Kağıdı (Mat)",
+      "brand": "Fujifilm",
+      "price": "8.100,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/125/image-1950_min.webp?revision=1782908265",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/125/image-1950_min.webp?revision=1782908265"
+      ],
+      "href": "/urun/fujifilm-30-5x124m-fotograf-kagidi-mat",
+      "url": "https://www.orfoteknik.com/urun/fujifilm-30-5x124m-fotograf-kagidi-mat"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/minilab-kagit",
+  "scrapedAt": "2026-12-23T17:32:58.145Z"
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "category",
+  "slug": "filtre-kitleri",
+  "page": 1,
+  "title": "Filtre Kitleri",
+  "description": "",
+  "products": [
+    {
+      "slug": "hoya-67mm-dijital-filtre-kit-ii",
+      "title": "Hoya 67mm Dijital Filtre Kit II",
+      "brand": "Hoya",
+      "price": "6.199,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/262/image-1950_min.webp?revision=1764828808",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/262/image-1950_min.webp?revision=1764828808",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/262/image-1950-1_min.webp?revision=1764828808"
+      ],
+      "href": "/urun/hoya-67mm-dijital-filtre-kit-ii",
+      "url": "https://www.orfoteknik.com/urun/hoya-67mm-dijital-filtre-kit-ii"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/filtre-kitleri",
+  "scrapedAt": "2026-12-23T17:32:44.559Z"
+}

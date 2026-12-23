@@ -1,0 +1,63 @@
+{
+  "kind": "category",
+  "slug": "mount-adaptor",
+  "page": 1,
+  "title": "Mount Adaptör",
+  "description": "",
+  "products": [
+    {
+      "slug": "canon-ef-eos-r-mount-adaptor-canon-eurasia-garantili",
+      "title": "Canon EF - EOS R Mount Adaptör (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "5.899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/257/image-1950_min.jpg?revision=1773836668",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/257/image-1950_min.jpg?revision=1773836668",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/257/image-1950-1_min.jpg?revision=1773836668"
+      ],
+      "href": "/urun/canon-ef-eos-r-mount-adaptor-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-ef-eos-r-mount-adaptor-canon-eurasia-garantili"
+    },
+    {
+      "slug": "nikon-ftz-ii-mount-adaptor-karfo-karacasulu-garantili",
+      "title": "Nikon FTZ II Mount Adaptör (Karfo Karacasulu Garantili)",
+      "brand": "Nikon",
+      "price": "11.050,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/283/image-1950_min.jpg?revision=1788351978",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/283/image-1950_min.jpg?revision=1788351978",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/283/image-1950-1_min.jpg?revision=1788351978"
+      ],
+      "href": "/urun/nikon-ftz-ii-mount-adaptor-karfo-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/nikon-ftz-ii-mount-adaptor-karfo-karacasulu-garantili"
+    },
+    {
+      "slug": "canon-extender-ef-2x-iii-canon-eurasia-garantili",
+      "title": "Canon Extender EF 2x III (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "25.299,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/281/image-1950_min.jpg?revision=1764828750",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/281/image-1950_min.jpg?revision=1764828750",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/281/image-1950-1_min.jpg?revision=1764828750"
+      ],
+      "href": "/urun/canon-extender-ef-2x-iii-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-extender-ef-2x-iii-canon-eurasia-garantili"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/mount-adaptor",
+  "scrapedAt": "2026-12-23T17:30:10.451Z"
+}

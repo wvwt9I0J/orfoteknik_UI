@@ -1,0 +1,48 @@
+{
+  "kind": "category",
+  "slug": "kamera",
+  "page": 2,
+  "title": "Kamera",
+  "description": "2. Sayfa - www.orfoteknik.com",
+  "products": [
+    {
+      "slug": "canon-video-xf605",
+      "title": "Canon Video XF605",
+      "brand": "Canon",
+      "price": "258.000,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/031/image-1950_min.jpg?revision=1764829525",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/031/image-1950_min.jpg?revision=1764829525",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/031/image-1950-1_min.jpg?revision=1764829525"
+      ],
+      "href": "/urun/canon-video-xf605",
+      "url": "https://www.orfoteknik.com/urun/canon-video-xf605"
+    },
+    {
+      "slug": "dji-osmo-action-3-adventure-combo-dji-turkiye-karacasulu-garantili",
+      "title": "DJI Osmo Action 3 Adventure Combo (DJI Türkiye Karacasulu Garantili)",
+      "brand": "DJI",
+      "price": "13.999,00 TL",
+      "oldPrice": "15.499,00 TL",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/018/image-1950_min.webp?revision=1764829561",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/018/image-1950_min.webp?revision=1764829561",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/018/image-1950-1_min.webp?revision=1764829563"
+      ],
+      "href": "/urun/dji-osmo-action-3-adventure-combo-dji-turkiye-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/dji-osmo-action-3-adventure-combo-dji-turkiye-karacasulu-garantili"
+    }
+  ],
+  "totalProducts": 32,
+  "pagination": {
+    "currentPage": 2,
+    "totalPages": 2,
+    "nextPage": null,
+    "previousPage": 1
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/kamera?tp=2",
+  "scrapedAt": "2026-12-23T17:29:52.652Z"
+}

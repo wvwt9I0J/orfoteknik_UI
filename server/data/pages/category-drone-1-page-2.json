@@ -1,0 +1,93 @@
+{
+  "kind": "category",
+  "slug": "drone-1",
+  "page": 2,
+  "title": "Drone",
+  "description": "2. Sayfa - www.orfoteknik.com",
+  "products": [
+    {
+      "slug": "dji-mavic-3-batarya",
+      "title": "DJI Mavic 3 Intelligent Flight Batarya (2026/2)",
+      "brand": "DJI",
+      "price": "29.900,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/161/image-1950_min.webp?revision=1794044660",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/161/image-1950_min.webp?revision=1794044660",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/161/image-1950-1_min.webp?revision=1794044660"
+      ],
+      "href": "/urun/dji-mavic-3-batarya",
+      "url": "https://www.orfoteknik.com/urun/dji-mavic-3-batarya"
+    },
+    {
+      "slug": "dji-air-3s-fly-more-combo-dji-rc-n3-dji-turkiye-karacasulu-garantili",
+      "title": "DJI Air 3S Fly More Combo (DJI RC-N3) (DJI Türkiye Karacasulu Garantili)",
+      "brand": "DJI",
+      "price": "72.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/090/image-1950_min.webp?revision=1764829275",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/090/image-1950_min.webp?revision=1764829275",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/090/image-1950-1_min.webp?revision=1764829276"
+      ],
+      "href": "/urun/dji-air-3s-fly-more-combo-dji-rc-n3-dji-turkiye-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/dji-air-3s-fly-more-combo-dji-rc-n3-dji-turkiye-karacasulu-garantili"
+    },
+    {
+      "slug": "dji-neo-fly-more-combo-dji-turkiye-karacasulu-garantili",
+      "title": "DJI Neo Fly More Combo (DJI Türkiye Karacasulu Garantili)",
+      "brand": "DJI",
+      "price": "15.890,00 TL",
+      "oldPrice": "20.399,00 TL",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/054/image-1950_min.webp?revision=1771320880",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/054/image-1950_min.webp?revision=1771320880",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/054/image-1950-1_min.webp?revision=1771320880"
+      ],
+      "href": "/urun/dji-neo-fly-more-combo-dji-turkiye-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/dji-neo-fly-more-combo-dji-turkiye-karacasulu-garantili"
+    },
+    {
+      "slug": "dji-air-3-fly-more-combo-dji-rc-n2-dji-turkiye-karacasulu-garantili",
+      "title": "DJI Air 3 Fly More Combo (DJI RC-N2) (DJI Türkiye Karacasulu Garantili)",
+      "brand": "DJI",
+      "price": "54.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/044/image-1950_min.webp?revision=1764829487",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/044/image-1950_min.webp?revision=1764829487",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/044/image-1950-1_min.jpg?revision=1764829488"
+      ],
+      "href": "/urun/dji-air-3-fly-more-combo-dji-rc-n2-dji-turkiye-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/dji-air-3-fly-more-combo-dji-rc-n2-dji-turkiye-karacasulu-garantili"
+    },
+    {
+      "slug": "dji-mini-4-pro-fly-more-combo-plus-dji-rc-2-dji-turkiye-karacasulu-garantili",
+      "title": "DJI Mini 4 Pro Fly More Combo Plus (DJI RC 2) (DJI Türkiye Karacasulu Garantili)",
+      "brand": "DJI",
+      "price": "52.999,00 TL",
+      "oldPrice": "56.299,00 TL",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/016/image-1950_min.jpg?revision=1764829576",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/016/image-1950_min.jpg?revision=1764829576",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/016/image-1950-1_min.jpg?revision=1764829577"
+      ],
+      "href": "/urun/dji-mini-4-pro-fly-more-combo-plus-dji-rc-2-dji-turkiye-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/dji-mini-4-pro-fly-more-combo-plus-dji-rc-2-dji-turkiye-karacasulu-garantili"
+    }
+  ],
+  "totalProducts": 35,
+  "pagination": {
+    "currentPage": 2,
+    "totalPages": 2,
+    "nextPage": null,
+    "previousPage": 1
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/drone-1?tp=2",
+  "scrapedAt": "2026-12-23T17:29:42.010Z"
+}

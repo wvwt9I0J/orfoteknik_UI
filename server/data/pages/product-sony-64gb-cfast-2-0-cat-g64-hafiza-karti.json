@@ -1,0 +1,26 @@
+{
+  "kind": "product",
+  "slug": "sony-64gb-cfast-2-0-cat-g64-hafiza-karti",
+  "title": "Sony 64GB CFast 2.0 CAT-G64 Hafıza Kartı",
+  "price": "9.499,00 TL",
+  "oldPrice": "9.499,00 TL",
+  "brand": "Sony",
+  "description": [],
+  "specifications": [],
+  "categories": [
+    {
+      "slug": "cfast-kart",
+      "title": "CFast Kart",
+      "url": "https://www.orfoteknik.com/kategori/cfast-kart"
+    }
+  ],
+  "images": [
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/157/image-1950_min.webp?revision=1774350458",
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/157/image-1950-1_min.jpg?revision=1774350458",
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/157/image-1950.webp?revision=1774350458",
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/157/image-1950-1.jpg?revision=1774350458"
+  ],
+  "shipping": "2.000 TL ve Üzeri Alışverişlerde Ücretsiz Kargo - 17:00’a Kadar Olan Tüm Siparişleriniz Aynı Gün Kargoda",
+  "sourceUrl": "https://www.orfoteknik.com/urun/sony-64gb-cfast-2-0-cat-g64-hafiza-karti",
+  "scrapedAt": "2026-12-23T17:46:00.075Z"
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "category",
+  "slug": "uv-filtre",
+  "page": 1,
+  "title": "UV Filtre",
+  "description": "",
+  "products": [
+    {
+      "slug": "b-w-77mm-mrc-nano-master-uv-filtre",
+      "title": "B+W 77mm MRC Nano Master UV Filtre",
+      "brand": "B+W",
+      "price": "5.799,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/597/1-1_min.jpg?revision=1795256877",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/597/1-1_min.jpg?revision=1795256877",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/597/2-1_min.jpg?revision=1795256877"
+      ],
+      "href": "/urun/b-w-77mm-mrc-nano-master-uv-filtre",
+      "url": "https://www.orfoteknik.com/urun/b-w-77mm-mrc-nano-master-uv-filtre"
+    },
+    {
+      "slug": "b-w-67mm-uv-haze-010-f-pro-slim-filter",
+      "title": "B+W 67mm UV Haze 010 F-PRO Slim Filter",
+      "brand": "B+W",
+      "price": "3.899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/789/bw-67mm-uv-haze-010-f-pro-filter_min.jpg?revision=1772694345",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/789/bw-67mm-uv-haze-010-f-pro-filter_min.jpg?revision=1772694345"
+      ],
+      "href": "/urun/b-w-67mm-uv-haze-010-f-pro-slim-filter",
+      "url": "https://www.orfoteknik.com/urun/b-w-67mm-uv-haze-010-f-pro-slim-filter"
+    },
+    {
+      "slug": "emolux-77mm-uv-filtre",
+      "title": "Emolux 77mm UV Filtre",
+      "brand": "Emolux",
+      "price": "1.080,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/192/image-1950_min.jpg?revision=1781175967",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/192/image-1950_min.jpg?revision=1781175967"
+      ],
+      "href": "/urun/emolux-77mm-uv-filtre",
+      "url": "https://www.orfoteknik.com/urun/emolux-77mm-uv-filtre"
+    },
+    {
+      "slug": "emolux-82mm-uv-filtre",
+      "title": "Emolux 82mm UV Filtre",
+      "brand": "Emolux",
+      "price": "549,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/191/image-1950_min.webp?revision=1764829042",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/191/image-1950_min.webp?revision=1764829042"
+      ],
+      "href": "/urun/emolux-82mm-uv-filtre",
+      "url": "https://www.orfoteknik.com/urun/emolux-82mm-uv-filtre"
+    }
+  ],
+  "totalProducts": 4,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/uv-filtre",
+  "scrapedAt": "2026-12-23T17:30:13.923Z"
+}

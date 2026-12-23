@@ -1,0 +1,63 @@
+{
+  "kind": "category",
+  "slug": "flas-tetikleyici",
+  "page": 1,
+  "title": "Flaş Tetikleyici",
+  "description": "",
+  "products": [
+    {
+      "slug": "mcoplus-ft-203-canon-1-8000-flas-tetikleyici",
+      "title": "Mcoplus FT-203 Canon 1/8000 Flaş Tetikleyici",
+      "brand": "Mcoplus",
+      "price": "6.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/259/image-1950_min.jpg?revision=1764828818",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/259/image-1950_min.jpg?revision=1764828818",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/259/image-1950-1_min.jpg?revision=1764828818"
+      ],
+      "href": "/urun/mcoplus-ft-203-canon-1-8000-flas-tetikleyici",
+      "url": "https://www.orfoteknik.com/urun/mcoplus-ft-203-canon-1-8000-flas-tetikleyici"
+    },
+    {
+      "slug": "godox-rt-16-studyo-flas-tetikleyici",
+      "title": "Godox RT-16 Stüdyo Flaş Tetikleyici",
+      "brand": "Godox",
+      "price": "1.499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/286/image-1950_min.jpg?revision=1781508099",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/286/image-1950_min.jpg?revision=1781508099",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/286/image-1950-1_min.webp?revision=1781508099"
+      ],
+      "href": "/urun/godox-rt-16-studyo-flas-tetikleyici",
+      "url": "https://www.orfoteknik.com/urun/godox-rt-16-studyo-flas-tetikleyici"
+    },
+    {
+      "slug": "godox-dm-16-studyo-flas-tetikleyici",
+      "title": "Godox DM-16 Stüdyo Flaş Tetikleyici",
+      "brand": "Godox",
+      "price": "1.499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/222/image-1950_min.webp?revision=1781508105",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/222/image-1950_min.webp?revision=1781508105",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/222/image-1950-1_min.webp?revision=1781508105"
+      ],
+      "href": "/urun/godox-dm-16-studyo-flas-tetikleyici",
+      "url": "https://www.orfoteknik.com/urun/godox-dm-16-studyo-flas-tetikleyici"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/flas-tetikleyici",
+  "scrapedAt": "2026-12-23T17:30:19.175Z"
+}

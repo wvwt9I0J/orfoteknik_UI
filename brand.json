@@ -1,0 +1,43 @@
+{
+  "name": "Orfo Teknik",
+  "tagline": "Fotoğrafçılık Tutkunuzun Profesyonel Adresi",
+  "description": "Fotoğraf makineleri, lensler, filmler ve fotoğraf ekipmanları için Orfo Teknik e-ticaret kataloğu.",
+  "sourceUrl": "https://www.orfoteknik.com/",
+  "logo": {
+    "primary": "public/images/logo.png",
+    "alternates": [],
+    "notes": "Ana sayfa HTML'inden indirilen özgün logo."
+  },
+  "colors": [
+    { "role": "background", "hex": "#ffffff", "name": "Beyaz", "usage": "Sayfa zemini; kaynak body background" },
+    { "role": "surface", "hex": "#fafafa", "name": "Açık gri", "usage": "Görsel zeminleri; kaynak CSS #fafafa" },
+    { "role": "foreground", "hex": "#000000", "name": "Siyah", "usage": "Birincil metin; kaynak CSS" },
+    { "role": "muted", "hex": "#666666", "name": "Gri metin", "usage": "İkincil metin; kaynak CSS" },
+    { "role": "border", "hex": "#dee2e6", "name": "İnce çizgi", "usage": "Ayırıcılar; kaynak CSS" },
+    { "role": "accent", "hex": "#cf1e2f", "name": "Orfo kırmızısı", "usage": "Birincil aksan; kaynak theme.css" }
+  ],
+  "typography": {
+    "display": { "family": "Montserrat", "fallbacks": ["sans-serif"], "weights": [500, 600], "notes": "Kaynak theme.css @import" },
+    "body": { "family": "Montserrat", "fallbacks": ["sans-serif"], "weights": [400, 500, 600], "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" }
+  },
+  "voice": {
+    "adjectives": ["profesyonel", "fotoğraf odaklı", "doğrudan"],
+    "tone": "Kaynak site metinlerini koru; ürün ve kampanya iddialarını uydurma.",
+    "messagingPillars": ["Fotoğrafçılık tutkusu", "Profesyonel adres", "Fotoğraf ekipmanları"]
+  },
+  "imagery": {
+    "style": "Gerçek ürün ve kampanya fotoğrafları",
+    "subjects": ["Fotoğraf makineleri", "Lensler", "Filmler", "Fotoğraf aksesuarları"],
+    "treatment": "Görselleri kırpmadan, nötr zemin üzerinde göster.",
+    "samples": [
+      { "file": "public/images/hero-01.png", "kind": "hero", "caption": "Orfo Teknik slider görseli" },
+      { "file": "public/images/hero-02.png", "kind": "hero", "caption": "Orfo Teknik slider görseli" }
+    ]
+  },
+  "layout": {
+    "radius": "4px",
+    "borderWeight": "1px",
+    "spacing": "4px baseline grid",
+    "postureRules": ["İç içe kartlardan kaçın", "Gradient ve glow kullanma", "Gerçek fotoğrafları içerik momentleri olarak kullan"]
+  }
+}

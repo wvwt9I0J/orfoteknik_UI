@@ -1,0 +1,62 @@
+{
+  "kind": "category",
+  "slug": "fotograf-makinesi-aksesuarlari",
+  "page": 1,
+  "title": "Fotoğraf Makinesi Aksesuarları",
+  "description": "",
+  "products": [
+    {
+      "slug": "leofoto-a7m4-black-camera-cage",
+      "title": "Leofoto A7M4 Black Camera Cage",
+      "brand": "LEOFOTO",
+      "price": "3.712,50 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/006/202412191447585_min.jpg?revision=1766826178",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/006/202412191447585_min.jpg?revision=1766826178",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/006/202412191447571_min.jpg?revision=1766826178"
+      ],
+      "href": "/urun/leofoto-a7m4-black-camera-cage",
+      "url": "https://www.orfoteknik.com/urun/leofoto-a7m4-black-camera-cage"
+    },
+    {
+      "slug": "smallrig-4244-sony-a1-a7-a-9-fx-serisi-icin-dondurulebilir-yataydan-dikeye-montaj-plakasi-kiti",
+      "title": "SmallRig 4244 Sony A1 / A7 / A 9 / FX Serisi İçin Döndürülebilir Yataydan Dikeye Montaj Plakası Kiti",
+      "brand": "SmallRig",
+      "price": "4.049,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/379/image-1950_min.webp?revision=1764828375",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/379/image-1950_min.webp?revision=1764828375",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/379/image-1950-1_min.webp?revision=1764828376"
+      ],
+      "href": "/urun/smallrig-4244-sony-a1-a7-a-9-fx-serisi-icin-dondurulebilir-yataydan-dikeye-montaj-plakasi-kiti",
+      "url": "https://www.orfoteknik.com/urun/smallrig-4244-sony-a1-a7-a-9-fx-serisi-icin-dondurulebilir-yataydan-dikeye-montaj-plakasi-kiti"
+    },
+    {
+      "slug": "nikon-dslr-camera-strap",
+      "title": "Nikon DSLR Camera Strap",
+      "brand": "Nikon",
+      "price": "899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/265/image-1950_min.webp?revision=1764828799",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/265/image-1950_min.webp?revision=1764828799"
+      ],
+      "href": "/urun/nikon-dslr-camera-strap",
+      "url": "https://www.orfoteknik.com/urun/nikon-dslr-camera-strap"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/fotograf-makinesi-aksesuarlari",
+  "scrapedAt": "2026-12-23T17:30:07.153Z"
+}

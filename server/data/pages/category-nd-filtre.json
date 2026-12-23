@@ -1,0 +1,91 @@
+{
+  "kind": "category",
+  "slug": "nd-filtre",
+  "page": 1,
+  "title": "ND Filtre",
+  "description": "",
+  "products": [
+    {
+      "slug": "k-f-concept-95mm-nano-x-variable-nd2-400-1-ile-9-stop-filtre",
+      "title": "K&F Concept 95mm Nano-X Variable ND2-400 (1 ile 9 Stop) Filtre",
+      "brand": "K&F Concept",
+      "price": "10.549,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/601/k-f-concept-95mm-slim-nano-x-variable-fader-ndx-nd2-nd400-ultra-thin-hd-waterproof-anti-scratch-anti-reflection-green-coated-kf01-1905-degisken-nd-filtreler-kf-concept-kf-concept-kf0-1_min.jpg?revision=1795257140",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/601/k-f-concept-95mm-slim-nano-x-variable-fader-ndx-nd2-nd400-ultra-thin-hd-waterproof-anti-scratch-anti-reflection-green-coated-kf01-1905-degisken-nd-filtreler-kf-concept-kf-concept-kf0-1_min.jpg?revision=1795257140",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/601/k-f-concept-95mm-slim-nano-x-variable-fader-ndx-nd2-nd400-ultra-thin-hd-waterproof-anti-scratch-anti-reflection-green-coated-kf01-1905-degisken-nd-filtreler-kf-concept-kf-concept-kf0-1-1_min.jpg?revision=1795257141"
+      ],
+      "href": "/urun/k-f-concept-95mm-nano-x-variable-nd2-400-1-ile-9-stop-filtre",
+      "url": "https://www.orfoteknik.com/urun/k-f-concept-95mm-nano-x-variable-nd2-400-1-ile-9-stop-filtre"
+    },
+    {
+      "slug": "hoya-95mm-pro-nd8-3-stop-filtre",
+      "title": "Hoya 95mm Pro ND8 (3 Stop) Filtre",
+      "brand": "Hoya",
+      "price": "14.375,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/599/hoya-pro-nd8-3-1_min.png?revision=1795256350",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/599/hoya-pro-nd8-3-1_min.png?revision=1795256350"
+      ],
+      "href": "/urun/hoya-95mm-pro-nd8-3-stop-filtre",
+      "url": "https://www.orfoteknik.com/urun/hoya-95mm-pro-nd8-3-stop-filtre"
+    },
+    {
+      "slug": "b-w-67mm-xs-pro-nd-vario-mrc-nano-filtre",
+      "title": "B+W 67mm XS-Pro ND Vario MRC Nano Filtre",
+      "brand": "B+W",
+      "price": "14.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/598/1-1_min.jpg?revision=1795255976",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/598/1-1_min.jpg?revision=1795255976",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/598/2-1_min.jpg?revision=1795255977"
+      ],
+      "href": "/urun/b-w-67mm-xs-pro-nd-vario-mrc-nano-filtre",
+      "url": "https://www.orfoteknik.com/urun/b-w-67mm-xs-pro-nd-vario-mrc-nano-filtre"
+    },
+    {
+      "slug": "b-w-77mm-xs-pro-nd-vario-mrc-nano-filtre",
+      "title": "B+W 77mm XS-Pro ND Vario MRC Nano Filtre",
+      "brand": "B+W",
+      "price": "15.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/596/1-1_min.jpg?revision=1795255668",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/596/1-1_min.jpg?revision=1795255668",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/596/2-1_min.jpg?revision=1795255669"
+      ],
+      "href": "/urun/b-w-77mm-xs-pro-nd-vario-mrc-nano-filtre",
+      "url": "https://www.orfoteknik.com/urun/b-w-77mm-xs-pro-nd-vario-mrc-nano-filtre"
+    },
+    {
+      "slug": "b-w-77mm-nd3-0-1000x-110e-coated-filtre",
+      "title": "B+W 77mm ND3.0 1000X 110E Coated Filtre",
+      "brand": "B+W",
+      "price": "6.799,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/790/77mmnd_min.jpeg?revision=1772695022",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/790/77mmnd_min.jpeg?revision=1772695022"
+      ],
+      "href": "/urun/b-w-77mm-nd3-0-1000x-110e-coated-filtre",
+      "url": "https://www.orfoteknik.com/urun/b-w-77mm-nd3-0-1000x-110e-coated-filtre"
+    }
+  ],
+  "totalProducts": 5,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/nd-filtre",
+  "scrapedAt": "2026-12-23T17:30:17.454Z"
+}

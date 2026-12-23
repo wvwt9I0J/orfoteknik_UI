@@ -1,0 +1,47 @@
+{
+  "kind": "category",
+  "slug": "parasoley",
+  "page": 1,
+  "title": "Parasoley",
+  "description": "",
+  "products": [
+    {
+      "slug": "hlypro-hb-45-parasoley",
+      "title": "Hlypro HB-45 Parasoley",
+      "brand": "Hlypro",
+      "price": "499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/254/image-1950_min.webp?revision=1764828840",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/254/image-1950_min.webp?revision=1764828840"
+      ],
+      "href": "/urun/hlypro-hb-45-parasoley",
+      "url": "https://www.orfoteknik.com/urun/hlypro-hb-45-parasoley"
+    },
+    {
+      "slug": "nikon-hb-48-parasoley",
+      "title": "Nikon HB-48 Parasoley",
+      "brand": "Nikon",
+      "price": "999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/253/image-1950_min.webp?revision=1764828840",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/253/image-1950_min.webp?revision=1764828840",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/253/image-1950-1_min.webp?revision=1764828841"
+      ],
+      "href": "/urun/nikon-hb-48-parasoley",
+      "url": "https://www.orfoteknik.com/urun/nikon-hb-48-parasoley"
+    }
+  ],
+  "totalProducts": 2,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/parasoley",
+  "scrapedAt": "2026-12-23T17:30:12.228Z"
+}

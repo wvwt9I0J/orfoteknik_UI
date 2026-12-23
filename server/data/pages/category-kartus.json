@@ -1,0 +1,32 @@
+{
+  "kind": "category",
+  "slug": "kartus",
+  "page": 1,
+  "title": "Kartuş",
+  "description": "",
+  "products": [
+    {
+      "slug": "epson-t0481-siyah-orjinal-kartus",
+      "title": "Epson T0481 Siyah Orjinal Kartuş",
+      "brand": "Epson",
+      "price": "3.599,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/620/epson-t0481-c13t04814020-siyah-orjinal-kartus-16657-96-b-1_min.jpg?revision=1796300522",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/620/epson-t0481-c13t04814020-siyah-orjinal-kartus-16657-96-b-1_min.jpg?revision=1796300522"
+      ],
+      "href": "/urun/epson-t0481-siyah-orjinal-kartus",
+      "url": "https://www.orfoteknik.com/urun/epson-t0481-siyah-orjinal-kartus"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/kartus",
+  "scrapedAt": "2026-12-23T17:33:02.882Z"
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "category",
+  "slug": "termal-kagit",
+  "page": 1,
+  "title": "Termal Kağıt",
+  "description": "",
+  "products": [
+    {
+      "slug": "kodak-kit-7000-6r-termal-kagit",
+      "title": "Kodak Kit 7000/6R Termal Kağıt",
+      "brand": "Kodak",
+      "price": "6.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/109/image-1950_min.webp?revision=1775029920",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/109/image-1950_min.webp?revision=1775029920",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/109/image-1950-1_min.webp?revision=1775029920"
+      ],
+      "href": "/urun/kodak-kit-7000-6r-termal-kagit",
+      "url": "https://www.orfoteknik.com/urun/kodak-kit-7000-6r-termal-kagit"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/termal-kagit",
+  "scrapedAt": "2026-12-23T17:32:59.716Z"
+}

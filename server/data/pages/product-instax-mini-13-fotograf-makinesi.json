@@ -1,0 +1,27 @@
+{
+  "kind": "product",
+  "slug": "instax-mini-13-fotograf-makinesi",
+  "title": "Instax Mini 13 Fotoğraf Makinesi",
+  "price": "5.999,00 TL",
+  "oldPrice": "5.999,00 TL",
+  "brand": "Fujifilm",
+  "description": [],
+  "specifications": [],
+  "categories": [
+    {
+      "slug": "instax-fotograf-makinesi",
+      "title": "Instax Fotoğraf Makinesi",
+      "url": "https://www.orfoteknik.com/kategori/instax-fotograf-makinesi"
+    }
+  ],
+  "images": [
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/432/68b3a305-7cf4-449c-b7b2-f4fb29577dd8-68b3a305-7cf4-449c-b7b2-f4fb29577dd8.webp?revision=1797887838",
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/432/04d9a274-3bd5-47cf-b81b-4efc34ae0843-04d9a274-3bd5-47cf-b81b-4efc34ae0843.webp?revision=1797887838",
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/432/d38cc1c2-fa81-4842-98a2-a57e1faa7b63-d38cc1c2-fa81-4842-98a2-a57e1faa7b63.webp?revision=1797887838",
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/432/e718fd57-566c-4595-b28f-8854bf2a437f-e718fd57-566c-4595-b28f-8854bf2a437f.webp?revision=1797887838",
+    "https://www.orfoteknik.com/idea/rq/53/myassets/products/432/b4d22d48-6013-4e64-8ce0-7a5ae5c94039-b4d22d48-6013-4e64-8ce0-7a5ae5c94039.webp?revision=1797887838"
+  ],
+  "shipping": "2.000 TL ve Üzeri Alışverişlerde Ücretsiz Kargo - 17:00’a Kadar Olan Tüm Siparişleriniz Aynı Gün Kargoda",
+  "sourceUrl": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi",
+  "scrapedAt": "2026-12-22T12:53:10.318Z"
+}

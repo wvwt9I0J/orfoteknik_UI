@@ -1,0 +1,60 @@
+{
+  "kind": "category",
+  "slug": "inkjet-kagit",
+  "page": 1,
+  "title": "Inkjet Kağıt",
+  "description": "",
+  "products": [
+    {
+      "slug": "fujifilm-elegance-10x15-parlak-fotograf-kagidi",
+      "title": "Fujifilm Elegance 10x15 Parlak Fotoğraf Kağıdı",
+      "brand": "Fujifilm",
+      "price": "399,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/015/image-1950_min.webp?revision=1764829580",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/015/image-1950_min.webp?revision=1764829580"
+      ],
+      "href": "/urun/fujifilm-elegance-10x15-parlak-fotograf-kagidi",
+      "url": "https://www.orfoteknik.com/urun/fujifilm-elegance-10x15-parlak-fotograf-kagidi"
+    },
+    {
+      "slug": "kodak-260gr-10x15cm-ultra-premium-parlak-inkjet-fotograf-kagidi",
+      "title": "Kodak 260gr 10x15cm Ultra Premium Parlak Inkjet Fotoğraf Kağıdı",
+      "brand": "Kodak",
+      "price": "399,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/013/image-1950_min.jpg?revision=1764829590",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/013/image-1950_min.jpg?revision=1764829590"
+      ],
+      "href": "/urun/kodak-260gr-10x15cm-ultra-premium-parlak-inkjet-fotograf-kagidi",
+      "url": "https://www.orfoteknik.com/urun/kodak-260gr-10x15cm-ultra-premium-parlak-inkjet-fotograf-kagidi"
+    },
+    {
+      "slug": "kodak-260gr-15x21cm-ultra-premium-parlak-inkjet-fotograf-kagidi",
+      "title": "Kodak 260gr 15x21cm Ultra Premium Parlak Inkjet Fotoğraf Kağıdı",
+      "brand": "",
+      "price": "549,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/080/image-1950_min.jpg?revision=1764829338",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/080/image-1950_min.jpg?revision=1764829338"
+      ],
+      "href": "/urun/kodak-260gr-15x21cm-ultra-premium-parlak-inkjet-fotograf-kagidi",
+      "url": "https://www.orfoteknik.com/urun/kodak-260gr-15x21cm-ultra-premium-parlak-inkjet-fotograf-kagidi"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/inkjet-kagit",
+  "scrapedAt": "2026-12-23T17:32:56.618Z"
+}

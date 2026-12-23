@@ -1,0 +1,3702 @@
+{
+  "name": "Orfo Teknik",
+  "tagline": "Fotoğrafçılık Tutkunuzun Profesyonel Adresi",
+  "sourceUrl": "https://www.orfoteknik.com/",
+  "logo": "/images/logo.png",
+  "hero": [
+    {
+      "image": "/images/hero-01.png",
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi?AppLanguageCode=tr",
+      "slug": "instax-mini-13-fotograf-makinesi",
+      "alt": "Instax Mini 13",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_1.png?revision=8.4.4.4-6-1796985267",
+      "width": 1920,
+      "height": 618,
+      "srcSet": "/images/optimized/hero-01-160.webp 160w, /images/optimized/hero-01-320.webp 320w, /images/optimized/hero-01-480.webp 480w, /images/optimized/hero-01-800.webp 800w, /images/optimized/hero-01-1200.webp 1200w, /images/optimized/hero-01-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Instax Mini 13",
+      "caption": "Otomatik pozlama ve 10 saniyelik zamanlayıcı ile şipşak fotoğraf makinesi"
+    },
+    {
+      "image": "/images/hero-02.png",
+      "href": "https://www.orfoteknik.com/urun/instax-mini-evo-fotograf-makinesi-gentle-rose-20-li-film-ve-canta-set",
+      "slug": "instax-mini-evo-fotograf-makinesi-gentle-rose-20-li-film-ve-canta-set",
+      "alt": "Instax Mini Evo Gentle Rose Set",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_2.png?revision=8.4.4.4-6-1796985267",
+      "width": 1408,
+      "height": 500,
+      "srcSet": "/images/optimized/hero-02-160.webp 160w, /images/optimized/hero-02-320.webp 320w, /images/optimized/hero-02-480.webp 480w, /images/optimized/hero-02-800.webp 800w, /images/optimized/hero-02-1200.webp 1200w, /images/optimized/hero-02-1408.webp 1408w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Instax Mini Evo Gentle Rose Set",
+      "caption": "Hibrit anlık fotoğraf makinesi, 20’li film ve taşıma çantası"
+    },
+    {
+      "image": "/images/hero-03.jpg",
+      "href": "https://www.orfoteknik.com/urun/dji-osmo-pocket-4-creator-combo",
+      "slug": "dji-osmo-pocket-4-creator-combo",
+      "alt": "DJI Osmo Pocket 4 Creator Combo",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_3.jpg?revision=8.4.4.4-6-1796985267",
+      "width": 1920,
+      "height": 618,
+      "srcSet": "/images/optimized/hero-03-160.webp 160w, /images/optimized/hero-03-320.webp 320w, /images/optimized/hero-03-480.webp 480w, /images/optimized/hero-03-800.webp 800w, /images/optimized/hero-03-1200.webp 1200w, /images/optimized/hero-03-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "DJI Osmo Pocket 4 Creator Combo",
+      "caption": "1 inç CMOS sensör, 4K/240fps, 3 eksenli gimbal stabilizasyon"
+    },
+    {
+      "image": "/images/hero-04.png",
+      "href": "https://www.orfoteknik.com/urun/instax-wide-400?AppLanguageCode=tr",
+      "slug": "instax-wide-400",
+      "alt": "Instax Wide 400",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_4.png?revision=8.4.4.4-6-1796985267",
+      "width": 1920,
+      "height": 618,
+      "srcSet": "/images/optimized/hero-04-160.webp 160w, /images/optimized/hero-04-320.webp 320w, /images/optimized/hero-04-480.webp 480w, /images/optimized/hero-04-800.webp 800w, /images/optimized/hero-04-1200.webp 1200w, /images/optimized/hero-04-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Instax Wide 400",
+      "caption": "Geniş format anlık baskı fotoğraf makinesi"
+    },
+    {
+      "image": "/images/hero-05.png",
+      "href": "https://www.orfoteknik.com/urun/nikon-z8-fotograf-makinesi-body-karfo-karacasulu-garantili",
+      "slug": "nikon-z8-fotograf-makinesi-body-karfo-karacasulu-garantili",
+      "alt": "Nikon Z8 Full-Frame Body",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_5.png?revision=8.4.4.4-6-1796985267",
+      "width": 2816,
+      "height": 1000,
+      "srcSet": "/images/optimized/hero-05-160.webp 160w, /images/optimized/hero-05-320.webp 320w, /images/optimized/hero-05-480.webp 480w, /images/optimized/hero-05-800.webp 800w, /images/optimized/hero-05-1200.webp 1200w, /images/optimized/hero-05-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Nikon Z8 Full-Frame Body",
+      "caption": "Karfo Karacasulu garantili profesyonel aynasız gövde"
+    },
+    {
+      "image": "/images/hero-06.png",
+      "href": "https://www.orfoteknik.com/urun/instax-mini-liplay-fotograf-makinesi-matcha-green",
+      "slug": "instax-mini-liplay-fotograf-makinesi-matcha-green",
+      "alt": "Instax Mini LiPlay Matcha Green",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_6.png?revision=8.4.4.4-6-1796985267",
+      "width": 1920,
+      "height": 618,
+      "srcSet": "/images/optimized/hero-06-160.webp 160w, /images/optimized/hero-06-320.webp 320w, /images/optimized/hero-06-480.webp 480w, /images/optimized/hero-06-800.webp 800w, /images/optimized/hero-06-1200.webp 1200w, /images/optimized/hero-06-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Instax Mini LiPlay Matcha Green",
+      "caption": "Ses kayıtlı hibrit anlık fotoğraf makinesi ve yazıcı"
+    },
+    {
+      "image": "/images/hero-07.webp",
+      "href": "https://www.orfoteknik.com/arama/DJI%20Mini%205%20Pro",
+      "slug": "DJI%20Mini%205%20Pro",
+      "alt": "DJI Mini 5 Pro",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_7.webp?revision=8.4.4.4-6-1796985267",
+      "width": 1319,
+      "height": 500,
+      "srcSet": "/images/optimized/hero-07-160.webp 160w, /images/optimized/hero-07-320.webp 320w, /images/optimized/hero-07-480.webp 480w, /images/optimized/hero-07-800.webp 800w, /images/optimized/hero-07-1200.webp 1200w, /images/optimized/hero-07-1319.webp 1319w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "DJI Mini 5 Pro",
+      "caption": "1 inç CMOS sensör, 4K/60fps HDR ve 360° aktif takip"
+    },
+    {
+      "image": "/images/hero-08.png",
+      "href": "https://www.orfoteknik.com/urun/instax-mini-evo-fotograf-makinesi-kahverengi",
+      "slug": "instax-mini-evo-fotograf-makinesi-kahverengi",
+      "alt": "Instax Mini Evo Kahverengi",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_8.png?revision=8.4.4.4-6-1796985267",
+      "width": 1408,
+      "height": 500,
+      "srcSet": "/images/optimized/hero-08-160.webp 160w, /images/optimized/hero-08-320.webp 320w, /images/optimized/hero-08-480.webp 480w, /images/optimized/hero-08-800.webp 800w, /images/optimized/hero-08-1200.webp 1200w, /images/optimized/hero-08-1408.webp 1408w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Instax Mini Evo Kahverengi",
+      "caption": "10 lens ve 10 film efektli klasik hibrit gövde"
+    },
+    {
+      "image": "/images/hero-09.webp",
+      "href": "https://www.orfoteknik.com/urun/dji-mic-3-2-tx-1-rx-dji-turkiye-karacasulu-garantili",
+      "slug": "dji-mic-3-2-tx-1-rx-dji-turkiye-karacasulu-garantili",
+      "alt": "DJI Mic 3 (2 TX + 1 RX)",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_9.webp?revision=8.4.4.4-6-1796985267",
+      "width": 1587,
+      "height": 500,
+      "srcSet": "/images/optimized/hero-09-160.webp 160w, /images/optimized/hero-09-320.webp 320w, /images/optimized/hero-09-480.webp 480w, /images/optimized/hero-09-800.webp 800w, /images/optimized/hero-09-1200.webp 1200w, /images/optimized/hero-09-1587.webp 1587w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "DJI Mic 3 (2 TX + 1 RX)",
+      "caption": "DJI Türkiye Karacasulu garantili kablosuz mikrofon sistemi"
+    },
+    {
+      "image": "/images/hero-10.png",
+      "href": "https://www.orfoteknik.com/urun/instax-wide-evo-siyah-fotograf-makinesi",
+      "slug": "instax-wide-evo-siyah-fotograf-makinesi",
+      "alt": "Instax Wide Evo Siyah",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_10.png?revision=8.4.4.4-6-1796985267",
+      "width": 1408,
+      "height": 500,
+      "srcSet": "/images/optimized/hero-10-160.webp 160w, /images/optimized/hero-10-320.webp 320w, /images/optimized/hero-10-480.webp 480w, /images/optimized/hero-10-800.webp 800w, /images/optimized/hero-10-1200.webp 1200w, /images/optimized/hero-10-1408.webp 1408w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Instax Wide Evo Siyah",
+      "caption": "Geniş format hibrit fotoğraf makinesi"
+    },
+    {
+      "image": "/images/hero-11.png",
+      "href": "https://www.orfoteknik.com/kategori/nikon-2026-kis-geri-odeme-kampanyasi",
+      "slug": "nikon-2026-kis-geri-odeme-kampanyasi",
+      "alt": "Nikon Kış Geri Ödeme Kampanyası",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_11.png?revision=8.4.4.4-6-1796985267",
+      "width": 1920,
+      "height": 618,
+      "srcSet": "/images/optimized/hero-11-160.webp 160w, /images/optimized/hero-11-320.webp 320w, /images/optimized/hero-11-480.webp 480w, /images/optimized/hero-11-800.webp 800w, /images/optimized/hero-11-1200.webp 1200w, /images/optimized/hero-11-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Nikon Kış Geri Ödeme Kampanyası",
+      "caption": "Seçili Nikon gövde ve Nikkor Z objektiflerde kampanya"
+    },
+    {
+      "image": "/images/hero-12.png",
+      "href": "https://www.orfoteknik.com/urun/instax-mini-liplay-plus-hybrid-fotograf-makinesi-midnight-blue-1",
+      "slug": "instax-mini-liplay-plus-hybrid-fotograf-makinesi-midnight-blue-1",
+      "alt": "Instax Mini LiPlay+ Midnight Blue",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_12.png?revision=8.4.4.4-6-1796985267",
+      "width": 1920,
+      "height": 618,
+      "srcSet": "/images/optimized/hero-12-160.webp 160w, /images/optimized/hero-12-320.webp 320w, /images/optimized/hero-12-480.webp 480w, /images/optimized/hero-12-800.webp 800w, /images/optimized/hero-12-1200.webp 1200w, /images/optimized/hero-12-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Instax Mini LiPlay+ Midnight Blue",
+      "caption": "Hibrit anlık fotoğraf makinesi"
+    },
+    {
+      "image": "/images/hero-13.webp",
+      "href": "https://www.orfoteknik.com/urun/yashica-x-peanuts-funtastic-anahtarlik-kamera?AppLanguageCode=tr",
+      "slug": "yashica-x-peanuts-funtastic-anahtarlik-kamera",
+      "alt": "Yashica × Peanuts Funtastic",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/entry_slider_image_13.webp?revision=8.4.4.4-6-1796985267",
+      "width": 1920,
+      "height": 800,
+      "srcSet": "/images/optimized/hero-13-160.webp 160w, /images/optimized/hero-13-320.webp 320w, /images/optimized/hero-13-480.webp 480w, /images/optimized/hero-13-800.webp 800w, /images/optimized/hero-13-1200.webp 1200w, /images/optimized/hero-13-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 58vw",
+      "label": "Yashica × Peanuts Funtastic",
+      "caption": "Ultra kompakt anahtarlık dijital kamera"
+    }
+  ],
+  "featuredProducts": [
+    {
+      "slug": "sjcam-s10-4k-cep-tipi-aksiyon-kamerasi-siyah",
+      "title": "SJCAM S10 4K Cep Tipi Aksiyon Kamerası Siyah",
+      "brand": "SJCAM",
+      "price": "11.999,00 TL",
+      "oldPrice": "14.999,00 TL",
+      "discount": "%20",
+      "image": "/images/products/product-ebc9617747-800.webp",
+      "images": [
+        "/images/products/product-ebc9617747-800.webp",
+        "/images/products/product-a66b544bb1-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/sjcam-s10-4k-cep-tipi-aksiyon-kamerasi-siyah",
+      "url": "https://www.orfoteknik.com/urun/sjcam-s10-4k-cep-tipi-aksiyon-kamerasi-siyah",
+      "imageSrcSet": "/images/products/product-ebc9617747-480.webp 480w, /images/products/product-ebc9617747-800.webp 800w, /images/products/product-ebc9617747-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+      "title": "Sony A7 V Body Full Frame Aynasız Fotoğraf Makinesi (Sony Eurasia Garantili)",
+      "brand": "Sony",
+      "price": "125.890,00 TL",
+      "oldPrice": "127.999,00 TL",
+      "discount": "%2",
+      "image": "/images/products/product-99e1eece88-500.webp",
+      "images": [
+        "/images/products/product-99e1eece88-500.webp",
+        "/images/products/product-d3a88415a8-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+      "imageSrcSet": "/images/products/product-99e1eece88-480.webp 480w, /images/products/product-99e1eece88-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "canon-powershot-g7x-mark-iii-dijital-fotograf-makinesi-siyah",
+      "title": "Canon PowerShot G7X Mark III Dijital Fotoğraf Makinesi (Siyah) (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "71.999,00 TL",
+      "oldPrice": "73.999,00 TL",
+      "discount": "%3",
+      "image": "/images/products/product-774d627043-500.webp",
+      "images": [
+        "/images/products/product-774d627043-500.webp",
+        "/images/products/product-3ab7e6b130-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/canon-powershot-g7x-mark-iii-dijital-fotograf-makinesi-siyah",
+      "url": "https://www.orfoteknik.com/urun/canon-powershot-g7x-mark-iii-dijital-fotograf-makinesi-siyah",
+      "imageSrcSet": "/images/products/product-774d627043-480.webp 480w, /images/products/product-774d627043-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+      "title": "Kodak Charmera Milenyum Anahtarlık Dijital Fotoğraf Makinesi",
+      "brand": "Kodak",
+      "price": "2.995,00 TL",
+      "oldPrice": "3.999,00 TL",
+      "discount": "%25",
+      "image": "/images/products/product-86de4fd71f-596.webp",
+      "images": [
+        "/images/products/product-86de4fd71f-596.webp",
+        "/images/products/product-5f03fa523d-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+      "imageSrcSet": "/images/products/product-86de4fd71f-480.webp 480w, /images/products/product-86de4fd71f-596.webp 596w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 596,
+      "imageHeight": 596
+    },
+    {
+      "slug": "nikon-nikkor-z-24-50mm-f-4-6-3-lens",
+      "title": "Nikon Nikkor Z 24-50mm f/4-6.3 Lens",
+      "brand": "Nikon",
+      "price": "22.349,00 TL",
+      "oldPrice": "24.499,00 TL",
+      "discount": "%9",
+      "image": "/images/products/product-6f684feda7-700.webp",
+      "images": [
+        "/images/products/product-6f684feda7-700.webp",
+        "/images/products/product-5e307e7760-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/nikon-nikkor-z-24-50mm-f-4-6-3-lens",
+      "url": "https://www.orfoteknik.com/urun/nikon-nikkor-z-24-50mm-f-4-6-3-lens",
+      "imageSrcSet": "/images/products/product-6f684feda7-480.webp 480w, /images/products/product-6f684feda7-700.webp 700w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 700,
+      "imageHeight": 700
+    },
+    {
+      "slug": "kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+      "title": "Kodak Funsaver Yılbaşı Özel Seri Flaşlı 39 Poz (Tek Kullanımlık) Analog Fotoğraf Makinesi",
+      "brand": "Kodak",
+      "price": "1.599,00 TL",
+      "oldPrice": "1.999,00 TL",
+      "discount": "%20",
+      "image": "/images/products/product-1df8a4b96a-720.webp",
+      "images": [
+        "/images/products/product-1df8a4b96a-720.webp",
+        "/images/products/product-b69f71cda2-720.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/urun/kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+      "imageSrcSet": "/images/products/product-1df8a4b96a-480.webp 480w, /images/products/product-1df8a4b96a-720.webp 720w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 720,
+      "imageHeight": 960
+    },
+    {
+      "slug": "sjcam-m4-kablosuz-mikrofon-sj30-ve-sj6-ultra-modeli-ile-uyumlu",
+      "title": "Sjcam M4 Kablosuz Mikrofon SJ30 ve SJ6 Ultra Modeli İle Uyumlu",
+      "brand": "SJCAM",
+      "price": "1.100,00 TL",
+      "oldPrice": "1.199,00 TL",
+      "discount": "%8",
+      "image": "/images/products/product-bfdacda6f7-800.webp",
+      "images": [
+        "/images/products/product-bfdacda6f7-800.webp",
+        "/images/products/product-ad563695d8-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/sjcam-m4-kablosuz-mikrofon-sj30-ve-sj6-ultra-modeli-ile-uyumlu",
+      "url": "https://www.orfoteknik.com/urun/sjcam-m4-kablosuz-mikrofon-sj30-ve-sj6-ultra-modeli-ile-uyumlu",
+      "imageSrcSet": "/images/products/product-bfdacda6f7-480.webp 480w, /images/products/product-bfdacda6f7-800.webp 800w, /images/products/product-bfdacda6f7-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+      "title": "Canon Speedlite EL-1 (Sürüm 2) E-TTL II Flaş",
+      "brand": "Canon",
+      "price": "65.449,00 TL",
+      "oldPrice": "72.000,00 TL",
+      "discount": "%9",
+      "image": "/images/products/product-98202137b5-500.webp",
+      "images": [
+        "/images/products/product-98202137b5-500.webp",
+        "/images/products/product-32e4a7d60e-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+      "url": "https://www.orfoteknik.com/urun/canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+      "imageSrcSet": "/images/products/product-98202137b5-480.webp 480w, /images/products/product-98202137b5-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "nikon-z-24-200mm-f-4-6-3-vr-lens",
+      "title": "Nikon Z 24-200mm f/4-6.3 VR Lens",
+      "brand": "Nikon",
+      "price": "49.836,00 TL",
+      "oldPrice": "55.373,00 TL",
+      "discount": "%10",
+      "image": "/images/products/product-c2b8256ea7-474.webp",
+      "images": [
+        "/images/products/product-c2b8256ea7-474.webp",
+        "/images/products/product-d8f73e695c-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/nikon-z-24-200mm-f-4-6-3-vr-lens",
+      "url": "https://www.orfoteknik.com/urun/nikon-z-24-200mm-f-4-6-3-vr-lens",
+      "imageSrcSet": "/images/products/product-c2b8256ea7-474.webp 474w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 474,
+      "imageHeight": 549
+    },
+    {
+      "slug": "sony-a7-iv-body-33mp-full-frame-aynasiz-fotograf-makinesi",
+      "title": "Sony A7 IV Body Full Frame Aynasız Fotoğraf Makinesi (Sony Eurasia Garantili)",
+      "brand": "Sony",
+      "price": "89.899,00 TL",
+      "oldPrice": "102.499,00 TL",
+      "discount": "%12",
+      "image": "/images/products/product-0a100ec6a0-500.webp",
+      "images": [
+        "/images/products/product-0a100ec6a0-500.webp",
+        "/images/products/product-b08652922c-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/sony-a7-iv-body-33mp-full-frame-aynasiz-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/urun/sony-a7-iv-body-33mp-full-frame-aynasiz-fotograf-makinesi",
+      "imageSrcSet": "/images/products/product-0a100ec6a0-480.webp 480w, /images/products/product-0a100ec6a0-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "manfrotto-mk290dua3-3w-hareketli-orta-borulu-tripod-ve-3yonlu-baslikli-kit",
+      "title": "Manfrotto MK290DUA3-3W Hareketli Orta Borulu Tripod ve 3yönlü Başlıklı Kit",
+      "brand": "Manfrotto",
+      "price": "10.799,00 TL",
+      "oldPrice": "13.999,00 TL",
+      "discount": "%23",
+      "image": "/images/products/product-2a53924ff1-800.webp",
+      "images": [
+        "/images/products/product-2a53924ff1-800.webp",
+        "/images/products/product-930a68e98d-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/manfrotto-mk290dua3-3w-hareketli-orta-borulu-tripod-ve-3yonlu-baslikli-kit",
+      "url": "https://www.orfoteknik.com/urun/manfrotto-mk290dua3-3w-hareketli-orta-borulu-tripod-ve-3yonlu-baslikli-kit",
+      "imageSrcSet": "/images/products/product-2a53924ff1-480.webp 480w, /images/products/product-2a53924ff1-800.webp 800w, /images/products/product-2a53924ff1-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "canon-rf-24-105mm-f2-8l-is-usm-z-lens-canon-eurasia-garantili",
+      "title": "Canon RF 24-105MM F2.8L IS USM Z Lens (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "184.900,00 TL",
+      "oldPrice": "195.000,00 TL",
+      "discount": "%5",
+      "image": "/images/products/product-824a87df05-500.webp",
+      "images": [
+        "/images/products/product-824a87df05-500.webp",
+        "/images/products/product-7b187616dd-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/canon-rf-24-105mm-f2-8l-is-usm-z-lens-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-rf-24-105mm-f2-8l-is-usm-z-lens-canon-eurasia-garantili",
+      "imageSrcSet": "/images/products/product-824a87df05-480.webp 480w, /images/products/product-824a87df05-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "canon-rf-100mm-f-2-8l-macro-is-usm-lens-canon-eurasia-garantili",
+      "title": "Canon RF 100mm f/2.8L Macro IS USM Lens (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "72.900,00 TL",
+      "oldPrice": "77.000,00 TL",
+      "discount": "%5",
+      "image": "/images/products/product-276b9870f6-800.webp",
+      "images": [
+        "/images/products/product-276b9870f6-800.webp",
+        "/images/products/product-cb9df0ef16-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/canon-rf-100mm-f-2-8l-macro-is-usm-lens-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-rf-100mm-f-2-8l-macro-is-usm-lens-canon-eurasia-garantili",
+      "imageSrcSet": "/images/products/product-276b9870f6-480.webp 480w, /images/products/product-276b9870f6-800.webp 800w, /images/products/product-276b9870f6-900.webp 900w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 900,
+      "imageHeight": 900
+    },
+    {
+      "slug": "canon-eos-r10-18-150mm-is-stm-lens-kit-canon-eurasia-garantili",
+      "title": "Canon EOS R10 + 18-150mm IS STM Lens Kit (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "79.999,00 TL",
+      "oldPrice": "86.000,00 TL",
+      "discount": "%7",
+      "image": "/images/products/product-5056cc34ae-500.webp",
+      "images": [
+        "/images/products/product-5056cc34ae-500.webp",
+        "/images/products/product-ecc05cc97e-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/canon-eos-r10-18-150mm-is-stm-lens-kit-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-eos-r10-18-150mm-is-stm-lens-kit-canon-eurasia-garantili",
+      "imageSrcSet": "/images/products/product-5056cc34ae-480.webp 480w, /images/products/product-5056cc34ae-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit-canon-eurasia-garantili",
+      "title": "Canon EOS R8 + RF 24-50mm f/4.5-6.3 IS STM Lens Kit (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "106.399,00 TL",
+      "oldPrice": "112.000,00 TL",
+      "discount": "%5",
+      "image": "/images/products/product-d0bbac7c94-500.webp",
+      "images": [
+        "/images/products/product-d0bbac7c94-500.webp",
+        "/images/products/product-b50db641ea-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit-canon-eurasia-garantili",
+      "imageSrcSet": "/images/products/product-d0bbac7c94-480.webp 480w, /images/products/product-d0bbac7c94-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "canon-lc-e19-batarya-sarj-cihazi-canon-eurasia-garantili",
+      "title": "Canon LC-E19 Batarya Şarj Cihazı (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "18.299,00 TL",
+      "oldPrice": "20.000,00 TL",
+      "discount": "%9",
+      "image": "/images/products/product-67daf464a4-700.webp",
+      "images": [
+        "/images/products/product-67daf464a4-700.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/canon-lc-e19-batarya-sarj-cihazi-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-lc-e19-batarya-sarj-cihazi-canon-eurasia-garantili",
+      "imageSrcSet": "/images/products/product-67daf464a4-480.webp 480w, /images/products/product-67daf464a4-700.webp 700w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 700,
+      "imageHeight": 700
+    },
+    {
+      "slug": "nikon-af-s-17-55mm-f-2-8g-if-ed-dx-zoom-lens-karfo-karacasulu-garantili",
+      "title": "Nikon AF-S 17-55mm f/2.8G IF-ED DX Zoom Lens (Karfo Karacasulu Garantili)",
+      "brand": "Nikon",
+      "price": "49.999,00 TL",
+      "oldPrice": "77.999,00 TL",
+      "discount": "%36",
+      "image": "/images/products/product-106d6cdf47-800.webp",
+      "images": [
+        "/images/products/product-106d6cdf47-800.webp",
+        "/images/products/product-a3ce70bffd-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/nikon-af-s-17-55mm-f-2-8g-if-ed-dx-zoom-lens-karfo-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/nikon-af-s-17-55mm-f-2-8g-if-ed-dx-zoom-lens-karfo-karacasulu-garantili",
+      "imageSrcSet": "/images/products/product-106d6cdf47-480.webp 480w, /images/products/product-106d6cdf47-800.webp 800w, /images/products/product-106d6cdf47-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "nikon-z-24-70mm-f-2-8-s-lens-karfo-karacasulu-garantili",
+      "title": "Nikon Z 24-70mm f/2.8 S Lens (Karfo Karacasulu Garantili)",
+      "brand": "Nikon",
+      "price": "121.820,00 TL",
+      "oldPrice": "135.356,00 TL",
+      "discount": "%10",
+      "image": "/images/products/product-3443a8b778-500.webp",
+      "images": [
+        "/images/products/product-3443a8b778-500.webp",
+        "/images/products/product-ee746ae0f1-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/nikon-z-24-70mm-f-2-8-s-lens-karfo-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/nikon-z-24-70mm-f-2-8-s-lens-karfo-karacasulu-garantili",
+      "imageSrcSet": "/images/products/product-3443a8b778-480.webp 480w, /images/products/product-3443a8b778-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "nikon-sb-5000-flas-karfo-karacasulu-garantili",
+      "title": "Nikon SB-5000 Flaş (Karfo Karacasulu Garantili)",
+      "brand": "Nikon",
+      "price": "33.999,00 TL",
+      "oldPrice": "37.999,00 TL",
+      "discount": "%11",
+      "image": "/images/products/product-c0fca024a4-500.webp",
+      "images": [
+        "/images/products/product-c0fca024a4-500.webp",
+        "/images/products/product-1327a40aab-500.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/nikon-sb-5000-flas-karfo-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/nikon-sb-5000-flas-karfo-karacasulu-garantili",
+      "imageSrcSet": "/images/products/product-c0fca024a4-480.webp 480w, /images/products/product-c0fca024a4-500.webp 500w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 500,
+      "imageHeight": 500
+    },
+    {
+      "slug": "nikon-z30-vlogger-kit-karfo-karacasulu-garantili",
+      "title": "Nikon Z30 Vlogger Kit (Karfo Karacasulu Garantili)",
+      "brand": "Nikon",
+      "price": "46.499,00 TL",
+      "oldPrice": "58.999,00 TL",
+      "discount": "%21",
+      "image": "/images/products/product-6645e050bc-800.webp",
+      "images": [
+        "/images/products/product-6645e050bc-800.webp",
+        "/images/products/product-71c89d0196-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/nikon-z30-vlogger-kit-karfo-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/nikon-z30-vlogger-kit-karfo-karacasulu-garantili",
+      "imageSrcSet": "/images/products/product-6645e050bc-480.webp 480w, /images/products/product-6645e050bc-800.webp 800w, /images/products/product-6645e050bc-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 614
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-yesil-ve-20-li-film-set",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Yeşil ve 20'li Film Set",
+      "brand": "Fujifilm",
+      "price": "6.899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-a2767f424e-800.webp",
+      "images": [
+        "/images/products/product-a2767f424e-800.webp",
+        "/images/products/product-d5e342bb7f-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-ve-20-li-film-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-ve-20-li-film-set",
+      "imageSrcSet": "/images/products/product-a2767f424e-480.webp 480w, /images/products/product-a2767f424e-800.webp 800w, /images/products/product-a2767f424e-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-mavi-ve-20-li-film-set",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Mavi ve 20'li Film Set",
+      "brand": "Fujifilm",
+      "price": "7.099,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-51f3081cc8-800.webp",
+      "images": [
+        "/images/products/product-51f3081cc8-800.webp",
+        "/images/products/product-66a7f6af9f-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-ve-20-li-film-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-ve-20-li-film-set",
+      "imageSrcSet": "/images/products/product-51f3081cc8-480.webp 480w, /images/products/product-51f3081cc8-800.webp 800w, /images/products/product-51f3081cc8-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-beyaz-ve-20-li-film-set",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Beyaz ve 20'li Film Set",
+      "brand": "Fujifilm",
+      "price": "6.899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-f156545ee6-800.webp",
+      "images": [
+        "/images/products/product-f156545ee6-800.webp",
+        "/images/products/product-8538c7d65f-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-ve-20-li-film-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-ve-20-li-film-set",
+      "imageSrcSet": "/images/products/product-f156545ee6-480.webp 480w, /images/products/product-f156545ee6-800.webp 800w, /images/products/product-f156545ee6-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-lila-ve-20-li-film-set",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Lila ve 20'li Film Set",
+      "brand": "Fujifilm",
+      "price": "6.899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-fd41552f80-800.webp",
+      "images": [
+        "/images/products/product-fd41552f80-800.webp",
+        "/images/products/product-4ca13bb685-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-ve-20-li-film-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-ve-20-li-film-set",
+      "imageSrcSet": "/images/products/product-fd41552f80-480.webp 480w, /images/products/product-fd41552f80-800.webp 800w, /images/products/product-fd41552f80-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-pembe-ve-20-li-film-set",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Pembe ve 20'li Film Set",
+      "brand": "Fujifilm",
+      "price": "6.899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-dd152bc6f3-800.webp",
+      "images": [
+        "/images/products/product-dd152bc6f3-800.webp",
+        "/images/products/product-666b60d54b-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-ve-20-li-film-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-ve-20-li-film-set",
+      "imageSrcSet": "/images/products/product-dd152bc6f3-480.webp 480w, /images/products/product-dd152bc6f3-800.webp 800w, /images/products/product-dd152bc6f3-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-yesil-bundle-box",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Yeşil Bundle Box",
+      "brand": "Fujifilm",
+      "price": "8.349,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-d46d8677ca-600.webp",
+      "images": [
+        "/images/products/product-d46d8677ca-600.webp",
+        "/images/products/product-d131e5308b-600.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-bundle-box",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-bundle-box",
+      "imageSrcSet": "/images/products/product-d46d8677ca-480.webp 480w, /images/products/product-d46d8677ca-600.webp 600w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 600,
+      "imageHeight": 600
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-pembe-bundle-box",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Pembe Bundle Box",
+      "brand": "Fujifilm",
+      "price": "8.499,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-60982e14a5-800.webp",
+      "images": [
+        "/images/products/product-60982e14a5-800.webp",
+        "/images/products/product-116828e958-600.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-bundle-box",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-bundle-box",
+      "imageSrcSet": "/images/products/product-60982e14a5-480.webp 480w, /images/products/product-60982e14a5-800.webp 800w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 800,
+      "imageHeight": 800
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-beyaz-bundle-box",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Beyaz Bundle Box",
+      "brand": "Fujifilm",
+      "price": "8.349,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-81e10acf92-600.webp",
+      "images": [
+        "/images/products/product-81e10acf92-600.webp",
+        "/images/products/product-1da2ea5a66-600.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-bundle-box",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-bundle-box",
+      "imageSrcSet": "/images/products/product-81e10acf92-480.webp 480w, /images/products/product-81e10acf92-600.webp 600w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 600,
+      "imageHeight": 600
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-mavi-bundle-box",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Mavi Bundle Box",
+      "brand": "Fujifilm",
+      "price": "8.349,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-81bb4a185b-600.webp",
+      "images": [
+        "/images/products/product-81bb4a185b-600.webp",
+        "/images/products/product-91c1df5068-600.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-bundle-box",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-bundle-box",
+      "imageSrcSet": "/images/products/product-81bb4a185b-480.webp 480w, /images/products/product-81bb4a185b-600.webp 600w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 600,
+      "imageHeight": 600
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-lila-bundle-box",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Lila Bundle Box",
+      "brand": "Fujifilm",
+      "price": "8.349,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-5e5acf6124-800.webp",
+      "images": [
+        "/images/products/product-5e5acf6124-800.webp",
+        "/images/products/product-63aa6027a0-600.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-bundle-box",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-bundle-box",
+      "imageSrcSet": "/images/products/product-5e5acf6124-480.webp 480w, /images/products/product-5e5acf6124-800.webp 800w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 800,
+      "imageHeight": 800
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-lila",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Lila",
+      "brand": "Fujifilm",
+      "price": "5.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-0787135a07-800.webp",
+      "images": [
+        "/images/products/product-0787135a07-800.webp",
+        "/images/products/product-e125dc8057-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila",
+      "imageSrcSet": "/images/products/product-0787135a07-480.webp 480w, /images/products/product-0787135a07-800.webp 800w, /images/products/product-0787135a07-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-beyaz",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Beyaz",
+      "brand": "Fujifilm",
+      "price": "5.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-d5c5565888-800.webp",
+      "images": [
+        "/images/products/product-d5c5565888-800.webp",
+        "/images/products/product-505c1d9ddc-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz",
+      "imageSrcSet": "/images/products/product-d5c5565888-480.webp 480w, /images/products/product-d5c5565888-800.webp 800w, /images/products/product-d5c5565888-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-yesil",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Yeşil",
+      "brand": "Fujifilm",
+      "price": "5.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-addbe581ec-800.webp",
+      "images": [
+        "/images/products/product-addbe581ec-800.webp",
+        "/images/products/product-80dab7ce1c-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil",
+      "imageSrcSet": "/images/products/product-addbe581ec-480.webp 480w, /images/products/product-addbe581ec-800.webp 800w, /images/products/product-addbe581ec-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-pembe",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Pembe",
+      "brand": "Fujifilm",
+      "price": "5.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-fcd6cf8936-800.webp",
+      "images": [
+        "/images/products/product-fcd6cf8936-800.webp",
+        "/images/products/product-6cfb553acb-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe",
+      "imageSrcSet": "/images/products/product-fcd6cf8936-480.webp 480w, /images/products/product-fcd6cf8936-800.webp 800w, /images/products/product-fcd6cf8936-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-13-fotograf-makinesi-mavi",
+      "title": "Instax Mini 13 Fotoğraf Makinesi Mavi",
+      "brand": "Fujifilm",
+      "price": "5.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-055306e37d-800.webp",
+      "images": [
+        "/images/products/product-055306e37d-800.webp",
+        "/images/products/product-97795b3692-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi",
+      "imageSrcSet": "/images/products/product-055306e37d-480.webp 480w, /images/products/product-055306e37d-800.webp 800w, /images/products/product-055306e37d-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+      "title": "Kodak Charmera Milenyum Anahtarlık Dijital Fotoğraf Makinesi",
+      "brand": "Kodak",
+      "price": "2.995,00 TL",
+      "oldPrice": "3.999,00 TL",
+      "discount": "%25",
+      "image": "/images/products/product-86de4fd71f-596.webp",
+      "images": [
+        "/images/products/product-86de4fd71f-596.webp",
+        "/images/products/product-5f03fa523d-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+      "imageSrcSet": "/images/products/product-86de4fd71f-480.webp 480w, /images/products/product-86de4fd71f-596.webp 596w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 596,
+      "imageHeight": 596
+    },
+    {
+      "slug": "instax-mini-20li-film-tekli",
+      "title": "Instax Mini 20'li Film Tekli",
+      "brand": "Fujifilm",
+      "price": "1.099,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-c12c0c56fe-800.webp",
+      "images": [
+        "/images/products/product-c12c0c56fe-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-tekli",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-tekli",
+      "imageSrcSet": "/images/products/product-c12c0c56fe-480.webp 480w, /images/products/product-c12c0c56fe-800.webp 800w, /images/products/product-c12c0c56fe-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-20li-film-10-lu-set",
+      "title": "Instax Mini 20'li Film 10'lu Set",
+      "brand": "Fujifilm",
+      "price": "10.990,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-c388821010-800.webp",
+      "images": [
+        "/images/products/product-c388821010-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-10-lu-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-10-lu-set",
+      "imageSrcSet": "/images/products/product-c388821010-480.webp 480w, /images/products/product-c388821010-800.webp 800w, /images/products/product-c388821010-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-20li-film-5-li-set",
+      "title": "Instax Mini 20'li Film 5'li Set",
+      "brand": "Fujifilm",
+      "price": "5.495,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-4c960ce83a-800.webp",
+      "images": [
+        "/images/products/product-4c960ce83a-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-5-li-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-5-li-set",
+      "imageSrcSet": "/images/products/product-4c960ce83a-480.webp 480w, /images/products/product-4c960ce83a-800.webp 800w, /images/products/product-4c960ce83a-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 960
+    },
+    {
+      "slug": "instax-mini-20li-film-3-lu-set",
+      "title": "Instax Mini 20'li Film 3'lü Set",
+      "brand": "Fujifilm",
+      "price": "3.297,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "/images/products/product-265ed9126f-800.webp",
+      "images": [
+        "/images/products/product-265ed9126f-800.webp"
+      ],
+      "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-3-lu-set",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-3-lu-set",
+      "imageSrcSet": "/images/products/product-265ed9126f-480.webp 480w, /images/products/product-265ed9126f-800.webp 800w, /images/products/product-265ed9126f-960.webp 960w",
+      "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+      "imageWidth": 960,
+      "imageHeight": 953
+    }
+  ],
+  "categories": [
+    {
+      "slug": "fotograf-makineleri",
+      "title": "Fotoğraf Makinesi",
+      "href": "https://www.orfoteknik.com/kategori/fotograf-makineleri",
+      "url": "https://www.orfoteknik.com/kategori/fotograf-makineleri"
+    },
+    {
+      "slug": "analog-fotograf-makinesi",
+      "title": "Analog Fotoğraf Makinesi",
+      "href": "https://www.orfoteknik.com/kategori/analog-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/kategori/analog-fotograf-makinesi"
+    },
+    {
+      "slug": "aynasiz-fotograf-makinesi",
+      "title": "Aynasız Fotoğraf Makinesi",
+      "href": "https://www.orfoteknik.com/kategori/aynasiz-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/kategori/aynasiz-fotograf-makinesi"
+    },
+    {
+      "slug": "dijital-fotograf-makinesi",
+      "title": "Dijital Fotoğraf Makinesi",
+      "href": "https://www.orfoteknik.com/kategori/dijital-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/kategori/dijital-fotograf-makinesi"
+    },
+    {
+      "slug": "dslr-fotograf-makinesi",
+      "title": "DSLR Fotoğraf Makinesi",
+      "href": "https://www.orfoteknik.com/kategori/dslr-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/kategori/dslr-fotograf-makinesi"
+    },
+    {
+      "slug": "fotograf-makinesi-aksesuarlari",
+      "title": "Fotoğraf Makinesi Aksesuarları",
+      "href": "https://www.orfoteknik.com/kategori/fotograf-makinesi-aksesuarlari",
+      "url": "https://www.orfoteknik.com/kategori/fotograf-makinesi-aksesuarlari"
+    },
+    {
+      "slug": "instax-fotograf-makinesi",
+      "title": "Instax Fotoğraf Makinesi",
+      "href": "https://www.orfoteknik.com/kategori/instax-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/kategori/instax-fotograf-makinesi"
+    },
+    {
+      "slug": "instax-fotograf-yazicisi",
+      "title": "Instax Fotoğraf Yazıcısı",
+      "href": "https://www.orfoteknik.com/kategori/instax-fotograf-yazicisi",
+      "url": "https://www.orfoteknik.com/kategori/instax-fotograf-yazicisi"
+    },
+    {
+      "slug": "polaroid-fotograf-makinesi",
+      "title": "Polaroid Fotoğraf Makinesi",
+      "href": "https://www.orfoteknik.com/kategori/polaroid-fotograf-makinesi",
+      "url": "https://www.orfoteknik.com/kategori/polaroid-fotograf-makinesi"
+    },
+    {
+      "slug": "lensler",
+      "title": "Lens",
+      "href": "https://www.orfoteknik.com/kategori/lensler",
+      "url": "https://www.orfoteknik.com/kategori/lensler"
+    },
+    {
+      "slug": "lens",
+      "title": "Lens",
+      "href": "https://www.orfoteknik.com/kategori/lens",
+      "url": "https://www.orfoteknik.com/kategori/lens"
+    },
+    {
+      "slug": "lens-kapagi",
+      "title": "Lens Kapağı",
+      "href": "https://www.orfoteknik.com/kategori/lens-kapagi",
+      "url": "https://www.orfoteknik.com/kategori/lens-kapagi"
+    },
+    {
+      "slug": "mount-adaptor",
+      "title": "Mount Adaptör",
+      "href": "https://www.orfoteknik.com/kategori/mount-adaptor",
+      "url": "https://www.orfoteknik.com/kategori/mount-adaptor"
+    },
+    {
+      "slug": "parasoley",
+      "title": "Parasoley",
+      "href": "https://www.orfoteknik.com/kategori/parasoley",
+      "url": "https://www.orfoteknik.com/kategori/parasoley"
+    },
+    {
+      "slug": "filtre",
+      "title": "Filtre",
+      "href": "https://www.orfoteknik.com/kategori/filtre",
+      "url": "https://www.orfoteknik.com/kategori/filtre"
+    },
+    {
+      "slug": "uv-filtre",
+      "title": "UV Filtre",
+      "href": "https://www.orfoteknik.com/kategori/uv-filtre",
+      "url": "https://www.orfoteknik.com/kategori/uv-filtre"
+    },
+    {
+      "slug": "polarize-filtre",
+      "title": "Polarize Filtre",
+      "href": "https://www.orfoteknik.com/kategori/polarize-filtre",
+      "url": "https://www.orfoteknik.com/kategori/polarize-filtre"
+    },
+    {
+      "slug": "filtre-kitleri",
+      "title": "Filtre Kitleri",
+      "href": "https://www.orfoteknik.com/kategori/filtre-kitleri",
+      "url": "https://www.orfoteknik.com/kategori/filtre-kitleri"
+    },
+    {
+      "slug": "nd-filtre",
+      "title": "ND Filtre",
+      "href": "https://www.orfoteknik.com/kategori/nd-filtre",
+      "url": "https://www.orfoteknik.com/kategori/nd-filtre"
+    },
+    {
+      "slug": "isik-1",
+      "title": "Işık",
+      "href": "https://www.orfoteknik.com/kategori/isik-1",
+      "url": "https://www.orfoteknik.com/kategori/isik-1"
+    },
+    {
+      "slug": "tepe-flas",
+      "title": "Tepe Flaş",
+      "href": "https://www.orfoteknik.com/kategori/tepe-flas",
+      "url": "https://www.orfoteknik.com/kategori/tepe-flas"
+    },
+    {
+      "slug": "flas-tetikleyici",
+      "title": "Flaş Tetikleyici",
+      "href": "https://www.orfoteknik.com/kategori/flas-tetikleyici",
+      "url": "https://www.orfoteknik.com/kategori/flas-tetikleyici"
+    },
+    {
+      "slug": "tepe-flas-ekipmanlari",
+      "title": "Tepe Flaş Ekipmanları",
+      "href": "https://www.orfoteknik.com/kategori/tepe-flas-ekipmanlari",
+      "url": "https://www.orfoteknik.com/kategori/tepe-flas-ekipmanlari"
+    },
+    {
+      "slug": "kamera",
+      "title": "Kamera",
+      "href": "https://www.orfoteknik.com/kategori/kamera",
+      "url": "https://www.orfoteknik.com/kategori/kamera"
+    },
+    {
+      "slug": "video-kamera",
+      "title": "Video Kamera",
+      "href": "https://www.orfoteknik.com/kategori/video-kamera",
+      "url": "https://www.orfoteknik.com/kategori/video-kamera"
+    },
+    {
+      "slug": "aksiyon-kamera",
+      "title": "Aksiyon Kamera",
+      "href": "https://www.orfoteknik.com/kategori/aksiyon-kamera",
+      "url": "https://www.orfoteknik.com/kategori/aksiyon-kamera"
+    },
+    {
+      "slug": "aksiyon-kamera-aksesuarlari",
+      "title": "Aksiyon Kamera Aksesuarları",
+      "href": "https://www.orfoteknik.com/kategori/aksiyon-kamera-aksesuarlari",
+      "url": "https://www.orfoteknik.com/kategori/aksiyon-kamera-aksesuarlari"
+    },
+    {
+      "slug": "drone-1",
+      "title": "Drone",
+      "href": "https://www.orfoteknik.com/kategori/drone-1",
+      "url": "https://www.orfoteknik.com/kategori/drone-1"
+    },
+    {
+      "slug": "drone-modelleri",
+      "title": "Drone",
+      "href": "https://www.orfoteknik.com/kategori/drone-modelleri",
+      "url": "https://www.orfoteknik.com/kategori/drone-modelleri"
+    },
+    {
+      "slug": "drone-aksesuarlari",
+      "title": "Drone Aksesuarları",
+      "href": "https://www.orfoteknik.com/kategori/drone-aksesuarlari",
+      "url": "https://www.orfoteknik.com/kategori/drone-aksesuarlari"
+    },
+    {
+      "slug": "gimbal-1",
+      "title": "Gimbal",
+      "href": "https://www.orfoteknik.com/kategori/gimbal-1",
+      "url": "https://www.orfoteknik.com/kategori/gimbal-1"
+    },
+    {
+      "slug": "foto-kamera-gimbal",
+      "title": "Foto & Kamera Gimbal",
+      "href": "https://www.orfoteknik.com/kategori/foto-kamera-gimbal",
+      "url": "https://www.orfoteknik.com/kategori/foto-kamera-gimbal"
+    },
+    {
+      "slug": "telefon-gimbal",
+      "title": "Telefon Gimbal",
+      "href": "https://www.orfoteknik.com/kategori/telefon-gimbal",
+      "url": "https://www.orfoteknik.com/kategori/telefon-gimbal"
+    },
+    {
+      "slug": "gimbal-aksesuarlari",
+      "title": "Gimbal Aksesuarları",
+      "href": "https://www.orfoteknik.com/kategori/gimbal-aksesuarlari",
+      "url": "https://www.orfoteknik.com/kategori/gimbal-aksesuarlari"
+    },
+    {
+      "slug": "baski-ekipmanlari-yazicilar",
+      "title": "Baskı",
+      "href": "https://www.orfoteknik.com/kategori/baski-ekipmanlari-yazicilar",
+      "url": "https://www.orfoteknik.com/kategori/baski-ekipmanlari-yazicilar"
+    },
+    {
+      "slug": "fotograf-kagidi",
+      "title": "Fotoğraf Kağıdı",
+      "href": "https://www.orfoteknik.com/kategori/fotograf-kagidi",
+      "url": "https://www.orfoteknik.com/kategori/fotograf-kagidi"
+    },
+    {
+      "slug": "inkjet-kagit",
+      "title": "Inkjet Kağıt",
+      "href": "https://www.orfoteknik.com/kategori/inkjet-kagit",
+      "url": "https://www.orfoteknik.com/kategori/inkjet-kagit"
+    },
+    {
+      "slug": "minilab-kagit",
+      "title": "Minilab Kağıt",
+      "href": "https://www.orfoteknik.com/kategori/minilab-kagit",
+      "url": "https://www.orfoteknik.com/kategori/minilab-kagit"
+    },
+    {
+      "slug": "termal-kagit",
+      "title": "Termal Kağıt",
+      "href": "https://www.orfoteknik.com/kategori/termal-kagit",
+      "url": "https://www.orfoteknik.com/kategori/termal-kagit"
+    },
+    {
+      "slug": "fotograf-yazicisi",
+      "title": "Fotoğraf Yazıcısı",
+      "href": "https://www.orfoteknik.com/kategori/fotograf-yazicisi",
+      "url": "https://www.orfoteknik.com/kategori/fotograf-yazicisi"
+    },
+    {
+      "slug": "kartus",
+      "title": "Kartuş",
+      "href": "https://www.orfoteknik.com/kategori/kartus",
+      "url": "https://www.orfoteknik.com/kategori/kartus"
+    },
+    {
+      "slug": "film",
+      "title": "Film",
+      "href": "https://www.orfoteknik.com/kategori/film",
+      "url": "https://www.orfoteknik.com/kategori/film"
+    },
+    {
+      "slug": "36lik-film",
+      "title": "36'lık Film",
+      "href": "https://www.orfoteknik.com/kategori/36lik-film",
+      "url": "https://www.orfoteknik.com/kategori/36lik-film"
+    },
+    {
+      "slug": "instax-film",
+      "title": "Instax Film",
+      "href": "https://www.orfoteknik.com/kategori/instax-film",
+      "url": "https://www.orfoteknik.com/kategori/instax-film"
+    },
+    {
+      "slug": "instax-mini-film",
+      "title": "Instax mini Film",
+      "href": "https://www.orfoteknik.com/kategori/instax-mini-film",
+      "url": "https://www.orfoteknik.com/kategori/instax-mini-film"
+    },
+    {
+      "slug": "instax-square-film",
+      "title": "Instax Square Film",
+      "href": "https://www.orfoteknik.com/kategori/instax-square-film",
+      "url": "https://www.orfoteknik.com/kategori/instax-square-film"
+    },
+    {
+      "slug": "instax-wide-film",
+      "title": "Instax Wide Film",
+      "href": "https://www.orfoteknik.com/kategori/instax-wide-film",
+      "url": "https://www.orfoteknik.com/kategori/instax-wide-film"
+    },
+    {
+      "slug": "polaroid-film",
+      "title": "Polaroid Film",
+      "href": "https://www.orfoteknik.com/kategori/polaroid-film",
+      "url": "https://www.orfoteknik.com/kategori/polaroid-film"
+    },
+    {
+      "slug": "album",
+      "title": "Albüm",
+      "href": "https://www.orfoteknik.com/kategori/album",
+      "url": "https://www.orfoteknik.com/kategori/album"
+    },
+    {
+      "slug": "instax-mini-album",
+      "title": "Instax mini Albüm",
+      "href": "https://www.orfoteknik.com/kategori/instax-mini-album",
+      "url": "https://www.orfoteknik.com/kategori/instax-mini-album"
+    },
+    {
+      "slug": "hafiza-karti",
+      "title": "Hafıza Kartı",
+      "href": "https://www.orfoteknik.com/kategori/hafiza-karti",
+      "url": "https://www.orfoteknik.com/kategori/hafiza-karti"
+    },
+    {
+      "slug": "cfast-kart",
+      "title": "CFast Kart",
+      "href": "https://www.orfoteknik.com/kategori/cfast-kart",
+      "url": "https://www.orfoteknik.com/kategori/cfast-kart"
+    },
+    {
+      "slug": "cfexpress-kart",
+      "title": "CFexpress Kart",
+      "href": "https://www.orfoteknik.com/kategori/cfexpress-kart",
+      "url": "https://www.orfoteknik.com/kategori/cfexpress-kart"
+    },
+    {
+      "slug": "compactflash",
+      "title": "CompactFlash",
+      "href": "https://www.orfoteknik.com/kategori/compactflash",
+      "url": "https://www.orfoteknik.com/kategori/compactflash"
+    },
+    {
+      "slug": "kart-okuyucu",
+      "title": "Kart Okuyucu",
+      "href": "https://www.orfoteknik.com/kategori/kart-okuyucu",
+      "url": "https://www.orfoteknik.com/kategori/kart-okuyucu"
+    },
+    {
+      "slug": "microsd-kart",
+      "title": "microSD Kart",
+      "href": "https://www.orfoteknik.com/kategori/microsd-kart",
+      "url": "https://www.orfoteknik.com/kategori/microsd-kart"
+    },
+    {
+      "slug": "sd-kart",
+      "title": "SD Kart",
+      "href": "https://www.orfoteknik.com/kategori/sd-kart",
+      "url": "https://www.orfoteknik.com/kategori/sd-kart"
+    },
+    {
+      "slug": "canta",
+      "title": "Çanta",
+      "href": "https://www.orfoteknik.com/kategori/canta",
+      "url": "https://www.orfoteknik.com/kategori/canta"
+    },
+    {
+      "slug": "instax-canta",
+      "title": "Instax Çanta",
+      "href": "https://www.orfoteknik.com/kategori/instax-canta",
+      "url": "https://www.orfoteknik.com/kategori/instax-canta"
+    },
+    {
+      "slug": "tripod-monopod",
+      "title": "Tripod",
+      "href": "https://www.orfoteknik.com/kategori/tripod-monopod",
+      "url": "https://www.orfoteknik.com/kategori/tripod-monopod"
+    },
+    {
+      "slug": "tripod",
+      "title": "Tripod",
+      "href": "https://www.orfoteknik.com/kategori/tripod",
+      "url": "https://www.orfoteknik.com/kategori/tripod"
+    },
+    {
+      "slug": "video-tripod",
+      "title": "Video Tripod",
+      "href": "https://www.orfoteknik.com/kategori/video-tripod",
+      "url": "https://www.orfoteknik.com/kategori/video-tripod"
+    },
+    {
+      "slug": "monopod",
+      "title": "Monopod",
+      "href": "https://www.orfoteknik.com/kategori/monopod",
+      "url": "https://www.orfoteknik.com/kategori/monopod"
+    },
+    {
+      "slug": "tripod-monopod-aksesuarlari",
+      "title": "Tripod/Monopod Aksesuarları",
+      "href": "https://www.orfoteknik.com/kategori/tripod-monopod-aksesuarlari",
+      "url": "https://www.orfoteknik.com/kategori/tripod-monopod-aksesuarlari"
+    },
+    {
+      "slug": "mikrofon-modelleri",
+      "title": "Mikrofon",
+      "href": "https://www.orfoteknik.com/kategori/mikrofon-modelleri",
+      "url": "https://www.orfoteknik.com/kategori/mikrofon-modelleri"
+    },
+    {
+      "slug": "mikrofon",
+      "title": "Mikrofon",
+      "href": "https://www.orfoteknik.com/kategori/mikrofon",
+      "url": "https://www.orfoteknik.com/kategori/mikrofon"
+    },
+    {
+      "slug": "mikrofon-aksesuarlari",
+      "title": "Mikrofon Aksesuarları",
+      "href": "https://www.orfoteknik.com/kategori/mikrofon-aksesuarlari",
+      "url": "https://www.orfoteknik.com/kategori/mikrofon-aksesuarlari"
+    },
+    {
+      "slug": "ses-kayit-cihazlari",
+      "title": "Ses Kayıt Cihazları",
+      "href": "https://www.orfoteknik.com/kategori/ses-kayit-cihazlari",
+      "url": "https://www.orfoteknik.com/kategori/ses-kayit-cihazlari"
+    }
+  ],
+  "banners": [
+    {
+      "image": "/images/new-01.jpg",
+      "href": "https://www.orfoteknik.com/urun/dji-osmo-pocket-4-creator-combo",
+      "slug": "dji-osmo-pocket-4-creator-combo",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/category_banner_image_1.jpg?revision=8.4.4.4-6-1796985267",
+      "width": 1000,
+      "height": 1000,
+      "srcSet": "/images/optimized/new-01-480.webp 480w, /images/optimized/new-01-800.webp 800w, /images/optimized/new-01-1000.webp 1000w",
+      "sizes": "(max-width: 560px) 100vw, (max-width: 800px) 50vw, 33vw"
+    },
+    {
+      "image": "/images/new-02.jpg",
+      "href": "https://www.orfoteknik.com/urun/dji-lito-x1-fly-more-combo-plus-rc-2-dji-turkiye-karacasulu-garantili",
+      "slug": "dji-lito-x1-fly-more-combo-plus-rc-2-dji-turkiye-karacasulu-garantili",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/category_banner_image_2.jpg?revision=8.4.4.4-6-1796985267",
+      "width": 1000,
+      "height": 1000,
+      "srcSet": "/images/optimized/new-02-480.webp 480w, /images/optimized/new-02-800.webp 800w, /images/optimized/new-02-1000.webp 1000w",
+      "sizes": "(max-width: 560px) 100vw, (max-width: 800px) 50vw, 33vw"
+    },
+    {
+      "image": "/images/new-03.jpg",
+      "href": "https://www.orfoteknik.com/urun/dji-avata-360-fly-more-combo-rc-2-dji-turkiye-karacasulu-garantili",
+      "slug": "dji-avata-360-fly-more-combo-rc-2-dji-turkiye-karacasulu-garantili",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/category_banner_image_3.jpg?revision=8.4.4.4-6-1796985267",
+      "width": 1000,
+      "height": 1000,
+      "srcSet": "/images/optimized/new-03-480.webp 480w, /images/optimized/new-03-800.webp 800w, /images/optimized/new-03-1000.webp 1000w",
+      "sizes": "(max-width: 560px) 100vw, (max-width: 800px) 50vw, 33vw"
+    },
+    {
+      "image": "/images/new-04.jpg",
+      "href": "https://www.orfoteknik.com/urun/dji-mic-mini-2-2tx-1-rx-charging-case",
+      "slug": "dji-mic-mini-2-2tx-1-rx-charging-case",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/category_banner_image_4.jpg?revision=8.4.4.4-6-1796985267",
+      "width": 1000,
+      "height": 1000,
+      "srcSet": "/images/optimized/new-04-480.webp 480w, /images/optimized/new-04-800.webp 800w, /images/optimized/new-04-1000.webp 1000w",
+      "sizes": "(max-width: 560px) 100vw, (max-width: 800px) 50vw, 33vw"
+    },
+    {
+      "image": "/images/new-05.jpg",
+      "href": "https://www.orfoteknik.com/urun/dji-mini-5-pro-fly-more-combo-plus-dji-rc-2-dji-turkiye-karacasulu-garantili",
+      "slug": "dji-mini-5-pro-fly-more-combo-plus-dji-rc-2-dji-turkiye-karacasulu-garantili",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/category_banner_image_5.jpg?revision=8.4.4.4-6-1796985267",
+      "width": 1900,
+      "height": 1069,
+      "srcSet": "/images/optimized/new-05-480.webp 480w, /images/optimized/new-05-800.webp 800w, /images/optimized/new-05-1200.webp 1200w, /images/optimized/new-05-1600.webp 1600w",
+      "sizes": "(max-width: 560px) 100vw, (max-width: 800px) 50vw, 33vw"
+    }
+  ],
+  "themeBanners": [
+    {
+      "image": "/images/theme-01.png",
+      "href": "https://www.orfoteknik.com/kategori/instax-fotograf-makinesi",
+      "slug": "instax-fotograf-makinesi",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/theme_banner_image_1.png?revision=8.4.4.4-6-1796985267",
+      "width": 1978,
+      "height": 1181,
+      "srcSet": "/images/optimized/theme-01-480.webp 480w, /images/optimized/theme-01-800.webp 800w, /images/optimized/theme-01-1200.webp 1200w, /images/optimized/theme-01-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 33vw"
+    },
+    {
+      "image": "/images/theme-02.png",
+      "href": "https://www.orfoteknik.com/kategori/instax-fotograf-yazicisi",
+      "slug": "instax-fotograf-yazicisi",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/theme_banner_image_2.png?revision=8.4.4.4-6-1796985267",
+      "width": 1978,
+      "height": 1181,
+      "srcSet": "/images/optimized/theme-02-480.webp 480w, /images/optimized/theme-02-800.webp 800w, /images/optimized/theme-02-1200.webp 1200w, /images/optimized/theme-02-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 33vw"
+    },
+    {
+      "image": "/images/theme-03.png",
+      "href": "https://www.orfoteknik.com/kategori/instax-film",
+      "slug": "instax-film",
+      "alt": "",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/theme_banner_image_3.png?revision=8.4.4.4-6-1796985267",
+      "width": 1978,
+      "height": 1181,
+      "srcSet": "/images/optimized/theme-03-480.webp 480w, /images/optimized/theme-03-800.webp 800w, /images/optimized/theme-03-1200.webp 1200w, /images/optimized/theme-03-1600.webp 1600w",
+      "sizes": "(max-width: 800px) 100vw, 33vw"
+    }
+  ],
+  "shipping": "2.000 TL ve Üzeri Alışverişlerde Ücretsiz Kargo - 17:00’a Kadar Olan Tüm Siparişleriniz Aynı Gün Kargoda",
+  "contact": {
+    "phoneDisplay": "0312 230 20 04",
+    "phoneHref": "tel:03122302004",
+    "whatsappDisplay": "0542 642 53 04",
+    "whatsappHref": "https://wa.me/905426425304",
+    "instagram": "https://www.instagram.com/orfoteknik",
+    "email": "info@orfoteknik.com.tr",
+    "address": "Adres: Özveren Caddesi No:5/B Çankaya/Ankara"
+  },
+  "productSections": [
+    {
+      "title": "İndirimli Ürünler",
+      "products": [
+        {
+          "slug": "sjcam-s10-4k-cep-tipi-aksiyon-kamerasi-siyah",
+          "title": "SJCAM S10 4K Cep Tipi Aksiyon Kamerası Siyah",
+          "brand": "SJCAM",
+          "price": "11.999,00 TL",
+          "oldPrice": "14.999,00 TL",
+          "discount": "%20",
+          "image": "/images/products/product-ebc9617747-800.webp",
+          "images": [
+            "/images/products/product-ebc9617747-800.webp",
+            "/images/products/product-a66b544bb1-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/sjcam-s10-4k-cep-tipi-aksiyon-kamerasi-siyah",
+          "url": "https://www.orfoteknik.com/urun/sjcam-s10-4k-cep-tipi-aksiyon-kamerasi-siyah",
+          "imageSrcSet": "/images/products/product-ebc9617747-480.webp 480w, /images/products/product-ebc9617747-800.webp 800w, /images/products/product-ebc9617747-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+          "title": "Sony A7 V Body Full Frame Aynasız Fotoğraf Makinesi (Sony Eurasia Garantili)",
+          "brand": "Sony",
+          "price": "125.890,00 TL",
+          "oldPrice": "127.999,00 TL",
+          "discount": "%2",
+          "image": "/images/products/product-99e1eece88-500.webp",
+          "images": [
+            "/images/products/product-99e1eece88-500.webp",
+            "/images/products/product-d3a88415a8-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+          "imageSrcSet": "/images/products/product-99e1eece88-480.webp 480w, /images/products/product-99e1eece88-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "canon-powershot-g7x-mark-iii-dijital-fotograf-makinesi-siyah",
+          "title": "Canon PowerShot G7X Mark III Dijital Fotoğraf Makinesi (Siyah) (Canon Eurasia Garantili)",
+          "brand": "Canon",
+          "price": "71.999,00 TL",
+          "oldPrice": "73.999,00 TL",
+          "discount": "%3",
+          "image": "/images/products/product-774d627043-500.webp",
+          "images": [
+            "/images/products/product-774d627043-500.webp",
+            "/images/products/product-3ab7e6b130-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/canon-powershot-g7x-mark-iii-dijital-fotograf-makinesi-siyah",
+          "url": "https://www.orfoteknik.com/urun/canon-powershot-g7x-mark-iii-dijital-fotograf-makinesi-siyah",
+          "imageSrcSet": "/images/products/product-774d627043-480.webp 480w, /images/products/product-774d627043-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+          "title": "Kodak Charmera Milenyum Anahtarlık Dijital Fotoğraf Makinesi",
+          "brand": "Kodak",
+          "price": "2.995,00 TL",
+          "oldPrice": "3.999,00 TL",
+          "discount": "%25",
+          "image": "/images/products/product-86de4fd71f-596.webp",
+          "images": [
+            "/images/products/product-86de4fd71f-596.webp",
+            "/images/products/product-5f03fa523d-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+          "url": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+          "imageSrcSet": "/images/products/product-86de4fd71f-480.webp 480w, /images/products/product-86de4fd71f-596.webp 596w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 596,
+          "imageHeight": 596
+        },
+        {
+          "slug": "nikon-nikkor-z-24-50mm-f-4-6-3-lens",
+          "title": "Nikon Nikkor Z 24-50mm f/4-6.3 Lens",
+          "brand": "Nikon",
+          "price": "22.349,00 TL",
+          "oldPrice": "24.499,00 TL",
+          "discount": "%9",
+          "image": "/images/products/product-6f684feda7-700.webp",
+          "images": [
+            "/images/products/product-6f684feda7-700.webp",
+            "/images/products/product-5e307e7760-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/nikon-nikkor-z-24-50mm-f-4-6-3-lens",
+          "url": "https://www.orfoteknik.com/urun/nikon-nikkor-z-24-50mm-f-4-6-3-lens",
+          "imageSrcSet": "/images/products/product-6f684feda7-480.webp 480w, /images/products/product-6f684feda7-700.webp 700w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 700,
+          "imageHeight": 700
+        },
+        {
+          "slug": "kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+          "title": "Kodak Funsaver Yılbaşı Özel Seri Flaşlı 39 Poz (Tek Kullanımlık) Analog Fotoğraf Makinesi",
+          "brand": "Kodak",
+          "price": "1.599,00 TL",
+          "oldPrice": "1.999,00 TL",
+          "discount": "%20",
+          "image": "/images/products/product-1df8a4b96a-720.webp",
+          "images": [
+            "/images/products/product-1df8a4b96a-720.webp",
+            "/images/products/product-b69f71cda2-720.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+          "url": "https://www.orfoteknik.com/urun/kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+          "imageSrcSet": "/images/products/product-1df8a4b96a-480.webp 480w, /images/products/product-1df8a4b96a-720.webp 720w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 720,
+          "imageHeight": 960
+        },
+        {
+          "slug": "sjcam-m4-kablosuz-mikrofon-sj30-ve-sj6-ultra-modeli-ile-uyumlu",
+          "title": "Sjcam M4 Kablosuz Mikrofon SJ30 ve SJ6 Ultra Modeli İle Uyumlu",
+          "brand": "SJCAM",
+          "price": "1.100,00 TL",
+          "oldPrice": "1.199,00 TL",
+          "discount": "%8",
+          "image": "/images/products/product-bfdacda6f7-800.webp",
+          "images": [
+            "/images/products/product-bfdacda6f7-800.webp",
+            "/images/products/product-ad563695d8-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/sjcam-m4-kablosuz-mikrofon-sj30-ve-sj6-ultra-modeli-ile-uyumlu",
+          "url": "https://www.orfoteknik.com/urun/sjcam-m4-kablosuz-mikrofon-sj30-ve-sj6-ultra-modeli-ile-uyumlu",
+          "imageSrcSet": "/images/products/product-bfdacda6f7-480.webp 480w, /images/products/product-bfdacda6f7-800.webp 800w, /images/products/product-bfdacda6f7-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+          "title": "Canon Speedlite EL-1 (Sürüm 2) E-TTL II Flaş",
+          "brand": "Canon",
+          "price": "65.449,00 TL",
+          "oldPrice": "72.000,00 TL",
+          "discount": "%9",
+          "image": "/images/products/product-98202137b5-500.webp",
+          "images": [
+            "/images/products/product-98202137b5-500.webp",
+            "/images/products/product-32e4a7d60e-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+          "url": "https://www.orfoteknik.com/urun/canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+          "imageSrcSet": "/images/products/product-98202137b5-480.webp 480w, /images/products/product-98202137b5-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "nikon-z-24-200mm-f-4-6-3-vr-lens",
+          "title": "Nikon Z 24-200mm f/4-6.3 VR Lens",
+          "brand": "Nikon",
+          "price": "49.836,00 TL",
+          "oldPrice": "55.373,00 TL",
+          "discount": "%10",
+          "image": "/images/products/product-c2b8256ea7-474.webp",
+          "images": [
+            "/images/products/product-c2b8256ea7-474.webp",
+            "/images/products/product-d8f73e695c-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/nikon-z-24-200mm-f-4-6-3-vr-lens",
+          "url": "https://www.orfoteknik.com/urun/nikon-z-24-200mm-f-4-6-3-vr-lens",
+          "imageSrcSet": "/images/products/product-c2b8256ea7-474.webp 474w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 474,
+          "imageHeight": 549
+        },
+        {
+          "slug": "sony-a7-iv-body-33mp-full-frame-aynasiz-fotograf-makinesi",
+          "title": "Sony A7 IV Body Full Frame Aynasız Fotoğraf Makinesi (Sony Eurasia Garantili)",
+          "brand": "Sony",
+          "price": "89.899,00 TL",
+          "oldPrice": "102.499,00 TL",
+          "discount": "%12",
+          "image": "/images/products/product-0a100ec6a0-500.webp",
+          "images": [
+            "/images/products/product-0a100ec6a0-500.webp",
+            "/images/products/product-b08652922c-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/sony-a7-iv-body-33mp-full-frame-aynasiz-fotograf-makinesi",
+          "url": "https://www.orfoteknik.com/urun/sony-a7-iv-body-33mp-full-frame-aynasiz-fotograf-makinesi",
+          "imageSrcSet": "/images/products/product-0a100ec6a0-480.webp 480w, /images/products/product-0a100ec6a0-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "manfrotto-mk290dua3-3w-hareketli-orta-borulu-tripod-ve-3yonlu-baslikli-kit",
+          "title": "Manfrotto MK290DUA3-3W Hareketli Orta Borulu Tripod ve 3yönlü Başlıklı Kit",
+          "brand": "Manfrotto",
+          "price": "10.799,00 TL",
+          "oldPrice": "13.999,00 TL",
+          "discount": "%23",
+          "image": "/images/products/product-2a53924ff1-800.webp",
+          "images": [
+            "/images/products/product-2a53924ff1-800.webp",
+            "/images/products/product-930a68e98d-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/manfrotto-mk290dua3-3w-hareketli-orta-borulu-tripod-ve-3yonlu-baslikli-kit",
+          "url": "https://www.orfoteknik.com/urun/manfrotto-mk290dua3-3w-hareketli-orta-borulu-tripod-ve-3yonlu-baslikli-kit",
+          "imageSrcSet": "/images/products/product-2a53924ff1-480.webp 480w, /images/products/product-2a53924ff1-800.webp 800w, /images/products/product-2a53924ff1-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "canon-rf-24-105mm-f2-8l-is-usm-z-lens-canon-eurasia-garantili",
+          "title": "Canon RF 24-105MM F2.8L IS USM Z Lens (Canon Eurasia Garantili)",
+          "brand": "Canon",
+          "price": "184.900,00 TL",
+          "oldPrice": "195.000,00 TL",
+          "discount": "%5",
+          "image": "/images/products/product-824a87df05-500.webp",
+          "images": [
+            "/images/products/product-824a87df05-500.webp",
+            "/images/products/product-7b187616dd-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/canon-rf-24-105mm-f2-8l-is-usm-z-lens-canon-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/canon-rf-24-105mm-f2-8l-is-usm-z-lens-canon-eurasia-garantili",
+          "imageSrcSet": "/images/products/product-824a87df05-480.webp 480w, /images/products/product-824a87df05-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "canon-rf-100mm-f-2-8l-macro-is-usm-lens-canon-eurasia-garantili",
+          "title": "Canon RF 100mm f/2.8L Macro IS USM Lens (Canon Eurasia Garantili)",
+          "brand": "Canon",
+          "price": "72.900,00 TL",
+          "oldPrice": "77.000,00 TL",
+          "discount": "%5",
+          "image": "/images/products/product-276b9870f6-800.webp",
+          "images": [
+            "/images/products/product-276b9870f6-800.webp",
+            "/images/products/product-cb9df0ef16-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/canon-rf-100mm-f-2-8l-macro-is-usm-lens-canon-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/canon-rf-100mm-f-2-8l-macro-is-usm-lens-canon-eurasia-garantili",
+          "imageSrcSet": "/images/products/product-276b9870f6-480.webp 480w, /images/products/product-276b9870f6-800.webp 800w, /images/products/product-276b9870f6-900.webp 900w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 900,
+          "imageHeight": 900
+        },
+        {
+          "slug": "canon-eos-r10-18-150mm-is-stm-lens-kit-canon-eurasia-garantili",
+          "title": "Canon EOS R10 + 18-150mm IS STM Lens Kit (Canon Eurasia Garantili)",
+          "brand": "Canon",
+          "price": "79.999,00 TL",
+          "oldPrice": "86.000,00 TL",
+          "discount": "%7",
+          "image": "/images/products/product-5056cc34ae-500.webp",
+          "images": [
+            "/images/products/product-5056cc34ae-500.webp",
+            "/images/products/product-ecc05cc97e-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/canon-eos-r10-18-150mm-is-stm-lens-kit-canon-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/canon-eos-r10-18-150mm-is-stm-lens-kit-canon-eurasia-garantili",
+          "imageSrcSet": "/images/products/product-5056cc34ae-480.webp 480w, /images/products/product-5056cc34ae-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit-canon-eurasia-garantili",
+          "title": "Canon EOS R8 + RF 24-50mm f/4.5-6.3 IS STM Lens Kit (Canon Eurasia Garantili)",
+          "brand": "Canon",
+          "price": "106.399,00 TL",
+          "oldPrice": "112.000,00 TL",
+          "discount": "%5",
+          "image": "/images/products/product-d0bbac7c94-500.webp",
+          "images": [
+            "/images/products/product-d0bbac7c94-500.webp",
+            "/images/products/product-b50db641ea-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit-canon-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit-canon-eurasia-garantili",
+          "imageSrcSet": "/images/products/product-d0bbac7c94-480.webp 480w, /images/products/product-d0bbac7c94-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "canon-lc-e19-batarya-sarj-cihazi-canon-eurasia-garantili",
+          "title": "Canon LC-E19 Batarya Şarj Cihazı (Canon Eurasia Garantili)",
+          "brand": "Canon",
+          "price": "18.299,00 TL",
+          "oldPrice": "20.000,00 TL",
+          "discount": "%9",
+          "image": "/images/products/product-67daf464a4-700.webp",
+          "images": [
+            "/images/products/product-67daf464a4-700.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/canon-lc-e19-batarya-sarj-cihazi-canon-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/canon-lc-e19-batarya-sarj-cihazi-canon-eurasia-garantili",
+          "imageSrcSet": "/images/products/product-67daf464a4-480.webp 480w, /images/products/product-67daf464a4-700.webp 700w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 700,
+          "imageHeight": 700
+        },
+        {
+          "slug": "nikon-af-s-17-55mm-f-2-8g-if-ed-dx-zoom-lens-karfo-karacasulu-garantili",
+          "title": "Nikon AF-S 17-55mm f/2.8G IF-ED DX Zoom Lens (Karfo Karacasulu Garantili)",
+          "brand": "Nikon",
+          "price": "49.999,00 TL",
+          "oldPrice": "77.999,00 TL",
+          "discount": "%36",
+          "image": "/images/products/product-106d6cdf47-800.webp",
+          "images": [
+            "/images/products/product-106d6cdf47-800.webp",
+            "/images/products/product-a3ce70bffd-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/nikon-af-s-17-55mm-f-2-8g-if-ed-dx-zoom-lens-karfo-karacasulu-garantili",
+          "url": "https://www.orfoteknik.com/urun/nikon-af-s-17-55mm-f-2-8g-if-ed-dx-zoom-lens-karfo-karacasulu-garantili",
+          "imageSrcSet": "/images/products/product-106d6cdf47-480.webp 480w, /images/products/product-106d6cdf47-800.webp 800w, /images/products/product-106d6cdf47-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "nikon-z-24-70mm-f-2-8-s-lens-karfo-karacasulu-garantili",
+          "title": "Nikon Z 24-70mm f/2.8 S Lens (Karfo Karacasulu Garantili)",
+          "brand": "Nikon",
+          "price": "121.820,00 TL",
+          "oldPrice": "135.356,00 TL",
+          "discount": "%10",
+          "image": "/images/products/product-3443a8b778-500.webp",
+          "images": [
+            "/images/products/product-3443a8b778-500.webp",
+            "/images/products/product-ee746ae0f1-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/nikon-z-24-70mm-f-2-8-s-lens-karfo-karacasulu-garantili",
+          "url": "https://www.orfoteknik.com/urun/nikon-z-24-70mm-f-2-8-s-lens-karfo-karacasulu-garantili",
+          "imageSrcSet": "/images/products/product-3443a8b778-480.webp 480w, /images/products/product-3443a8b778-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "nikon-sb-5000-flas-karfo-karacasulu-garantili",
+          "title": "Nikon SB-5000 Flaş (Karfo Karacasulu Garantili)",
+          "brand": "Nikon",
+          "price": "33.999,00 TL",
+          "oldPrice": "37.999,00 TL",
+          "discount": "%11",
+          "image": "/images/products/product-c0fca024a4-500.webp",
+          "images": [
+            "/images/products/product-c0fca024a4-500.webp",
+            "/images/products/product-1327a40aab-500.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/nikon-sb-5000-flas-karfo-karacasulu-garantili",
+          "url": "https://www.orfoteknik.com/urun/nikon-sb-5000-flas-karfo-karacasulu-garantili",
+          "imageSrcSet": "/images/products/product-c0fca024a4-480.webp 480w, /images/products/product-c0fca024a4-500.webp 500w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 500,
+          "imageHeight": 500
+        },
+        {
+          "slug": "nikon-z30-vlogger-kit-karfo-karacasulu-garantili",
+          "title": "Nikon Z30 Vlogger Kit (Karfo Karacasulu Garantili)",
+          "brand": "Nikon",
+          "price": "46.499,00 TL",
+          "oldPrice": "58.999,00 TL",
+          "discount": "%21",
+          "image": "/images/products/product-6645e050bc-800.webp",
+          "images": [
+            "/images/products/product-6645e050bc-800.webp",
+            "/images/products/product-71c89d0196-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/nikon-z30-vlogger-kit-karfo-karacasulu-garantili",
+          "url": "https://www.orfoteknik.com/urun/nikon-z30-vlogger-kit-karfo-karacasulu-garantili",
+          "imageSrcSet": "/images/products/product-6645e050bc-480.webp 480w, /images/products/product-6645e050bc-800.webp 800w, /images/products/product-6645e050bc-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 614
+        }
+      ]
+    },
+    {
+      "title": "Çok Satan Ürünler",
+      "products": [
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-yesil-ve-20-li-film-set",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Yeşil ve 20'li Film Set",
+          "brand": "Fujifilm",
+          "price": "6.899,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-a2767f424e-800.webp",
+          "images": [
+            "/images/products/product-a2767f424e-800.webp",
+            "/images/products/product-d5e342bb7f-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-ve-20-li-film-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-ve-20-li-film-set",
+          "imageSrcSet": "/images/products/product-a2767f424e-480.webp 480w, /images/products/product-a2767f424e-800.webp 800w, /images/products/product-a2767f424e-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-mavi-ve-20-li-film-set",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Mavi ve 20'li Film Set",
+          "brand": "Fujifilm",
+          "price": "7.099,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-51f3081cc8-800.webp",
+          "images": [
+            "/images/products/product-51f3081cc8-800.webp",
+            "/images/products/product-66a7f6af9f-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-ve-20-li-film-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-ve-20-li-film-set",
+          "imageSrcSet": "/images/products/product-51f3081cc8-480.webp 480w, /images/products/product-51f3081cc8-800.webp 800w, /images/products/product-51f3081cc8-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-beyaz-ve-20-li-film-set",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Beyaz ve 20'li Film Set",
+          "brand": "Fujifilm",
+          "price": "6.899,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-f156545ee6-800.webp",
+          "images": [
+            "/images/products/product-f156545ee6-800.webp",
+            "/images/products/product-8538c7d65f-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-ve-20-li-film-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-ve-20-li-film-set",
+          "imageSrcSet": "/images/products/product-f156545ee6-480.webp 480w, /images/products/product-f156545ee6-800.webp 800w, /images/products/product-f156545ee6-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-lila-ve-20-li-film-set",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Lila ve 20'li Film Set",
+          "brand": "Fujifilm",
+          "price": "6.899,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-fd41552f80-800.webp",
+          "images": [
+            "/images/products/product-fd41552f80-800.webp",
+            "/images/products/product-4ca13bb685-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-ve-20-li-film-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-ve-20-li-film-set",
+          "imageSrcSet": "/images/products/product-fd41552f80-480.webp 480w, /images/products/product-fd41552f80-800.webp 800w, /images/products/product-fd41552f80-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-pembe-ve-20-li-film-set",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Pembe ve 20'li Film Set",
+          "brand": "Fujifilm",
+          "price": "6.899,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-dd152bc6f3-800.webp",
+          "images": [
+            "/images/products/product-dd152bc6f3-800.webp",
+            "/images/products/product-666b60d54b-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-ve-20-li-film-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-ve-20-li-film-set",
+          "imageSrcSet": "/images/products/product-dd152bc6f3-480.webp 480w, /images/products/product-dd152bc6f3-800.webp 800w, /images/products/product-dd152bc6f3-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-yesil-bundle-box",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Yeşil Bundle Box",
+          "brand": "Fujifilm",
+          "price": "8.349,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-d46d8677ca-600.webp",
+          "images": [
+            "/images/products/product-d46d8677ca-600.webp",
+            "/images/products/product-d131e5308b-600.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-bundle-box",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil-bundle-box",
+          "imageSrcSet": "/images/products/product-d46d8677ca-480.webp 480w, /images/products/product-d46d8677ca-600.webp 600w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 600,
+          "imageHeight": 600
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-pembe-bundle-box",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Pembe Bundle Box",
+          "brand": "Fujifilm",
+          "price": "8.499,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-60982e14a5-800.webp",
+          "images": [
+            "/images/products/product-60982e14a5-800.webp",
+            "/images/products/product-116828e958-600.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-bundle-box",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe-bundle-box",
+          "imageSrcSet": "/images/products/product-60982e14a5-480.webp 480w, /images/products/product-60982e14a5-800.webp 800w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 800,
+          "imageHeight": 800
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-beyaz-bundle-box",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Beyaz Bundle Box",
+          "brand": "Fujifilm",
+          "price": "8.349,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-81e10acf92-600.webp",
+          "images": [
+            "/images/products/product-81e10acf92-600.webp",
+            "/images/products/product-1da2ea5a66-600.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-bundle-box",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz-bundle-box",
+          "imageSrcSet": "/images/products/product-81e10acf92-480.webp 480w, /images/products/product-81e10acf92-600.webp 600w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 600,
+          "imageHeight": 600
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-mavi-bundle-box",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Mavi Bundle Box",
+          "brand": "Fujifilm",
+          "price": "8.349,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-81bb4a185b-600.webp",
+          "images": [
+            "/images/products/product-81bb4a185b-600.webp",
+            "/images/products/product-91c1df5068-600.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-bundle-box",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi-bundle-box",
+          "imageSrcSet": "/images/products/product-81bb4a185b-480.webp 480w, /images/products/product-81bb4a185b-600.webp 600w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 600,
+          "imageHeight": 600
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-lila-bundle-box",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Lila Bundle Box",
+          "brand": "Fujifilm",
+          "price": "8.349,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-5e5acf6124-800.webp",
+          "images": [
+            "/images/products/product-5e5acf6124-800.webp",
+            "/images/products/product-63aa6027a0-600.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-bundle-box",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila-bundle-box",
+          "imageSrcSet": "/images/products/product-5e5acf6124-480.webp 480w, /images/products/product-5e5acf6124-800.webp 800w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 800,
+          "imageHeight": 800
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-lila",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Lila",
+          "brand": "Fujifilm",
+          "price": "5.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-0787135a07-800.webp",
+          "images": [
+            "/images/products/product-0787135a07-800.webp",
+            "/images/products/product-e125dc8057-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-lila",
+          "imageSrcSet": "/images/products/product-0787135a07-480.webp 480w, /images/products/product-0787135a07-800.webp 800w, /images/products/product-0787135a07-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-beyaz",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Beyaz",
+          "brand": "Fujifilm",
+          "price": "5.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-d5c5565888-800.webp",
+          "images": [
+            "/images/products/product-d5c5565888-800.webp",
+            "/images/products/product-505c1d9ddc-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-beyaz",
+          "imageSrcSet": "/images/products/product-d5c5565888-480.webp 480w, /images/products/product-d5c5565888-800.webp 800w, /images/products/product-d5c5565888-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-yesil",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Yeşil",
+          "brand": "Fujifilm",
+          "price": "5.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-addbe581ec-800.webp",
+          "images": [
+            "/images/products/product-addbe581ec-800.webp",
+            "/images/products/product-80dab7ce1c-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-yesil",
+          "imageSrcSet": "/images/products/product-addbe581ec-480.webp 480w, /images/products/product-addbe581ec-800.webp 800w, /images/products/product-addbe581ec-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-pembe",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Pembe",
+          "brand": "Fujifilm",
+          "price": "5.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-fcd6cf8936-800.webp",
+          "images": [
+            "/images/products/product-fcd6cf8936-800.webp",
+            "/images/products/product-6cfb553acb-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-pembe",
+          "imageSrcSet": "/images/products/product-fcd6cf8936-480.webp 480w, /images/products/product-fcd6cf8936-800.webp 800w, /images/products/product-fcd6cf8936-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-13-fotograf-makinesi-mavi",
+          "title": "Instax Mini 13 Fotoğraf Makinesi Mavi",
+          "brand": "Fujifilm",
+          "price": "5.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-055306e37d-800.webp",
+          "images": [
+            "/images/products/product-055306e37d-800.webp",
+            "/images/products/product-97795b3692-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-13-fotograf-makinesi-mavi",
+          "imageSrcSet": "/images/products/product-055306e37d-480.webp 480w, /images/products/product-055306e37d-800.webp 800w, /images/products/product-055306e37d-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+          "title": "Kodak Charmera Milenyum Anahtarlık Dijital Fotoğraf Makinesi",
+          "brand": "Kodak",
+          "price": "2.995,00 TL",
+          "oldPrice": "3.999,00 TL",
+          "discount": "%25",
+          "image": "/images/products/product-86de4fd71f-596.webp",
+          "images": [
+            "/images/products/product-86de4fd71f-596.webp",
+            "/images/products/product-5f03fa523d-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+          "url": "https://www.orfoteknik.com/urun/kodak-charmera-milenyum-anahtarlik-dijital-fotograf-makinesi",
+          "imageSrcSet": "/images/products/product-86de4fd71f-480.webp 480w, /images/products/product-86de4fd71f-596.webp 596w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 596,
+          "imageHeight": 596
+        },
+        {
+          "slug": "instax-mini-20li-film-tekli",
+          "title": "Instax Mini 20'li Film Tekli",
+          "brand": "Fujifilm",
+          "price": "1.099,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-c12c0c56fe-800.webp",
+          "images": [
+            "/images/products/product-c12c0c56fe-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-tekli",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-tekli",
+          "imageSrcSet": "/images/products/product-c12c0c56fe-480.webp 480w, /images/products/product-c12c0c56fe-800.webp 800w, /images/products/product-c12c0c56fe-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-20li-film-10-lu-set",
+          "title": "Instax Mini 20'li Film 10'lu Set",
+          "brand": "Fujifilm",
+          "price": "10.990,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-c388821010-800.webp",
+          "images": [
+            "/images/products/product-c388821010-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-10-lu-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-10-lu-set",
+          "imageSrcSet": "/images/products/product-c388821010-480.webp 480w, /images/products/product-c388821010-800.webp 800w, /images/products/product-c388821010-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-20li-film-5-li-set",
+          "title": "Instax Mini 20'li Film 5'li Set",
+          "brand": "Fujifilm",
+          "price": "5.495,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-4c960ce83a-800.webp",
+          "images": [
+            "/images/products/product-4c960ce83a-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-5-li-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-5-li-set",
+          "imageSrcSet": "/images/products/product-4c960ce83a-480.webp 480w, /images/products/product-4c960ce83a-800.webp 800w, /images/products/product-4c960ce83a-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 960
+        },
+        {
+          "slug": "instax-mini-20li-film-3-lu-set",
+          "title": "Instax Mini 20'li Film 3'lü Set",
+          "brand": "Fujifilm",
+          "price": "3.297,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "/images/products/product-265ed9126f-800.webp",
+          "images": [
+            "/images/products/product-265ed9126f-800.webp"
+          ],
+          "href": "https://www.orfoteknik.com/urun/instax-mini-20li-film-3-lu-set",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-20li-film-3-lu-set",
+          "imageSrcSet": "/images/products/product-265ed9126f-480.webp 480w, /images/products/product-265ed9126f-800.webp 800w, /images/products/product-265ed9126f-960.webp 960w",
+          "imageSizes": "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 25vw",
+          "imageWidth": 960,
+          "imageHeight": 953
+        }
+      ]
+    }
+  ],
+  "newProductsTitle": "Yeni Ürünler",
+  "limitedText": "Orfo Teknik: Fotoğrafçılık Tutkunuzun Profesyonel Adresi",
+  "shoppingBanners": [
+    {
+      "title": "Güvenli Alışveriş",
+      "subtitle": "256bit SSL Sertifikası",
+      "image": "/images/shopping-01.png",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/shopping_banner_image_1.png?revision=8.4.4.4-6-1796985267",
+      "width": 45,
+      "height": 44
+    },
+    {
+      "title": "Kolay Ödeme Seçeneği",
+      "subtitle": "Kredi kartıyla tek çekim, taksit veya eft/havale",
+      "image": "/images/shopping-02.png",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/shopping_banner_image_2.png?revision=8.4.4.4-6-1796985267",
+      "width": 44,
+      "height": 44
+    },
+    {
+      "title": "Güvenli Paketleme",
+      "subtitle": "Özenli ve sağlam paketleme",
+      "image": "/images/shopping-03.png",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/shopping_banner_image_3.png?revision=8.4.4.4-6-1796985267",
+      "width": 45,
+      "height": 44
+    },
+    {
+      "title": "Hediye Paketleme",
+      "subtitle": "Sevdiklerinize özel paketleme",
+      "image": "/images/shopping-04.png",
+      "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/shopping_banner_image_4.png?revision=8.4.4.4-6-1796985267",
+      "width": 45,
+      "height": 44
+    }
+  ],
+  "footerMenus": [
+    {
+      "title": "ÜYELİK",
+      "links": [
+        {
+          "title": "Yeni Üyelik",
+          "href": "https://www.orfoteknik.com/uye-ol"
+        },
+        {
+          "title": "Üye Girişi",
+          "href": "https://www.orfoteknik.com/uye-girisi"
+        },
+        {
+          "title": "Şifremi Unuttum",
+          "href": "https://www.orfoteknik.com/sifremi-unuttum"
+        }
+      ],
+      "text": "ÜYELİK Yeni Üyelik Üye Girişi Şifremi Unuttum"
+    },
+    {
+      "title": "KURUMSAL",
+      "links": [
+        {
+          "title": "Ana Sayfa",
+          "href": "https://www.orfoteknik.com/"
+        },
+        {
+          "title": "Ürün arama",
+          "href": "https://www.orfoteknik.com/arama"
+        },
+        {
+          "title": "Sepet Sayfası",
+          "href": "https://www.orfoteknik.com/sepet"
+        },
+        {
+          "title": "Kurumsal Satış",
+          "href": "https://www.orfoteknik.com/sayfa/kurumsal-satis"
+        },
+        {
+          "title": "İletişim",
+          "href": "https://www.orfoteknik.com/iletisim"
+        }
+      ],
+      "text": "KURUMSAL Ana Sayfa Ürün arama Sepet Sayfası Kurumsal Satış İletişim"
+    },
+    {
+      "title": "HAKKIMIZDA",
+      "links": [
+        {
+          "title": "Hakkımızda",
+          "href": "https://www.orfoteknik.com/sayfa/hakkimizda"
+        },
+        {
+          "title": "Mesafeli Satış Sözleşmesi",
+          "href": "https://www.orfoteknik.com/sayfa/mesafeli-satis-sozlesmesi"
+        },
+        {
+          "title": "Gizlilik ve Güvenlik",
+          "href": "https://www.orfoteknik.com/sayfa/gizlilik-ve-guvenlik"
+        },
+        {
+          "title": "İptal İade Koşullari",
+          "href": "https://www.orfoteknik.com/sayfa/iptal-ve-iade-sartlari"
+        },
+        {
+          "title": "Kişisel Veriler Politikası",
+          "href": "https://www.orfoteknik.com/sayfa/kisisel-veriler-politikasi"
+        }
+      ],
+      "text": "HAKKIMIZDA Hakkımızda Mesafeli Satış Sözleşmesi Gizlilik ve Güvenlik İptal İade Koşullari Kişisel Veriler Politikası"
+    },
+    {
+      "title": "",
+      "links": [],
+      "text": "Adres: Özveren Caddesi No:5/B Çankaya/Ankara Tel: 0312 230 20 04 info@orfoteknik.com.tr"
+    }
+  ],
+  "sourceImage": "https://www.orfoteknik.com/idea/rq/53/themes/selftpl_6938183c5d504/assets/uploads/logo.png?revision=8.4.4.4-6-1796985267",
+  "navigation": [
+    {
+      "title": "Fotoğraf Makinesi",
+      "slug": "fotograf-makineleri",
+      "href": "/kategori/fotograf-makineleri",
+      "subcategories": [
+        {
+          "title": "Analog Fotoğraf Makinesi",
+          "href": "/kategori/analog-fotograf-makinesi",
+          "slug": "analog-fotograf-makinesi"
+        },
+        {
+          "title": "Aynasız Fotoğraf Makinesi",
+          "href": "/kategori/aynasiz-fotograf-makinesi",
+          "slug": "aynasiz-fotograf-makinesi"
+        },
+        {
+          "title": "Dijital Fotoğraf Makinesi",
+          "href": "/kategori/dijital-fotograf-makinesi",
+          "slug": "dijital-fotograf-makinesi"
+        },
+        {
+          "title": "DSLR Fotoğraf Makinesi",
+          "href": "/kategori/dslr-fotograf-makinesi",
+          "slug": "dslr-fotograf-makinesi"
+        },
+        {
+          "title": "Fotoğraf Makinesi Aksesuarları",
+          "href": "/kategori/fotograf-makinesi-aksesuarlari",
+          "slug": "fotograf-makinesi-aksesuarlari"
+        },
+        {
+          "title": "Instax Fotoğraf Makinesi",
+          "href": "/kategori/instax-fotograf-makinesi",
+          "slug": "instax-fotograf-makinesi"
+        },
+        {
+          "title": "Instax Fotoğraf Yazıcısı",
+          "href": "/kategori/instax-fotograf-yazicisi",
+          "slug": "instax-fotograf-yazicisi"
+        },
+        {
+          "title": "Polaroid Fotoğraf Makinesi",
+          "href": "/kategori/polaroid-fotograf-makinesi",
+          "slug": "polaroid-fotograf-makinesi"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/639/whatsapp-image-2026-12-18-at-15-54-11_min.jpeg?revision=1797598478",
+      "productCount": 188,
+      "featuredProduct": {
+        "slug": "instax-mini-evo-2-siyah-20-li-film",
+        "title": "Instax Mini Evo 2 Fotoğraf Makinesi Siyah + 20'li Film",
+        "brand": "Fujifilm",
+        "price": "22.999,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/639/whatsapp-image-2026-12-18-at-15-54-11_min.jpeg?revision=1797598478"
+      }
+    },
+    {
+      "title": "Lens",
+      "slug": "lensler",
+      "href": "/kategori/lensler",
+      "subcategories": [
+        {
+          "title": "Lens",
+          "href": "/kategori/lens",
+          "slug": "lens"
+        },
+        {
+          "title": "Lens Kapağı",
+          "href": "/kategori/lens-kapagi",
+          "slug": "lens-kapagi"
+        },
+        {
+          "title": "Mount Adaptör",
+          "href": "/kategori/mount-adaptor",
+          "slug": "mount-adaptor"
+        },
+        {
+          "title": "Parasoley",
+          "href": "/kategori/parasoley",
+          "slug": "parasoley"
+        },
+        {
+          "title": "Filtre",
+          "href": "/kategori/filtre",
+          "slug": "filtre"
+        },
+        {
+          "title": "UV Filtre",
+          "href": "/kategori/uv-filtre",
+          "slug": "uv-filtre"
+        },
+        {
+          "title": "Polarize Filtre",
+          "href": "/kategori/polarize-filtre",
+          "slug": "polarize-filtre"
+        },
+        {
+          "title": "Filtre Kitleri",
+          "href": "/kategori/filtre-kitleri",
+          "slug": "filtre-kitleri"
+        },
+        {
+          "title": "ND Filtre",
+          "href": "/kategori/nd-filtre",
+          "slug": "nd-filtre"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/549/canon-rf-100-400mm-f-5-6-8-is-usm-lens-85760-1_min.jpeg?revision=1778057838",
+      "productCount": 75,
+      "featuredProduct": {
+        "slug": "canon-rf-100-400mm-f5-6-8-is-usm-lens",
+        "title": "Canon RF 100-400mm F5.6-8 IS USM Lens",
+        "brand": "Canon",
+        "price": "44.900,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/549/canon-rf-100-400mm-f-5-6-8-is-usm-lens-85760-1_min.jpeg?revision=1778057838"
+      }
+    },
+    {
+      "title": "Işık",
+      "slug": "isik-1",
+      "href": "/kategori/isik-1",
+      "subcategories": [
+        {
+          "title": "Tepe Flaş",
+          "href": "/kategori/tepe-flas",
+          "slug": "tepe-flas"
+        },
+        {
+          "title": "Flaş Tetikleyici",
+          "href": "/kategori/flas-tetikleyici",
+          "slug": "flas-tetikleyici"
+        },
+        {
+          "title": "Tepe Flaş Ekipmanları",
+          "href": "/kategori/tepe-flas-ekipmanlari",
+          "slug": "tepe-flas-ekipmanlari"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/583/gdx-ml40rgb-tasinabilir-video-rgb-led-isik-3756-1_min.jpg?revision=1794997131",
+      "productCount": 17,
+      "featuredProduct": {
+        "slug": "gdx-ml60rgb-60w-rgb-bataryali-led-ikili-set-60x90-gridli-softbox-2-6m-isik-ayakli",
+        "title": "GDX ML60RGB 60W RGB Bataryalı Led İkili Set 60x90 Gridli Softbox 2.6m Işık Ayaklı",
+        "brand": "GDX",
+        "price": "26.999,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/583/gdx-ml40rgb-tasinabilir-video-rgb-led-isik-3756-1_min.jpg?revision=1794997131"
+      }
+    },
+    {
+      "title": "Kamera",
+      "slug": "kamera",
+      "href": "/kategori/kamera",
+      "subcategories": [
+        {
+          "title": "Video Kamera",
+          "href": "/kategori/video-kamera",
+          "slug": "video-kamera"
+        },
+        {
+          "title": "Aksiyon Kamera",
+          "href": "/kategori/aksiyon-kamera",
+          "slug": "aksiyon-kamera"
+        },
+        {
+          "title": "Aksiyon Kamera Aksesuarları",
+          "href": "/kategori/aksiyon-kamera-aksesuarlari",
+          "slug": "aksiyon-kamera-aksesuarlari"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/630/dji-osmo-action-diving-accessory-kit-67169_min.webp?revision=1797945513",
+      "productCount": 32,
+      "featuredProduct": {
+        "slug": "dji-osmo-action-diving-accessory-kit",
+        "title": "DJI Osmo Action 6 Dalış Aksesuar Kiti",
+        "brand": "DJI",
+        "price": "5.999,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/630/dji-osmo-action-diving-accessory-kit-67169_min.webp?revision=1797945513"
+      }
+    },
+    {
+      "title": "Drone",
+      "slug": "drone-1",
+      "href": "/kategori/drone-1",
+      "subcategories": [
+        {
+          "title": "Drone",
+          "href": "/kategori/drone-modelleri",
+          "slug": "drone-modelleri"
+        },
+        {
+          "title": "Drone Aksesuarları",
+          "href": "/kategori/drone-aksesuarlari",
+          "slug": "drone-aksesuarlari"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/635/4ceb8eda13fb4ae29abed3c82a085cb5-ultra-6659d1f_min.webp?revision=1797950465",
+      "productCount": 35,
+      "featuredProduct": {
+        "slug": "dji-avata-360-intelligent-flight-battery",
+        "title": "DJI Avata 360 Intelligent Flight Battery",
+        "brand": "DJI",
+        "price": "5.512,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/635/4ceb8eda13fb4ae29abed3c82a085cb5-ultra-6659d1f_min.webp?revision=1797950465"
+      }
+    },
+    {
+      "title": "Gimbal",
+      "slug": "gimbal-1",
+      "href": "/kategori/gimbal-1",
+      "subcategories": [
+        {
+          "title": "Foto & Kamera Gimbal",
+          "href": "/kategori/foto-kamera-gimbal",
+          "slug": "foto-kamera-gimbal"
+        },
+        {
+          "title": "Telefon Gimbal",
+          "href": "/kategori/telefon-gimbal",
+          "slug": "telefon-gimbal"
+        },
+        {
+          "title": "Gimbal Aksesuarları",
+          "href": "/kategori/gimbal-aksesuarlari",
+          "slug": "gimbal-aksesuarlari"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/559/dji-osmo-pocket-4p-vlog-combo-b9-43f_min.webp?revision=1790234018",
+      "productCount": 22,
+      "featuredProduct": {
+        "slug": "dji-osmo-pocket-4p-vlog-combo",
+        "title": "DJI Osmo Pocket 4P Vlog Combo",
+        "brand": "DJI",
+        "price": "47.399,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/559/dji-osmo-pocket-4p-vlog-combo-b9-43f_min.webp?revision=1790234018"
+      }
+    },
+    {
+      "title": "Baskı",
+      "slug": "baski-ekipmanlari-yazicilar",
+      "href": "/kategori/baski-ekipmanlari-yazicilar",
+      "subcategories": [
+        {
+          "title": "Fotoğraf Kağıdı",
+          "href": "/kategori/fotograf-kagidi",
+          "slug": "fotograf-kagidi"
+        },
+        {
+          "title": "Inkjet Kağıt",
+          "href": "/kategori/inkjet-kagit",
+          "slug": "inkjet-kagit"
+        },
+        {
+          "title": "Minilab Kağıt",
+          "href": "/kategori/minilab-kagit",
+          "slug": "minilab-kagit"
+        },
+        {
+          "title": "Termal Kağıt",
+          "href": "/kategori/termal-kagit",
+          "slug": "termal-kagit"
+        },
+        {
+          "title": "Fotoğraf Yazıcısı",
+          "href": "/kategori/fotograf-yazicisi",
+          "slug": "fotograf-yazicisi"
+        },
+        {
+          "title": "Kartuş",
+          "href": "/kategori/kartus",
+          "slug": "kartus"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/623/pixma-pro-200s-gallery-01-f96887ca62b94e23b508cb6fc53983b5_min.avif?revision=1797334117",
+      "productCount": 12,
+      "featuredProduct": {
+        "slug": "canon-pixma-pro-200s-a3-fotograf-yazicisi",
+        "title": "Canon PIXMA PRO-200S Kablosuz Mürekkep Püskürtmeli Fotoğraf Yazıcısı",
+        "brand": "Canon",
+        "price": "30.999,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/623/pixma-pro-200s-gallery-01-f96887ca62b94e23b508cb6fc53983b5_min.avif?revision=1797334117"
+      }
+    },
+    {
+      "title": "Film",
+      "slug": "film",
+      "href": "/kategori/film",
+      "subcategories": [
+        {
+          "title": "36'lık Film",
+          "href": "/kategori/36lik-film",
+          "slug": "36lik-film"
+        },
+        {
+          "title": "Instax Film",
+          "href": "/kategori/instax-film",
+          "slug": "instax-film"
+        },
+        {
+          "title": "Instax mini Film",
+          "href": "/kategori/instax-mini-film",
+          "slug": "instax-mini-film"
+        },
+        {
+          "title": "Instax Square Film",
+          "href": "/kategori/instax-square-film",
+          "slug": "instax-square-film"
+        },
+        {
+          "title": "Instax Wide Film",
+          "href": "/kategori/instax-wide-film",
+          "slug": "instax-wide-film"
+        },
+        {
+          "title": "Polaroid Film",
+          "href": "/kategori/polaroid-film",
+          "slug": "polaroid-film"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/641/mini10sprinkles-0001-instax-mini-film-sprinkles_min.jpg?revision=1797601832",
+      "productCount": 40,
+      "featuredProduct": {
+        "slug": "instax-mini-10-lu-film-sprinkles",
+        "title": "Instax Mini 10'lu Film Sprinkles",
+        "brand": "Fujifilm",
+        "price": "599,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/641/mini10sprinkles-0001-instax-mini-film-sprinkles_min.jpg?revision=1797601832"
+      }
+    },
+    {
+      "title": "Albüm",
+      "slug": "album",
+      "href": "/kategori/album",
+      "subcategories": [
+        {
+          "title": "Instax mini Albüm",
+          "href": "/kategori/instax-mini-album",
+          "slug": "instax-mini-album"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/589/0004-layer2copy3_min.jpg?revision=1779198454",
+      "productCount": 3,
+      "featuredProduct": {
+        "slug": "instax-mini-laporta-album-lila",
+        "title": "İnstax Mini Laporta Albüm Lila",
+        "brand": "Fujifilm",
+        "price": "899,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/589/0004-layer2copy3_min.jpg?revision=1779198454"
+      }
+    },
+    {
+      "title": "Hafıza Kartı",
+      "slug": "hafiza-karti",
+      "href": "/kategori/hafiza-karti",
+      "subcategories": [
+        {
+          "title": "CFast Kart",
+          "href": "/kategori/cfast-kart",
+          "slug": "cfast-kart"
+        },
+        {
+          "title": "CFexpress Kart",
+          "href": "/kategori/cfexpress-kart",
+          "slug": "cfexpress-kart"
+        },
+        {
+          "title": "CompactFlash",
+          "href": "/kategori/compactflash",
+          "slug": "compactflash"
+        },
+        {
+          "title": "Kart Okuyucu",
+          "href": "/kategori/kart-okuyucu",
+          "slug": "kart-okuyucu"
+        },
+        {
+          "title": "microSD Kart",
+          "href": "/kategori/microsd-kart",
+          "slug": "microsd-kart"
+        },
+        {
+          "title": "SD Kart",
+          "href": "/kategori/sd-kart",
+          "slug": "sd-kart"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/602/sandisk-quickflow-sd-usb-c-kart-okuyucu-101086_min.webp?revision=1795257466",
+      "productCount": 50,
+      "featuredProduct": {
+        "slug": "sandisk-quickflow-sd-usb-c-kart-okuyucu",
+        "title": "Sandisk QuickFlow SD USB-C Kart Okuyucu",
+        "brand": "Sandisk",
+        "price": "1.799,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/602/sandisk-quickflow-sd-usb-c-kart-okuyucu-101086_min.webp?revision=1795257466"
+      }
+    },
+    {
+      "title": "Çanta",
+      "slug": "canta",
+      "href": "/kategori/canta",
+      "subcategories": [
+        {
+          "title": "Instax Çanta",
+          "href": "/kategori/instax-canta",
+          "slug": "instax-canta"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/756/benro-ranger-600n-backpack-black-8910-1_min.jpg?revision=1770726021",
+      "productCount": 28,
+      "featuredProduct": {
+        "slug": "benro-ranger-600n-siyah-sirt-cantasi",
+        "title": "Benro Ranger 600N Siyah Sırt Çantası",
+        "brand": "Benro",
+        "price": "16.285,50 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/756/benro-ranger-600n-backpack-black-8910-1_min.jpg?revision=1770726021"
+      }
+    },
+    {
+      "title": "Tripod",
+      "slug": "tripod-monopod",
+      "href": "/kategori/tripod-monopod",
+      "subcategories": [
+        {
+          "title": "Tripod",
+          "href": "/kategori/tripod",
+          "slug": "tripod"
+        },
+        {
+          "title": "Video Tripod",
+          "href": "/kategori/video-tripod",
+          "slug": "video-tripod"
+        },
+        {
+          "title": "Monopod",
+          "href": "/kategori/monopod",
+          "slug": "monopod"
+        },
+        {
+          "title": "Tripod/Monopod Aksesuarları",
+          "href": "/kategori/tripod-monopod-aksesuarlari",
+          "slug": "tripod-monopod-aksesuarlari"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/565/slik-300hc-179cm-cantali-tripod-31184-1_min.jpeg?revision=1791201198",
+      "productCount": 40,
+      "featuredProduct": {
+        "slug": "slik-able-300hc-profesyonel-tripod",
+        "title": "Slik Able 300HC Profesyonel Tripod",
+        "brand": "Slik",
+        "price": "9.400,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/565/slik-300hc-179cm-cantali-tripod-31184-1_min.jpeg?revision=1791201198"
+      }
+    },
+    {
+      "title": "Mikrofon",
+      "slug": "mikrofon-modelleri",
+      "href": "/kategori/mikrofon-modelleri",
+      "subcategories": [
+        {
+          "title": "Mikrofon",
+          "href": "/kategori/mikrofon",
+          "slug": "mikrofon"
+        },
+        {
+          "title": "Mikrofon Aksesuarları",
+          "href": "/kategori/mikrofon-aksesuarlari",
+          "slug": "mikrofon-aksesuarlari"
+        },
+        {
+          "title": "Ses Kayıt Cihazları",
+          "href": "/kategori/ses-kayit-cihazlari",
+          "slug": "ses-kayit-cihazlari"
+        }
+      ],
+      "previewImage": "https://www.orfoteknik.com/idea/rq/53/myassets/products/702/air-se-01-pt01_min.jpg?revision=1792569683",
+      "productCount": 30,
+      "featuredProduct": {
+        "slug": "saramonic-air-se-type-c-2-kisilik-kablosuz-yaka-ve-el-mikrofonu-artikel-no-1253063",
+        "title": "Saramonic Air SE Type-C 2 Kişilik Kablosuz Yaka ve El Mikrofonu",
+        "brand": "Saramonic",
+        "price": "3.099,00 TL",
+        "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/702/air-se-01-pt01_min.jpg?revision=1792569683"
+      }
+    }
+  ],
+  "brands": [
+    {
+      "slug": "ayex",
+      "name": "Ayex",
+      "href": "https://www.orfoteknik.com/marka/ayex",
+      "image": ""
+    },
+    {
+      "slug": "b-w",
+      "name": "B+W",
+      "href": "https://www.orfoteknik.com/marka/b-w",
+      "image": ""
+    },
+    {
+      "slug": "benro",
+      "name": "Benro",
+      "href": "https://www.orfoteknik.com/marka/benro",
+      "image": ""
+    },
+    {
+      "slug": "blackmagic",
+      "name": "Blackmagic",
+      "href": "https://www.orfoteknik.com/marka/blackmagic",
+      "image": ""
+    },
+    {
+      "slug": "canon",
+      "name": "Canon",
+      "href": "https://www.orfoteknik.com/marka/canon",
+      "image": ""
+    },
+    {
+      "slug": "delkin",
+      "name": "Delkin",
+      "href": "https://www.orfoteknik.com/marka/delkin",
+      "image": ""
+    },
+    {
+      "slug": "delkin-devices",
+      "name": "Delkin Devices",
+      "href": "https://www.orfoteknik.com/marka/delkin-devices",
+      "image": ""
+    },
+    {
+      "slug": "dji",
+      "name": "DJI",
+      "href": "https://www.orfoteknik.com/marka/dji",
+      "image": ""
+    },
+    {
+      "slug": "duracell",
+      "name": "Duracell",
+      "href": "https://www.orfoteknik.com/marka/duracell",
+      "image": ""
+    },
+    {
+      "slug": "emolux",
+      "name": "Emolux",
+      "href": "https://www.orfoteknik.com/marka/emolux",
+      "image": ""
+    },
+    {
+      "slug": "epson",
+      "name": "Epson",
+      "href": "https://www.orfoteknik.com/marka/epson",
+      "image": ""
+    },
+    {
+      "slug": "feiyutech",
+      "name": "FeiyuTech",
+      "href": "https://www.orfoteknik.com/marka/feiyutech",
+      "image": ""
+    },
+    {
+      "slug": "fortinge",
+      "name": "Fortinge",
+      "href": "https://www.orfoteknik.com/marka/fortinge",
+      "image": ""
+    },
+    {
+      "slug": "fujifilm",
+      "name": "Fujifilm",
+      "href": "https://www.orfoteknik.com/marka/fujifilm",
+      "image": ""
+    },
+    {
+      "slug": "gdx",
+      "name": "GDX",
+      "href": "https://www.orfoteknik.com/marka/gdx",
+      "image": ""
+    },
+    {
+      "slug": "gitzo",
+      "name": "Gitzo",
+      "href": "https://www.orfoteknik.com/marka/gitzo",
+      "image": ""
+    },
+    {
+      "slug": "godox",
+      "name": "Godox",
+      "href": "https://www.orfoteknik.com/marka/godox",
+      "image": ""
+    },
+    {
+      "slug": "gopro",
+      "name": "GoPro",
+      "href": "https://www.orfoteknik.com/marka/gopro",
+      "image": ""
+    },
+    {
+      "slug": "gorillapod",
+      "name": "GorillaPod",
+      "href": "https://www.orfoteknik.com/marka/gorillapod",
+      "image": ""
+    },
+    {
+      "slug": "greentech",
+      "name": "Greentech",
+      "href": "https://www.orfoteknik.com/marka/greentech",
+      "image": ""
+    },
+    {
+      "slug": "hlypro",
+      "name": "Hlypro",
+      "href": "https://www.orfoteknik.com/marka/hlypro",
+      "image": ""
+    },
+    {
+      "slug": "hohem",
+      "name": "Hohem",
+      "href": "https://www.orfoteknik.com/marka/hohem",
+      "image": ""
+    },
+    {
+      "slug": "hoya",
+      "name": "Hoya",
+      "href": "https://www.orfoteknik.com/marka/hoya",
+      "image": ""
+    },
+    {
+      "slug": "hp",
+      "name": "HP",
+      "href": "https://www.orfoteknik.com/marka/hp",
+      "image": ""
+    },
+    {
+      "slug": "insta360",
+      "name": "Insta360",
+      "href": "https://www.orfoteknik.com/marka/insta360",
+      "image": ""
+    },
+    {
+      "slug": "instax-fujifilm",
+      "name": "Instax Fujifilm",
+      "href": "https://www.orfoteknik.com/marka/instax-fujifilm",
+      "image": ""
+    },
+    {
+      "slug": "jieyang",
+      "name": "Jieyang",
+      "href": "https://www.orfoteknik.com/marka/jieyang",
+      "image": ""
+    },
+    {
+      "slug": "joby",
+      "name": "Joby",
+      "href": "https://www.orfoteknik.com/marka/joby",
+      "image": ""
+    },
+    {
+      "slug": "k-f-concept",
+      "name": "K&F Concept",
+      "href": "https://www.orfoteknik.com/marka/k-f-concept",
+      "image": ""
+    },
+    {
+      "slug": "kingjoy",
+      "name": "KINGJOY",
+      "href": "https://www.orfoteknik.com/marka/kingjoy",
+      "image": ""
+    },
+    {
+      "slug": "kodak",
+      "name": "Kodak",
+      "href": "https://www.orfoteknik.com/marka/kodak",
+      "image": ""
+    },
+    {
+      "slug": "laowa",
+      "name": "Laowa",
+      "href": "https://www.orfoteknik.com/marka/laowa",
+      "image": ""
+    },
+    {
+      "slug": "lastolite",
+      "name": "Lastolite",
+      "href": "https://www.orfoteknik.com/marka/lastolite",
+      "image": ""
+    },
+    {
+      "slug": "leofoto",
+      "name": "LEOFOTO",
+      "href": "https://www.orfoteknik.com/marka/leofoto",
+      "image": ""
+    },
+    {
+      "slug": "lexar",
+      "name": "Lexar",
+      "href": "https://www.orfoteknik.com/marka/lexar",
+      "image": ""
+    },
+    {
+      "slug": "life",
+      "name": "Life",
+      "href": "https://www.orfoteknik.com/marka/life",
+      "image": ""
+    },
+    {
+      "slug": "lilliput",
+      "name": "Lilliput",
+      "href": "https://www.orfoteknik.com/marka/lilliput",
+      "image": ""
+    },
+    {
+      "slug": "lowepro",
+      "name": "Lowepro",
+      "href": "https://www.orfoteknik.com/marka/lowepro",
+      "image": ""
+    },
+    {
+      "slug": "manfrotto",
+      "name": "Manfrotto",
+      "href": "https://www.orfoteknik.com/marka/manfrotto",
+      "image": ""
+    },
+    {
+      "slug": "manfrotto-bags",
+      "name": "Manfrotto Bags",
+      "href": "https://www.orfoteknik.com/marka/manfrotto-bags",
+      "image": ""
+    },
+    {
+      "slug": "mcoplus",
+      "name": "Mcoplus",
+      "href": "https://www.orfoteknik.com/marka/mcoplus",
+      "image": ""
+    },
+    {
+      "slug": "milica",
+      "name": "Milica",
+      "href": "https://www.orfoteknik.com/marka/milica",
+      "image": ""
+    },
+    {
+      "slug": "national-geographic",
+      "name": "National Geographic",
+      "href": "https://www.orfoteknik.com/marka/national-geographic",
+      "image": ""
+    },
+    {
+      "slug": "nikon",
+      "name": "Nikon",
+      "href": "https://www.orfoteknik.com/marka/nikon",
+      "image": ""
+    },
+    {
+      "slug": "olympus",
+      "name": "Olympus",
+      "href": "https://www.orfoteknik.com/marka/olympus",
+      "image": ""
+    },
+    {
+      "slug": "om-system",
+      "name": "OM System",
+      "href": "https://www.orfoteknik.com/marka/om-system",
+      "image": ""
+    },
+    {
+      "slug": "patona",
+      "name": "Patona",
+      "href": "https://www.orfoteknik.com/marka/patona",
+      "image": ""
+    },
+    {
+      "slug": "phottix",
+      "name": "Phottix",
+      "href": "https://www.orfoteknik.com/marka/phottix",
+      "image": ""
+    },
+    {
+      "slug": "polaroid",
+      "name": "Polaroid",
+      "href": "https://www.orfoteknik.com/marka/polaroid",
+      "image": ""
+    },
+    {
+      "slug": "polarpro",
+      "name": "PolarPro",
+      "href": "https://www.orfoteknik.com/marka/polarpro",
+      "image": ""
+    },
+    {
+      "slug": "portkeys",
+      "name": "Portkeys",
+      "href": "https://www.orfoteknik.com/marka/portkeys",
+      "image": ""
+    },
+    {
+      "slug": "profoto",
+      "name": "Profoto",
+      "href": "https://www.orfoteknik.com/marka/profoto",
+      "image": ""
+    },
+    {
+      "slug": "red",
+      "name": "Red",
+      "href": "https://www.orfoteknik.com/marka/red",
+      "image": ""
+    },
+    {
+      "slug": "rode",
+      "name": "Rode",
+      "href": "https://www.orfoteknik.com/marka/rode",
+      "image": ""
+    },
+    {
+      "slug": "sandisk",
+      "name": "Sandisk",
+      "href": "https://www.orfoteknik.com/marka/sandisk",
+      "image": ""
+    },
+    {
+      "slug": "saramonic",
+      "name": "Saramonic",
+      "href": "https://www.orfoteknik.com/marka/saramonic",
+      "image": ""
+    },
+    {
+      "slug": "sekonic",
+      "name": "Sekonic",
+      "href": "https://www.orfoteknik.com/marka/sekonic",
+      "image": ""
+    },
+    {
+      "slug": "sennheiser",
+      "name": "Sennheiser",
+      "href": "https://www.orfoteknik.com/marka/sennheiser",
+      "image": ""
+    },
+    {
+      "slug": "sjcam",
+      "name": "SJCAM",
+      "href": "https://www.orfoteknik.com/marka/sjcam",
+      "image": ""
+    },
+    {
+      "slug": "slik",
+      "name": "Slik",
+      "href": "https://www.orfoteknik.com/marka/slik",
+      "image": ""
+    },
+    {
+      "slug": "smallrig",
+      "name": "SmallRig",
+      "href": "https://www.orfoteknik.com/marka/smallrig",
+      "image": ""
+    },
+    {
+      "slug": "sony",
+      "name": "Sony",
+      "href": "https://www.orfoteknik.com/marka/sony",
+      "image": ""
+    },
+    {
+      "slug": "suneast",
+      "name": "SUNEAST",
+      "href": "https://www.orfoteknik.com/marka/suneast",
+      "image": ""
+    },
+    {
+      "slug": "tamron",
+      "name": "Tamron",
+      "href": "https://www.orfoteknik.com/marka/tamron",
+      "image": ""
+    },
+    {
+      "slug": "tenba",
+      "name": "Tenba",
+      "href": "https://www.orfoteknik.com/marka/tenba",
+      "image": ""
+    },
+    {
+      "slug": "tilta",
+      "name": "Tilta",
+      "href": "https://www.orfoteknik.com/marka/tilta",
+      "image": ""
+    },
+    {
+      "slug": "transcend",
+      "name": "TRANSCEND",
+      "href": "https://www.orfoteknik.com/marka/transcend",
+      "image": ""
+    },
+    {
+      "slug": "vanguard",
+      "name": "Vanguard",
+      "href": "https://www.orfoteknik.com/marka/vanguard",
+      "image": ""
+    },
+    {
+      "slug": "verbatim",
+      "name": "Verbatim",
+      "href": "https://www.orfoteknik.com/marka/verbatim",
+      "image": ""
+    },
+    {
+      "slug": "viltrox",
+      "name": "Viltrox",
+      "href": "https://www.orfoteknik.com/marka/viltrox",
+      "image": ""
+    },
+    {
+      "slug": "wise",
+      "name": "Wise",
+      "href": "https://www.orfoteknik.com/marka/wise",
+      "image": ""
+    },
+    {
+      "slug": "yaber",
+      "name": "Yaber",
+      "href": "https://www.orfoteknik.com/marka/yaber",
+      "image": ""
+    },
+    {
+      "slug": "yashica",
+      "name": "Yashica",
+      "href": "https://www.orfoteknik.com/marka/yashica",
+      "image": ""
+    },
+    {
+      "slug": "yololiv",
+      "name": "YoloLiv",
+      "href": "https://www.orfoteknik.com/marka/yololiv",
+      "image": ""
+    },
+    {
+      "slug": "yunteng",
+      "name": "Yunteng",
+      "href": "https://www.orfoteknik.com/marka/yunteng",
+      "image": ""
+    },
+    {
+      "slug": "zhiyun",
+      "name": "Zhiyun",
+      "href": "https://www.orfoteknik.com/marka/zhiyun",
+      "image": ""
+    },
+    {
+      "slug": "zhiyun-cinepeer",
+      "name": "Zhiyun CINEPEER",
+      "href": "https://www.orfoteknik.com/marka/zhiyun-cinepeer",
+      "image": ""
+    }
+  ],
+  "brandStory": {
+    "title": "Orfo Teknik: Fotoğrafçılık Tutkunuzun Profesyonel Adresi",
+    "paragraphs": [
+      "Fotoğrafçılık dünyasının nostaljik dokusunu modern teknolojiyle buluşturan Orfo Teknik, analog fotoğraf makinelerinden en yeni nesil dijital kamera sistemlerine kadar geniş bir ürün yelpazesi sunmaktadır. Ankara merkezli mağazamız ve online satış platformumuz üzerinden; 35mm renkli ve siyah beyaz filmler, tek kullanımlık fotoğraf makineleri ve karanlık oda malzemeleri gibi analog tutkunlarının ihtiyaç duyduğu tüm ekipmanlara güvenle ulaşabilirsiniz. Yetkili satıcısı olduğumuz Fujifilm, Kodak, Nikon, Canon ve DJI gibi dünya devlerinin garantili ürünlerini, en uygun fiyat avantajları ve teknik destek güvencesiyle sunuyoruz. İster Instax şipşak kameralar ile anılarınızı anında kağıda dökün, ister profesyonel DSLR ve aynasız makineler ile sanatınızı bir üst seviyeye taşıyın; Orfo Teknik, fotoğrafçılığa dair her adımda yanınızda. Güvenli alışveriş, hızlı kargo ve uzman müşteri desteği ile Türkiye'nin her yerine fotoğrafçılık ekipmanları ulaştırıyoruz."
+    ]
+  },
+  "departmentSpotlights": [
+    {
+      "id": "aynasiz",
+      "focal": "50mm",
+      "aperture": "f/1.4",
+      "label": "Aynasız & Gövde",
+      "slug": "aynasiz-fotograf-makinesi",
+      "description": "Full-frame ve APS-C aynasız profesyonel kamera gövdeleri ve kitler.",
+      "products": [
+        {
+          "slug": "canon-eos-rp-24-105mm-f-4-7-1-is-stm-aynasiz-dijital-fotograf-makinesi",
+          "title": "Canon EOS RP 24-105mm f/4-7.1 IS STM Aynasız Dijital Fotoğraf Makinesi",
+          "brand": "Canon",
+          "price": "82.000,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/619/canon-eos-rp-24-105mm-f-4-7-1-is-stm-lens-1_min.webp?revision=1796042723",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/619/canon-eos-rp-24-105mm-f-4-7-1-is-stm-lens-1_min.webp?revision=1796042723",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/619/canon-eos-rp-24-105mm-f-4-7-1-is-stm-lens-2_min.webp?revision=1796042723"
+          ],
+          "href": "/urun/canon-eos-rp-24-105mm-f-4-7-1-is-stm-aynasiz-dijital-fotograf-makinesi",
+          "url": "https://www.orfoteknik.com/urun/canon-eos-rp-24-105mm-f-4-7-1-is-stm-aynasiz-dijital-fotograf-makinesi"
+        },
+        {
+          "slug": "canon-eos-r10-18-45mm-is-stm-lens-kit-canon-eurasia-garantili",
+          "title": "Canon EOS R10 + 18-45mm IS STM Lens Kit (Canon Eurasia Garantili)",
+          "brand": "Canon",
+          "price": "70.000,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/564/canon-eos-r10-18-45mm-lens-aynasiz-fotograf-makinesi-resim-13023-1_min.jpg?revision=1796109992",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/564/canon-eos-r10-18-45mm-lens-aynasiz-fotograf-makinesi-resim-13023-1_min.jpg?revision=1796109992",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/564/canon-eos-r10-18-45mm-lens-aynasiz-fotograf-makinesi-resim2-13023-1_min.jpg?revision=1796109992"
+          ],
+          "href": "/urun/canon-eos-r10-18-45mm-is-stm-lens-kit-canon-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/canon-eos-r10-18-45mm-is-stm-lens-kit-canon-eurasia-garantili"
+        },
+        {
+          "slug": "sony-a6700-16-50mm-lens-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+          "title": "Sony A6700 + 16-50mm Lens Aynasız Fotoğraf Makinesi (Sony Eurasia Garantili)",
+          "brand": "Sony",
+          "price": "79.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/551/sony-a6700-16-50mm-kit-akelektronik-1_min.webp?revision=1796035516",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/551/sony-a6700-16-50mm-kit-akelektronik-1_min.webp?revision=1796035516",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/551/sony-a6700-16-50mm-kit-akelektronik-4_min.webp?revision=1796035516"
+          ],
+          "href": "/urun/sony-a6700-16-50mm-lens-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/sony-a6700-16-50mm-lens-aynasiz-fotograf-makinesi-sony-eurasia-garantili"
+        },
+        {
+          "slug": "sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+          "title": "Sony A7 V Body Full Frame Aynasız Fotoğraf Makinesi (Sony Eurasia Garantili)",
+          "brand": "Sony",
+          "price": "125.890,00 TL",
+          "oldPrice": "127.999,00 TL",
+          "discount": "%2",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/550/1764667996-1935439-1_min.webp?revision=1795186070",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/550/1764667996-1935439-1_min.webp?revision=1795186070",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/550/1764668011-img-2624210-1_min.webp?revision=1795186070"
+          ],
+          "href": "/urun/sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili",
+          "url": "https://www.orfoteknik.com/urun/sony-a7-v-body-full-frame-aynasiz-fotograf-makinesi-sony-eurasia-garantili"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "focal": "85mm",
+      "aperture": "f/1.8",
+      "label": "Lens & Filtre",
+      "slug": "lensler",
+      "description": "Prime, zoom objektifler, UV, CPL ve ND optik filtre sistemleri.",
+      "products": [
+        {
+          "slug": "canon-rf-100-400mm-f5-6-8-is-usm-lens",
+          "title": "Canon RF 100-400mm F5.6-8 IS USM Lens",
+          "brand": "Canon",
+          "price": "44.900,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/549/canon-rf-100-400mm-f-5-6-8-is-usm-lens-85760-1_min.jpeg?revision=1778057838",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/549/canon-rf-100-400mm-f-5-6-8-is-usm-lens-85760-1_min.jpeg?revision=1778057838",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/549/canon-rf-100-400mm-f-5-6-8-is-usm-lens-85761-1_min.jpeg?revision=1778057839"
+          ],
+          "href": "/urun/canon-rf-100-400mm-f5-6-8-is-usm-lens",
+          "url": "https://www.orfoteknik.com/urun/canon-rf-100-400mm-f5-6-8-is-usm-lens"
+        },
+        {
+          "slug": "nikon-z-24-200mm-f-4-6-3-vr-lens",
+          "title": "Nikon Z 24-200mm f/4-6.3 VR Lens",
+          "brand": "Nikon",
+          "price": "49.836,00 TL",
+          "oldPrice": "55.373,00 TL",
+          "discount": "%10",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/782/nikon-z-24-200mm-f-4-6-3-vr-lens-80861-1_min.jpeg?revision=1775658309",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/782/nikon-z-24-200mm-f-4-6-3-vr-lens-80861-1_min.jpeg?revision=1775658309",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/782/nikon-z-24-200mm-f-4-6-3-vr-lens-80862-1_min.jpeg?revision=1775658309"
+          ],
+          "href": "/urun/nikon-z-24-200mm-f-4-6-3-vr-lens",
+          "url": "https://www.orfoteknik.com/urun/nikon-z-24-200mm-f-4-6-3-vr-lens"
+        },
+        {
+          "slug": "k-f-concept-95mm-nano-x-variable-nd2-400-1-ile-9-stop-filtre",
+          "title": "K&F Concept 95mm Nano-X Variable ND2-400 (1 ile 9 Stop) Filtre",
+          "brand": "K&F Concept",
+          "price": "10.549,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/601/k-f-concept-95mm-slim-nano-x-variable-fader-ndx-nd2-nd400-ultra-thin-hd-waterproof-anti-scratch-anti-reflection-green-coated-kf01-1905-degisken-nd-filtreler-kf-concept-kf-concept-kf0-1_min.jpg?revision=1795257140",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/601/k-f-concept-95mm-slim-nano-x-variable-fader-ndx-nd2-nd400-ultra-thin-hd-waterproof-anti-scratch-anti-reflection-green-coated-kf01-1905-degisken-nd-filtreler-kf-concept-kf-concept-kf0-1_min.jpg?revision=1795257140",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/601/k-f-concept-95mm-slim-nano-x-variable-fader-ndx-nd2-nd400-ultra-thin-hd-waterproof-anti-scratch-anti-reflection-green-coated-kf01-1905-degisken-nd-filtreler-kf-concept-kf-concept-kf0-1-1_min.jpg?revision=1795257141"
+          ],
+          "href": "/urun/k-f-concept-95mm-nano-x-variable-nd2-400-1-ile-9-stop-filtre",
+          "url": "https://www.orfoteknik.com/urun/k-f-concept-95mm-nano-x-variable-nd2-400-1-ile-9-stop-filtre"
+        },
+        {
+          "slug": "k-f-concept-95mm-cpl-filtre-mrc-28x-sertlestirilmis-nano-x-serisi",
+          "title": "K&F Concept 95mm CPL Filtre MRC 28x Sertleştirilmiş Nano-X Serisi",
+          "brand": "K&F Concept",
+          "price": "6.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/600/kf01-974-1-1200x1200-1_min.jpg?revision=1795256734",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/600/kf01-974-1-1200x1200-1_min.jpg?revision=1795256734",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/600/kf01-974-2-1200x1200-1_min.jpg?revision=1795256734"
+          ],
+          "href": "/urun/k-f-concept-95mm-cpl-filtre-mrc-28x-sertlestirilmis-nano-x-serisi",
+          "url": "https://www.orfoteknik.com/urun/k-f-concept-95mm-cpl-filtre-mrc-28x-sertlestirilmis-nano-x-serisi"
+        }
+      ]
+    },
+    {
+      "id": "analog",
+      "focal": "35mm",
+      "aperture": "f/2.0",
+      "label": "Analog & Film",
+      "slug": "analog-fotograf-makinesi",
+      "description": "35mm analog gövdeler, tek kullanımlık makineler ve filmler.",
+      "products": [
+        {
+          "slug": "kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+          "title": "Kodak Funsaver Yılbaşı Özel Seri Flaşlı 39 Poz (Tek Kullanımlık) Analog Fotoğraf Makinesi",
+          "brand": "Kodak",
+          "price": "1.599,00 TL",
+          "oldPrice": "1.999,00 TL",
+          "discount": "%20",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/467/110001963795025_min.jpg?revision=1795862429",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/467/110001963795025_min.jpg?revision=1795862429",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/467/110001963795026_min.jpg?revision=1795862429"
+          ],
+          "href": "/urun/kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi",
+          "url": "https://www.orfoteknik.com/urun/kodak-funsaver-christmas-ozel-seri-flasli-39-poz-tek-kullanimlik-analog-fotograf-makinesi"
+        },
+        {
+          "slug": "kodak-ec35-35mm-analog-fotograf-makinesi-pembe",
+          "title": "Kodak Ec35 35mm Analog Fotoğraf Makinesi Pembe",
+          "brand": "Kodak",
+          "price": "2.295,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/459/ec35-pink-listing-photo-1c_min.webp?revision=1796799842",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/459/ec35-pink-listing-photo-1c_min.webp?revision=1796799842",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/459/ec35-pink-listing-photo-1c-2_min.webp?revision=1796799842"
+          ],
+          "href": "/urun/kodak-ec35-35mm-analog-fotograf-makinesi-pembe",
+          "url": "https://www.orfoteknik.com/urun/kodak-ec35-35mm-analog-fotograf-makinesi-pembe"
+        },
+        {
+          "slug": "kodak-ec35-35mm-analog-fotograf-makinesi-siyah",
+          "title": "Kodak Ec35 35mm Analog Fotoğraf Makinesi Siyah",
+          "brand": "Kodak",
+          "price": "2.295,00 TL",
+          "oldPrice": "2.999,00 TL",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/460/ec35-blk-listing-photo-1c-1_min.webp?revision=1793868524",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/460/ec35-blk-listing-photo-1c-1_min.webp?revision=1793868524",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/460/ec35-blk-listing-photo-1c-2_min.webp?revision=1793868524"
+          ],
+          "href": "/urun/kodak-ec35-35mm-analog-fotograf-makinesi-siyah",
+          "url": "https://www.orfoteknik.com/urun/kodak-ec35-35mm-analog-fotograf-makinesi-siyah"
+        },
+        {
+          "slug": "kodak-ec35-35mm-analog-fotograf-makinesi-lavanta",
+          "title": "Kodak Ec35 35mm Analog Fotoğraf Makinesi Lavanta",
+          "brand": "Kodak",
+          "price": "2.295,00 TL",
+          "oldPrice": "2.999,00 TL",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/461/ec35-p-listing-photo-1c_min.webp?revision=1793868534",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/461/ec35-p-listing-photo-1c_min.webp?revision=1793868534",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/461/ec35-p-listing-photo-1c-2-56d176a5-3f9f-407b-93c3-7c69f403af89_min.webp?revision=1793868534"
+          ],
+          "href": "/urun/kodak-ec35-35mm-analog-fotograf-makinesi-lavanta",
+          "url": "https://www.orfoteknik.com/urun/kodak-ec35-35mm-analog-fotograf-makinesi-lavanta"
+        }
+      ]
+    },
+    {
+      "id": "drone",
+      "focal": "24mm",
+      "aperture": "f/2.8",
+      "label": "Drone & Gimbal",
+      "slug": "drone-1",
+      "description": "DJI hava görüntüleme platformları ve 3 eksenli sabitleyiciler.",
+      "products": [
+        {
+          "slug": "dji-avata-360-intelligent-flight-battery",
+          "title": "DJI Avata 360 Intelligent Flight Battery",
+          "brand": "DJI",
+          "price": "5.512,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/635/4ceb8eda13fb4ae29abed3c82a085cb5-ultra-6659d1f_min.webp?revision=1797950465",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/635/4ceb8eda13fb4ae29abed3c82a085cb5-ultra-6659d1f_min.webp?revision=1797950465"
+          ],
+          "href": "/urun/dji-avata-360-intelligent-flight-battery",
+          "url": "https://www.orfoteknik.com/urun/dji-avata-360-intelligent-flight-battery"
+        },
+        {
+          "slug": "dji-mini-5-pro-pervane",
+          "title": "DJI Mini 5 Pro Pervane",
+          "brand": "DJI",
+          "price": "1.799,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/634/dji-matrice-4-series-propellers-2-264738e_min.webp?revision=1797501340",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/634/dji-matrice-4-series-propellers-2-264738e_min.webp?revision=1797501340",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/634/dji-matrice-4-series-propellers-1-ddd55af_min.webp?revision=1797501341"
+          ],
+          "href": "/urun/dji-mini-5-pro-pervane",
+          "url": "https://www.orfoteknik.com/urun/dji-mini-5-pro-pervane"
+        },
+        {
+          "slug": "dji-lito-series-intelligent-flight-battery-plus",
+          "title": "DJI Lito Series Intelligent Flight Battery Plus",
+          "brand": "DJI",
+          "price": "5.299,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/633/01-1_min.jpg?revision=1797501190",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/633/01-1_min.jpg?revision=1797501190"
+          ],
+          "href": "/urun/dji-lito-series-intelligent-flight-battery-plus",
+          "url": "https://www.orfoteknik.com/urun/dji-lito-series-intelligent-flight-battery-plus"
+        },
+        {
+          "slug": "dji-neo-2-dijital-alici-verici-digital-transmission-system-hd-video-iletim-modulu",
+          "title": "DJI Neo 2 Dijital Alıcı-Verici (Digital Transmission System) | HD Video İletim Modülü",
+          "brand": "DJI",
+          "price": "4.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/632/dji-neo-2-dijital-alici-verici-1-e5dadc0-50f30e1_min.webp?revision=1797501044",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/632/dji-neo-2-dijital-alici-verici-1-e5dadc0-50f30e1_min.webp?revision=1797501044",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/632/dji-neo-2-dijital-alici-verici-4-ebcd4de-fa001b1_min.webp?revision=1797501044"
+          ],
+          "href": "/urun/dji-neo-2-dijital-alici-verici-digital-transmission-system-hd-video-iletim-modulu",
+          "url": "https://www.orfoteknik.com/urun/dji-neo-2-dijital-alici-verici-digital-transmission-system-hd-video-iletim-modulu"
+        }
+      ]
+    },
+    {
+      "id": "instax",
+      "focal": "60mm",
+      "aperture": "f/12.7",
+      "label": "Instax & Polaroid",
+      "slug": "instax-fotograf-makinesi",
+      "description": "Anlık baskı fotoğraf makineleri, yazıcılar ve şipşak filmler.",
+      "products": [
+        {
+          "slug": "instax-mini-evo-2-siyah-20-li-film",
+          "title": "Instax Mini Evo 2 Fotoğraf Makinesi Siyah + 20'li Film",
+          "brand": "Fujifilm",
+          "price": "22.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/639/whatsapp-image-2026-12-18-at-15-54-11_min.jpeg?revision=1797598478",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/639/whatsapp-image-2026-12-18-at-15-54-11_min.jpeg?revision=1797598478",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/639/7b41e93f-1085-4a1b-bf94-c6935a95ce70-7b41e93f-1085-4a1b-bf94-c6935a95ce70_min.webp?revision=1797598479"
+          ],
+          "href": "/urun/instax-mini-evo-2-siyah-20-li-film",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-evo-2-siyah-20-li-film"
+        },
+        {
+          "slug": "instax-mini-evo-2-siyah",
+          "title": "Instax Mini Evo 2 Fotoğraf Makinesi Siyah",
+          "brand": "Fujifilm",
+          "price": "21.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/638/7b41e93f-1085-4a1b-bf94-c6935a95ce70-7b41e93f-1085-4a1b-bf94-c6935a95ce70_min.webp?revision=1797597836",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/638/7b41e93f-1085-4a1b-bf94-c6935a95ce70-7b41e93f-1085-4a1b-bf94-c6935a95ce70_min.webp?revision=1797597836",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/638/d21318f0-d393-42f3-9e9b-4f99070db2af-d21318f0-d393-42f3-9e9b-4f99070db2af_min.webp?revision=1797597836"
+          ],
+          "href": "/urun/instax-mini-evo-2-siyah",
+          "url": "https://www.orfoteknik.com/urun/instax-mini-evo-2-siyah"
+        },
+        {
+          "slug": "instax-square-2-fotograf-makinesi-kirmizi-20-li-film",
+          "title": "Instax Square 2 Fotoğraf Makinesi Kırmızı + 20'li Film",
+          "brand": "Fujifilm",
+          "price": "9.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/615/20li-kirmizi-kare_min.jpg?revision=1795441446",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/615/20li-kirmizi-kare_min.jpg?revision=1795441446",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/615/1-7_min.jpg?revision=1795441446"
+          ],
+          "href": "/urun/instax-square-2-fotograf-makinesi-kirmizi-20-li-film",
+          "url": "https://www.orfoteknik.com/urun/instax-square-2-fotograf-makinesi-kirmizi-20-li-film"
+        },
+        {
+          "slug": "instax-square-2-fotograf-makinesi-beyaz-20-li-film",
+          "title": "Instax Square 2 Fotoğraf Makinesi Beyaz + 20'li Film",
+          "brand": "Fujifilm",
+          "price": "9.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/614/20li-beyaz-kare_min.jpg?revision=1795441588",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/614/20li-beyaz-kare_min.jpg?revision=1795441588",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/614/1-6_min.jpg?revision=1795441588"
+          ],
+          "href": "/urun/instax-square-2-fotograf-makinesi-beyaz-20-li-film",
+          "url": "https://www.orfoteknik.com/urun/instax-square-2-fotograf-makinesi-beyaz-20-li-film"
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "focal": "105mm",
+      "aperture": "f/4.0",
+      "label": "Işık, Ses & Tripod",
+      "slug": "isik-1",
+      "description": "Tepe flaşları, tetikleyiciler, kablosuz mikrofonlar ve destek sistemleri.",
+      "products": [
+        {
+          "slug": "gdx-ml60rgb-60w-rgb-bataryali-led-ikili-set-60x90-gridli-softbox-2-6m-isik-ayakli",
+          "title": "GDX ML60RGB 60W RGB Bataryalı Led İkili Set 60x90 Gridli Softbox 2.6m Işık Ayaklı",
+          "brand": "GDX",
+          "price": "26.999,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/583/gdx-ml40rgb-tasinabilir-video-rgb-led-isik-3756-1_min.jpg?revision=1794997131",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/583/gdx-ml40rgb-tasinabilir-video-rgb-led-isik-3756-1_min.jpg?revision=1794997131",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/583/gdx-ml40rgb-tasinabilir-video-rgb-led-isik-3759-1_min.jpg?revision=1794997131"
+          ],
+          "href": "/urun/gdx-ml60rgb-60w-rgb-bataryali-led-ikili-set-60x90-gridli-softbox-2-6m-isik-ayakli",
+          "url": "https://www.orfoteknik.com/urun/gdx-ml60rgb-60w-rgb-bataryali-led-ikili-set-60x90-gridli-softbox-2-6m-isik-ayakli"
+        },
+        {
+          "slug": "godox-v100-canon-uyumlu-yuvarlak-kafa-flas",
+          "title": "Godox V100 Canon Uyumlu Yuvarlak Kafa Flaş",
+          "brand": "Godox",
+          "price": "18.900,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/562/fdca31821-13-1_min.jpg?revision=1778763205",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/562/fdca31821-13-1_min.jpg?revision=1778763205",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/562/fdca31821-8-1_min.jpg?revision=1778763205"
+          ],
+          "href": "/urun/godox-v100-canon-uyumlu-yuvarlak-kafa-flas",
+          "url": "https://www.orfoteknik.com/urun/godox-v100-canon-uyumlu-yuvarlak-kafa-flas"
+        },
+        {
+          "slug": "canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+          "title": "Canon Speedlite EL-1 (Sürüm 2) E-TTL II Flaş",
+          "brand": "Canon",
+          "price": "65.449,00 TL",
+          "oldPrice": "72.000,00 TL",
+          "discount": "%9",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/792/canon-speedlite-el-1-tepe-flasi-2-surum-198853-1_min.jpeg?revision=1796287956",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/792/canon-speedlite-el-1-tepe-flasi-2-surum-198853-1_min.jpeg?revision=1796287956",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/792/canon-speedlite-el-1-tepe-flasi-2-surum-198856-1_min.jpeg?revision=1796287956"
+          ],
+          "href": "/urun/canon-speedlite-el-1-surum-2-e-ttl-ii-flas",
+          "url": "https://www.orfoteknik.com/urun/canon-speedlite-el-1-surum-2-e-ttl-ii-flas"
+        },
+        {
+          "slug": "godox-v1pro-sony-uyumlu-yuvarlak-kafa-flas",
+          "title": "Godox V1Pro Sony Uyumlu Yuvarlak Kafa Flaş",
+          "brand": "Godox",
+          "price": "15.899,00 TL",
+          "oldPrice": "",
+          "discount": "",
+          "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/746/v1pro-06-1_min.jpg?revision=1769674809",
+          "images": [
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/746/v1pro-06-1_min.jpg?revision=1769674809",
+            "https://www.orfoteknik.com/idea/rq/53/myassets/products/746/v1pro-09-1_min.jpg?revision=1769674809"
+          ],
+          "href": "/urun/godox-v1pro-sony-uyumlu-yuvarlak-kafa-flas",
+          "url": "https://www.orfoteknik.com/urun/godox-v1pro-sony-uyumlu-yuvarlak-kafa-flas"
+        }
+      ]
+    }
+  ]
+}

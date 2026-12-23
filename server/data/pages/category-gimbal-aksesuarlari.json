@@ -1,0 +1,33 @@
+{
+  "kind": "category",
+  "slug": "gimbal-aksesuarlari",
+  "page": 1,
+  "title": "Gimbal Aksesuarları",
+  "description": "",
+  "products": [
+    {
+      "slug": "hohem-phone-holder",
+      "title": "Hohem Phone Holder",
+      "brand": "Hohem",
+      "price": "799,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/310/image-1950_min.webp?revision=1764828689",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/310/image-1950_min.webp?revision=1764828689",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/310/image-1950-1_min.webp?revision=1764828689"
+      ],
+      "href": "/urun/hohem-phone-holder",
+      "url": "https://www.orfoteknik.com/urun/hohem-phone-holder"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/gimbal-aksesuarlari",
+  "scrapedAt": "2026-12-23T17:32:53.512Z"
+}

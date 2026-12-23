@@ -1,0 +1,33 @@
+{
+  "kind": "category",
+  "slug": "polarize-filtre",
+  "page": 1,
+  "title": "Polarize Filtre",
+  "description": "",
+  "products": [
+    {
+      "slug": "k-f-concept-95mm-cpl-filtre-mrc-28x-sertlestirilmis-nano-x-serisi",
+      "title": "K&F Concept 95mm CPL Filtre MRC 28x Sertleştirilmiş Nano-X Serisi",
+      "brand": "K&F Concept",
+      "price": "6.999,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/600/kf01-974-1-1200x1200-1_min.jpg?revision=1795256734",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/600/kf01-974-1-1200x1200-1_min.jpg?revision=1795256734",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/600/kf01-974-2-1200x1200-1_min.jpg?revision=1795256734"
+      ],
+      "href": "/urun/k-f-concept-95mm-cpl-filtre-mrc-28x-sertlestirilmis-nano-x-serisi",
+      "url": "https://www.orfoteknik.com/urun/k-f-concept-95mm-cpl-filtre-mrc-28x-sertlestirilmis-nano-x-serisi"
+    }
+  ],
+  "totalProducts": 1,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/polarize-filtre",
+  "scrapedAt": "2026-12-23T17:30:15.713Z"
+}

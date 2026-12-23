@@ -1,0 +1,62 @@
+{
+  "kind": "category",
+  "slug": "cd-dvd",
+  "page": 1,
+  "title": "CD/DVD",
+  "description": "",
+  "products": [
+    {
+      "slug": "hp-bos-dvd-50li-paket-dvd-r-1",
+      "title": "HP Boş DVD 50'Li Paket DVD-R",
+      "brand": "HP",
+      "price": "750,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/022/69302-2_min.webp?revision=1770374728",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/022/69302-2_min.webp?revision=1770374728",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/022/69302_min.webp?revision=1770374728"
+      ],
+      "href": "/urun/hp-bos-dvd-50li-paket-dvd-r-1",
+      "url": "https://www.orfoteknik.com/urun/hp-bos-dvd-50li-paket-dvd-r-1"
+    },
+    {
+      "slug": "hp-bos-dvd-50li-paket-dvd-r",
+      "title": "HP Boş DVD 50'Li Paket DVD+R",
+      "brand": "HP",
+      "price": "750,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/021/69305-1_min.webp?revision=1770374689",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/021/69305-1_min.webp?revision=1770374689",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/021/69305_min.webp?revision=1770374689"
+      ],
+      "href": "/urun/hp-bos-dvd-50li-paket-dvd-r",
+      "url": "https://www.orfoteknik.com/urun/hp-bos-dvd-50li-paket-dvd-r"
+    },
+    {
+      "slug": "hp-bos-cd-50li-paket-cd-r",
+      "title": "HP Boş CD 50'Li Paket Cd-R",
+      "brand": "HP",
+      "price": "750,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/020/image-1950_min.jpg?revision=1770374880",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/020/image-1950_min.jpg?revision=1770374880"
+      ],
+      "href": "/urun/hp-bos-cd-50li-paket-cd-r",
+      "url": "https://www.orfoteknik.com/urun/hp-bos-cd-50li-paket-cd-r"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/cd-dvd",
+  "scrapedAt": "2026-12-22T13:04:03.381Z"
+}

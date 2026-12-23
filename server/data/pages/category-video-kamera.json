@@ -1,0 +1,92 @@
+{
+  "kind": "category",
+  "slug": "video-kamera",
+  "page": 1,
+  "title": "Video Kamera",
+  "description": "",
+  "products": [
+    {
+      "slug": "sony-hxr-nx800-4k-profesyonel-video-kamera",
+      "title": "Sony HXR NX800 4K Profesyonel Video Kamera",
+      "brand": "Sony",
+      "price": "217.500,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/532/1724152521-1848322-1-1_min.jpg?revision=1793607347",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/532/1724152521-1848322-1-1_min.jpg?revision=1793607347"
+      ],
+      "href": "/urun/sony-hxr-nx800-4k-profesyonel-video-kamera",
+      "url": "https://www.orfoteknik.com/urun/sony-hxr-nx800-4k-profesyonel-video-kamera"
+    },
+    {
+      "slug": "red-komodo-x-production-pack-v-lock",
+      "title": "Red Komodo X Production Pack V-Lock",
+      "brand": "Red",
+      "price": "831.600,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/993/710-0388-00-0_min.png?revision=1766826235",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/993/710-0388-00-0_min.png?revision=1766826235",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/993/710-0388-00-1_min.png?revision=1766826235"
+      ],
+      "href": "/urun/red-komodo-x-production-pack-v-lock",
+      "url": "https://www.orfoteknik.com/urun/red-komodo-x-production-pack-v-lock"
+    },
+    {
+      "slug": "nikon-zr-body-6k-sinema-kamerasi-karfo-karacasulu-garantili",
+      "title": "NIKON ZR Body 6K Sinema Kamerası (Karfo Karacasulu Garantili)",
+      "brand": "Nikon",
+      "price": "119.900,00 TL",
+      "oldPrice": "143.640,00 TL",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/371/image-1950_min.webp?revision=1796279091",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/371/image-1950_min.webp?revision=1796279091",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/371/image-1950-1_min.jpg?revision=1796279092"
+      ],
+      "href": "/urun/nikon-zr-body-6k-sinema-kamerasi-karfo-karacasulu-garantili",
+      "url": "https://www.orfoteknik.com/urun/nikon-zr-body-6k-sinema-kamerasi-karfo-karacasulu-garantili"
+    },
+    {
+      "slug": "sony-fdr-ax43a-4k-video-kamera",
+      "title": "Sony FDR-AX43A 4K Video Kamera",
+      "brand": "Sony",
+      "price": "52.500,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/311/image-1950_min.jpg?revision=1776348733",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/311/image-1950_min.jpg?revision=1776348733",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/311/image-1950-1_min.jpg?revision=1776348733"
+      ],
+      "href": "/urun/sony-fdr-ax43a-4k-video-kamera",
+      "url": "https://www.orfoteknik.com/urun/sony-fdr-ax43a-4k-video-kamera"
+    },
+    {
+      "slug": "canon-video-xf605",
+      "title": "Canon Video XF605",
+      "brand": "Canon",
+      "price": "258.000,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/031/image-1950_min.jpg?revision=1764829525",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/031/image-1950_min.jpg?revision=1764829525",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/031/image-1950-1_min.jpg?revision=1764829525"
+      ],
+      "href": "/urun/canon-video-xf605",
+      "url": "https://www.orfoteknik.com/urun/canon-video-xf605"
+    }
+  ],
+  "totalProducts": 5,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/video-kamera",
+  "scrapedAt": "2026-12-23T17:30:03.088Z"
+}

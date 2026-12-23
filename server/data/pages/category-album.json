@@ -1,0 +1,63 @@
+{
+  "kind": "category",
+  "slug": "album",
+  "page": 1,
+  "title": "Albüm",
+  "description": "",
+  "products": [
+    {
+      "slug": "instax-mini-laporta-album-lila",
+      "title": "İnstax Mini Laporta Albüm Lila",
+      "brand": "Fujifilm",
+      "price": "899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/589/0004-layer2copy3_min.jpg?revision=1779198454",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/589/0004-layer2copy3_min.jpg?revision=1779198454",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/589/8b0387eb-4832-473d-8d91-d5a5709ac5d5-8b0387eb-4832-473d-8d91-d5a5709ac5d5_min.webp?revision=1779198455"
+      ],
+      "href": "/urun/instax-mini-laporta-album-lila",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-laporta-album-lila"
+    },
+    {
+      "slug": "instax-mini-laporta-album-pembe",
+      "title": "İnstax Mini Laporta Albüm Pembe",
+      "brand": "Fujifilm",
+      "price": "899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/588/0002-layer2copy4_min.jpg?revision=1779198490",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/588/0002-layer2copy4_min.jpg?revision=1779198490",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/588/ff27df90-ae97-4c08-a7c7-701eadd4a66e-ff27df90-ae97-4c08-a7c7-701eadd4a66e_min.webp?revision=1779198490"
+      ],
+      "href": "/urun/instax-mini-laporta-album-pembe",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-laporta-album-pembe"
+    },
+    {
+      "slug": "instax-mini-laporta-album-mavi",
+      "title": "İnstax Mini Laporta Albüm Mavi",
+      "brand": "Fujifilm",
+      "price": "899,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/587/0000-instaxalbumblue_min.jpg?revision=1779198475",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/587/0000-instaxalbumblue_min.jpg?revision=1779198475",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/587/68c5ec0a-8fd0-493a-bb7f-caabefe86867-68c5ec0a-8fd0-493a-bb7f-caabefe86867_min.webp?revision=1779198475"
+      ],
+      "href": "/urun/instax-mini-laporta-album-mavi",
+      "url": "https://www.orfoteknik.com/urun/instax-mini-laporta-album-mavi"
+    }
+  ],
+  "totalProducts": 3,
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "nextPage": null,
+    "previousPage": null
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/album",
+  "scrapedAt": "2026-12-23T16:19:07.128Z"
+}

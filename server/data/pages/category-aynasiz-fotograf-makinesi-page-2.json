@@ -1,0 +1,48 @@
+{
+  "kind": "category",
+  "slug": "aynasiz-fotograf-makinesi",
+  "page": 2,
+  "title": "Aynasız Fotoğraf Makinesi",
+  "description": "2. Sayfa - www.orfoteknik.com",
+  "products": [
+    {
+      "slug": "canon-eos-r6-mark-ii-govde-aynasiz-dijital-fotograf-makinesi-canon-eurasia-garantili",
+      "title": "Canon EOS R6 Mark II Gövde Aynasız Dijital Fotoğraf Makinesi (Canon Eurasia Garantili)",
+      "brand": "Canon",
+      "price": "87.999,00 TL",
+      "oldPrice": "136.000,00 TL",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/047/image-1950_min.jpg?revision=1796035738",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/047/image-1950_min.jpg?revision=1796035738",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/047/image-1950-1_min.jpg?revision=1796035738"
+      ],
+      "href": "/urun/canon-eos-r6-mark-ii-govde-aynasiz-dijital-fotograf-makinesi-canon-eurasia-garantili",
+      "url": "https://www.orfoteknik.com/urun/canon-eos-r6-mark-ii-govde-aynasiz-dijital-fotograf-makinesi-canon-eurasia-garantili"
+    },
+    {
+      "slug": "fujifilm-x-t5-gumus-govde",
+      "title": "Fujifilm X-T5 Gümüş Gövde",
+      "brand": "Fujifilm",
+      "price": "63.718,00 TL",
+      "oldPrice": "",
+      "discount": "",
+      "image": "https://www.orfoteknik.com/idea/rq/53/myassets/products/029/image-1950_min.webp?revision=1764829536",
+      "images": [
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/029/image-1950_min.webp?revision=1764829536",
+        "https://www.orfoteknik.com/idea/rq/53/myassets/products/029/image-1950-1_min.webp?revision=1764829537"
+      ],
+      "href": "/urun/fujifilm-x-t5-gumus-govde",
+      "url": "https://www.orfoteknik.com/urun/fujifilm-x-t5-gumus-govde"
+    }
+  ],
+  "totalProducts": 32,
+  "pagination": {
+    "currentPage": 2,
+    "totalPages": 2,
+    "nextPage": null,
+    "previousPage": 1
+  },
+  "sourceUrl": "https://www.orfoteknik.com/kategori/aynasiz-fotograf-makinesi?tp=2",
+  "scrapedAt": "2026-12-23T17:29:40.005Z"
+}
