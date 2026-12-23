@@ -3,8 +3,8 @@ import express, { type Request, type Response } from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { catalog, findStaticPage, home, productsDetailMap } from './catalog';
-import { getCategoryPage, getProductPage } from './scraper';
+import { catalog, catalogPayload, findStaticPage, homePayload, productsDetailMap } from './catalog.js';
+import { getCategoryPage, getProductPage } from './scraper.js';
 
 const app = express();
 const port = Number(process.env.PORT || 3001);
@@ -13,36 +13,6 @@ const rootDir = path.resolve(dirname, '..');
 
 app.disable('x-powered-by');
 app.use(compression());
-
-const slimCatalogProduct = <T extends { images?: string[]; image?: string }>(product: T) => ({
-  ...product,
-  image: product.image || product.images?.[0],
-  images: undefined,
-});
-
-const slimHomeProduct = <T extends { images?: string[]; image?: string }>(product: T) => ({
-  ...product,
-  image: product.image || product.images?.[0],
-  images: product.images?.slice(0, 2),
-});
-
-const homePayload = () => ({
-  ...home,
-  featuredProducts: (home.featuredProducts || []).map(slimHomeProduct),
-  productSections: (home.productSections || []).map((section) => ({
-    ...section,
-    products: section.products.map(slimHomeProduct),
-  })),
-  departmentSpotlights: (home.departmentSpotlights || []).map((spot) => ({
-    ...spot,
-    products: (spot.products || []).map(slimHomeProduct),
-  })),
-});
-
-const catalogPayload = () => ({
-  ...catalog,
-  products: catalog.products.map(slimCatalogProduct),
-});
 
 app.get('/api/health', (_request, response) => {
   response.json({

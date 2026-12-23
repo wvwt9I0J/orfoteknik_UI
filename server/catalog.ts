@@ -3,8 +3,26 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
-const dataDir = path.join(dirname, 'data');
+
+const resolveDataDir = () => {
+  const candidates = [
+    path.join(dirname, 'data'),
+    path.join(process.cwd(), 'server', 'data'),
+    path.resolve(dirname, '..', 'server', 'data'),
+    path.resolve(dirname, '..', '..', 'server', 'data'),
+  ];
+  for (const candidate of candidates) {
+    if (fs.existsSync(path.join(candidate, 'catalog.json'))) {
+      return candidate;
+    }
+  }
+  return path.join(process.cwd(), 'server', 'data');
+};
+
+const dataDir = resolveDataDir();
 const pagesDir = path.join(dataDir, 'pages');
+const isReadOnlyRuntime = Boolean(process.env.VERCEL);
+const pageMemoryCache = new Map<string, unknown>();
 
 export type CatalogProduct = {
   slug: string;
@@ -135,6 +153,36 @@ export const productsDetailMap: Record<string, Record<string, unknown>> = fs.exi
   ? readJson<Record<string, Record<string, unknown>>>(path.join(dataDir, 'products-detail.json'))
   : {};
 
+const slimCatalogProduct = <T extends { images?: string[]; image?: string }>(product: T) => ({
+  ...product,
+  image: product.image || product.images?.[0],
+  images: undefined,
+});
+
+const slimHomeProduct = <T extends { images?: string[]; image?: string }>(product: T) => ({
+  ...product,
+  image: product.image || product.images?.[0],
+  images: product.images?.slice(0, 2),
+});
+
+export const homePayload = () => ({
+  ...home,
+  featuredProducts: (home.featuredProducts || []).map(slimHomeProduct),
+  productSections: (home.productSections || []).map((section) => ({
+    ...section,
+    products: section.products.map(slimHomeProduct),
+  })),
+  departmentSpotlights: (home.departmentSpotlights || []).map((spot) => ({
+    ...spot,
+    products: (spot.products || []).map(slimHomeProduct),
+  })),
+});
+
+export const catalogPayload = () => ({
+  ...catalog,
+  products: catalog.products.map(slimCatalogProduct),
+});
+
 const safeName = (kind: string, slug: string, page = 1) => {
   const safeSlug = slug.replace(/[^a-zA-Z0-9._-]/g, '_');
   return `${kind}-${safeSlug}${page > 1 ? `-page-${page}` : ''}.json`;
@@ -144,6 +192,8 @@ export const cachePath = (kind: 'product' | 'category', slug: string, page = 1) 
   path.join(pagesDir, safeName(kind, slug, page));
 
 export const readCachedPage = <T>(kind: 'product' | 'category', slug: string, page = 1): T | null => {
+  const key = safeName(kind, slug, page);
+  if (pageMemoryCache.has(key)) return pageMemoryCache.get(key) as T;
   const file = cachePath(kind, slug, page);
   if (!fs.existsSync(file)) return null;
   try {
@@ -154,8 +204,14 @@ export const readCachedPage = <T>(kind: 'product' | 'category', slug: string, pa
 };
 
 export const writeCachedPage = <T>(kind: 'product' | 'category', slug: string, page: number, value: T) => {
-  fs.mkdirSync(pagesDir, { recursive: true });
-  fs.writeFileSync(cachePath(kind, slug, page), JSON.stringify(value, null, 2) + '\n', 'utf8');
+  pageMemoryCache.set(safeName(kind, slug, page), value);
+  if (isReadOnlyRuntime) return;
+  try {
+    fs.mkdirSync(pagesDir, { recursive: true });
+    fs.writeFileSync(cachePath(kind, slug, page), JSON.stringify(value, null, 2) + '\n', 'utf8');
+  } catch {
+    // Ignore read-only filesystem errors in serverless environments
+  }
 };
 
 export const findProduct = (slug: string) => catalog.products.find((item) => item.slug === slug);
@@ -164,6 +220,7 @@ export const findStaticPage = (slug: string): StaticPageDetail | null => staticP
 export const findProductDetail = <T>(slug: string): T | null => (productsDetailMap[slug] as T) || null;
 export const saveProductDetail = <T extends Record<string, unknown>>(slug: string, value: T) => {
   productsDetailMap[slug] = value;
+  if (isReadOnlyRuntime) return;
   try {
     fs.writeFileSync(path.join(dataDir, 'products-detail.json'), JSON.stringify(productsDetailMap), 'utf8');
   } catch {
@@ -179,12 +236,22 @@ export const updateProductSummary = (slug: string, detail: { title?: string; pri
   product.oldPrice = detail.oldPrice || product.oldPrice;
   product.brand = detail.brand || product.brand;
   product.images = [...new Set([...(product.images || []), ...(detail.images || [])])];
-  fs.writeFileSync(path.join(dataDir, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+  if (isReadOnlyRuntime) return;
+  try {
+    fs.writeFileSync(path.join(dataDir, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+  } catch {
+    // Ignore read-only filesystem errors in serverless environments
+  }
 };
 
 export const updateCategorySummary = (slug: string, title: string) => {
   const category = findCategory(slug);
   if (!category) return;
   category.title = title || category.title;
-  fs.writeFileSync(path.join(dataDir, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+  if (isReadOnlyRuntime) return;
+  try {
+    fs.writeFileSync(path.join(dataDir, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+  } catch {
+    // Ignore read-only filesystem errors in serverless environments
+  }
 };
